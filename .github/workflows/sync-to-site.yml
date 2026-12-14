@@ -8,6 +8,9 @@ on:
       - "tools/**"
       - "scripts/**"
       - ".github/workflows/sync-to-site.yml"
+  schedule:
+    # Weekly upstream freshness, license & engine-version check (Mondays 06:00 UTC).
+    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -30,9 +33,28 @@ jobs:
       - name: Install dependencies
         run: pip install pyyaml
 
+      - name: Refresh upstream maintenance, license & engine compatibility
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          AGENTIC_FLAG=""
+          if [ -n "${OPENAI_API_KEY:-}" ] || [ -n "${ANTHROPIC_API_KEY:-}" ]; then
+            AGENTIC_FLAG="--agentic"
+          fi
+          python3 scripts/refresh_upstream.py \
+            --out dist/upstream-meta.json \
+            --audit-out dist/upstream-audit.md \
+            $AGENTIC_FLAG
+          if [ -f dist/upstream-audit.md ] && [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
+            cat dist/upstream-audit.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Build manifest.json
         run: |
           python3 scripts/validate_and_build.py \
+            --upstream-meta dist/upstream-meta.json \
             --out dist/manifest.json \
             --repo "${GITHUB_REPOSITORY}" \
             --commit "${GITHUB_SHA}" \
