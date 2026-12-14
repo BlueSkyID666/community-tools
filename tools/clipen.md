@@ -3,6 +3,12 @@ title: Clipen
 tagline: 750 KB pure-Rust/WASM headless 2D NURBS CAD, SVG, .ai, and PNG-to-Bezier vector engine for AI agents—CLI, Browser Studio, and MCP.
 kind: tool
 category: vector-2d
+platforms:
+  - universal
+  - threejs
+  - godot
+  - unity
+  - rust
 tags:
 - 2d
 - vector

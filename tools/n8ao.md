@@ -3,6 +3,9 @@ title: N8AO
 tagline: Fast Three.js screen-space ambient occlusion pass with golden-angle hemisphere probes, depth-mip atlas, bilateral denoise, and stationary accumulation.
 kind: library
 category: rendering-lighting
+platforms:
+  - threejs
+  - webgl
 tags:
   - ssao
   - ambient-occlusion

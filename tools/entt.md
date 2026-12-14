@@ -3,6 +3,8 @@ title: EnTT
 tagline: Header-only C++ Entity-Component-System (ECS) built on paged sparse sets, versioned handles, and prefix-aligned owning groups.
 kind: library
 category: gameplay-physics
+platforms:
+  - cpp
 tags:
 - ecs
 - sparse-set

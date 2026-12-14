@@ -3,6 +3,8 @@ title: Kajiya
 tagline: Real-time ray-traced reflection temporal-spatial denoiser with virtual hit-proxy reprojection in HLSL.
 kind: library
 category: rendering-lighting
+platforms:
+  - rust
 tags:
   - reflection-denoising
   - ray-tracing

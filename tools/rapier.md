@@ -3,6 +3,10 @@ title: Rapier
 tagline: Fast 2D/3D Rust and WASM physics engine with a sweep-and-slide character controller featuring autostep stairs, slope sliding, and pushing.
 kind: library
 category: gameplay-physics
+platforms:
+  - universal
+  - threejs
+  - rust
 tags:
   - physics
   - character-controller

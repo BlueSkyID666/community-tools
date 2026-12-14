@@ -3,6 +3,8 @@ title: Puffin
 tagline: Lightweight Rust frame profiler recording compact nested scope byte streams per thread with frame-boundary collection.
 kind: tool
 category: cli-pipeline
+platforms:
+  - rust
 tags:
 - profiler
 - rust

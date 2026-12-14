@@ -3,6 +3,9 @@ title: Pixelorama
 tagline: Open-source pixel-art sprite editor featuring a constant-time pixel-perfect stroke filter that eliminates jagged L-corners while restoring underlying artwork.
 kind: tool
 category: cli-pipeline
+platforms:
+  - universal
+  - godot
 tags:
   - pixel-art
   - sprite-editor

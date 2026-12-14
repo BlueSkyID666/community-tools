@@ -3,6 +3,8 @@ title: ProceduralToolkit (Modular Buildings)
 tagline: Footprint-driven C# procedural building generator with knapsack facade bay packing, architectural window modules, and pitched roofs.
 kind: library
 category: level-design
+platforms:
+  - unity
 tags:
 - procedural-buildings
 - architecture

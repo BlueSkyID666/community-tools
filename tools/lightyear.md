@@ -3,6 +3,8 @@ title: Lightyear
 tagline: Modular Rust multiplayer networking library with client prediction, lag-compensated hitboxes, budgeted reliable UDP, and Hermite snapshot sync.
 kind: library
 category: gameplay-physics
+platforms:
+  - rust
 tags:
 - netcode
 - multiplayer

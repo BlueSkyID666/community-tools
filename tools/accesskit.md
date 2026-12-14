@@ -3,6 +3,9 @@ title: AccessKit
 tagline: Push-based cross-platform accessibility tree architecture for custom-drawn game HUDs, editors, and canvas UIs.
 kind: library
 category: ui-hud
+platforms:
+  - universal
+  - rust
 tags:
   - accessibility
   - ui-tree

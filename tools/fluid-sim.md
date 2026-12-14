@@ -3,6 +3,9 @@ title: Fluid-Sim
 tagline: GPU-accelerated 3D SPH fluid simulation and screen-space liquid surface reconstruction with bilateral depth smoothing, normal recovery, and Fresnel optics.
 kind: library
 category: worlds-terrain
+platforms:
+  - unity
+  - universal
 tags:
   - fluid-simulation
   - sph

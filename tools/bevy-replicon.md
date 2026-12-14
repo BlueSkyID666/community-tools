@@ -3,6 +3,8 @@ title: Bevy Replicon
 tagline: Split reliable/unreliable ECS state replication with structural tick gating, priority scheduling, and packet ACKs in Rust.
 kind: library
 category: gameplay-physics
+platforms:
+  - rust
 tags:
   - netcode
   - state-replication

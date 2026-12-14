@@ -3,6 +3,9 @@ title: Godot Voxel
 tagline: Production C++ voxel terrain module for Godot with crack-free Transvoxel LOD transition cells and clipbox/octree asynchronous world streaming.
 kind: plugin
 category: worlds-terrain
+platforms:
+  - godot
+  - cpp
 tags:
   - voxel
   - transvoxel

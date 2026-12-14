@@ -3,6 +3,9 @@ title: ozz-animation
 tagline: High-performance C++ skeletal animation library with analytic soft-reach two-bone IK, offset aim IK, and grounded foot-IK pipelines.
 kind: library
 category: rigging-animation
+platforms:
+  - universal
+  - cpp
 tags:
   - animation
   - inverse-kinematics

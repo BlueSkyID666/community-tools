@@ -3,6 +3,9 @@ title: Polyanya
 tagline: Exact any-angle planar navmesh pathfinding library in Rust using visibility-cone portal interval search with zero post-smoothing pass required.
 kind: library
 category: gameplay-physics
+platforms:
+  - rust
+  - universal
 tags:
   - pathfinding
   - navmesh

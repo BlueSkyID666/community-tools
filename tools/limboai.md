@@ -3,6 +3,9 @@ title: LimboAI
 tagline: C++ hierarchical state machine (HSM) and behavior tree hybrid where active states host cloned trees and route guarded transitions.
 kind: library
 category: gameplay-physics
+platforms:
+  - godot
+  - cpp
 tags:
 - behavior-tree
 - hsm

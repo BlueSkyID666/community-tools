@@ -3,6 +3,11 @@ title: Steam Audio
 tagline: Valve's open-source spatial audio engine splicing early-reflection Ambisonic convolution seamlessly into a low-cost Hadamard FDN reverb tail.
 kind: library
 category: audio-sfx
+platforms:
+  - universal
+  - unity
+  - unreal
+  - cpp
 tags:
 - spatial-audio
 - reverb

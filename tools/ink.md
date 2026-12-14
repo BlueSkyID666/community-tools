@@ -3,6 +3,12 @@ title: ink
 tagline: Industry-proven narrative scripting runtime with path-addressed containers, visit-gated choices, and forked call-stack threads for branching game dialogue.
 kind: library
 category: narrative-dialogue
+platforms:
+  - universal
+  - unity
+  - godot
+  - unreal
+  - threejs
 tags:
 - narrative
 - dialogue

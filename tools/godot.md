@@ -3,6 +3,9 @@ title: Godot Engine (Core Subsystems)
 tagline: MIT-licensed 3D engine reference for stitched navmesh funneling, GPU path-traced lightmaps, and shape-cast spring-arm cameras.
 kind: library
 category: gameplay-physics
+platforms:
+  - godot
+  - cpp
 tags:
 - godot
 - navmesh

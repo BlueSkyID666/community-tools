@@ -3,6 +3,9 @@ title: Fluid HTN
 tagline: Resumable total-order Hierarchical Task Network (HTN) AI planner with speculative rollback, pause continuations, and MTR screening.
 kind: library
 category: gameplay-physics
+platforms:
+  - unity
+  - universal
 tags:
   - htn
   - ai-planner

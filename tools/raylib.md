@@ -3,6 +3,9 @@ title: raylib (2D Platformer Camera)
 tagline: Five switchable 2D platformer camera policies—direct, map-clamped, smooth pursuit, grounded vertical recenter, and dead-zone.
 kind: library
 category: gameplay-physics
+platforms:
+  - cpp
+  - webgl
 tags:
   - 2d-camera
   - platformer

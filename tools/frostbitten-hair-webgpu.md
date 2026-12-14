@@ -3,6 +3,8 @@ title: Frostbitten Hair WebGPU
 tagline: WebGPU & TypeScript software-rasterized strand hair renderer with tiled depth binning, analytic pixel-square antialiasing, and depth-slice OIT compositing.
 kind: library
 category: hair-groom
+platforms:
+  - webgpu
 tags:
   - webgpu
   - hair-rendering

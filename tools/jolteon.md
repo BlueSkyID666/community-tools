@@ -3,6 +3,9 @@ title: Jolteon
 tagline: 1.0 MB zero-dependency pure-Rust/WASM headless 3D OpenPBR renderer & path tracer with optional Apple Metal 3 and Vulkan GPU backends.
 kind: tool
 category: rendering-lighting
+platforms:
+  - universal
+  - rust
 tags:
 - 3d
 - renderer

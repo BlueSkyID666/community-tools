@@ -3,6 +3,8 @@ title: Voxel Cone Tracing
 tagline: Open-source GLSL & C++ real-time global illumination engine using dominant-axis voxelization, 3D mipmaps, and 9-cone diffuse/glossy tracing.
 kind: library
 category: rendering-lighting
+platforms:
+  - cpp
 tags:
   - global-illumination
   - voxel-cone-tracing

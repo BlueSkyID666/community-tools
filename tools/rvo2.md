@@ -3,6 +3,9 @@ title: RVO2 (ORCA Crowd Avoidance)
 tagline: Reference C++ ORCA (Optimal Reciprocal Collision Avoidance) library computing oscillation-free 2D crowd velocities around agents and static obstacles.
 kind: library
 category: gameplay-physics
+platforms:
+  - universal
+  - cpp
 tags:
   - crowd-simulation
   - orca

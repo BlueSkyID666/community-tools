@@ -3,6 +3,9 @@ title: Solstice (WGSL Volumetric Clouds)
 tagline: WebGPU/WGSL volumetric cloud utilities for camera-centered drifting ground shadows and histogram-linearized sky coverage control.
 kind: library
 category: shaders-vfx
+platforms:
+  - webgpu
+  - rust
 tags:
 - volumetric-clouds
 - wgsl

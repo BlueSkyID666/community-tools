@@ -3,6 +3,9 @@ title: Bevy Engine
 tagline: Data-driven Rust & WebGPU game engine with reference implementations for Hillaire atmosphere, Hi-Z culling, virtual geometry, ReSTIR GI, and ECS scheduling.
 kind: library
 category: rendering-lighting
+platforms:
+  - rust
+  - webgpu
 tags:
   - rust
   - webgpu

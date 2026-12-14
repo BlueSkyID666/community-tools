@@ -3,6 +3,12 @@ title: MeshTailor
 tagline: 'Clothe and fit 3D characters in your browser: turn cut pieces into clean garments, fit boots/belts/gear, drape cloth, and export GLB.'
 kind: tool
 category: clothing
+platforms:
+  - universal
+  - threejs
+  - godot
+  - unity
+  - unreal
 tags:
 - 3d
 - glb

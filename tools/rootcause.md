@@ -3,6 +3,12 @@ title: Rootcause
 tagline: '2.23 MB pure-Rust/WASM procedural worlds engine: 15 botanical species, 14 WWF biomes, stream-power terrain erosion, water, and impostors.'
 kind: tool
 category: worlds-terrain
+platforms:
+  - universal
+  - threejs
+  - godot
+  - unity
+  - unreal
 tags:
 - 3d
 - procedural-worlds

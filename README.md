@@ -35,6 +35,7 @@ Prefer not to use GitHub? You can also submit directly at **[directedgames.com/t
 | `tagline` | Yes | 10–160 characters (shown on cards at `/build/`) |
 | `kind` | Yes | `skill`, `workflow`, `tool`, `plugin`, `library`, or `other` |
 | `category` | Yes | One of the category slugs listed below |
+| `platforms` | No | Target engines/APIs: `threejs`, `webgpu`, `webgl`, `universal`, `godot`, `unity`, `unreal`, `rust`, `cpp` |
 | `repo_url` | Yes | Public `https://` repo on `github.com`, `gitlab.com`, `codeberg.org`, or `bitbucket.org` (subdirectory links like `…/tree/main/skills/foo` are allowed) |
 | `author.github` | Yes | Author's GitHub handle (without `@`) |
 | `author.name` | No | Display name shown on the tool page (defaults to `author.github`) |

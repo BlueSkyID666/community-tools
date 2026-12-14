@@ -3,6 +3,9 @@ title: "Three.js GPU Collision Rain"
 tagline: "WebGPU/Three.js orthographic heightmap capture with compute-driven colliding rain streaks and surface splash sprites."
 kind: library
 category: shaders-vfx
+platforms:
+  - threejs
+  - webgpu
 tags:
   - threejs
   - webgpu

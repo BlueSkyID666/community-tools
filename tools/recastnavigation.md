@@ -3,6 +3,9 @@ title: Recast Navigation
 tagline: Industry-standard C++ navmesh toolkit featuring DetourPathCorridor for incremental polygon path repair, funnel corner steering, and off-mesh link handling.
 kind: library
 category: gameplay-physics
+platforms:
+  - universal
+  - cpp
 tags:
   - navmesh
   - pathfinding

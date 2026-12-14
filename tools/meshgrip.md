@@ -3,6 +3,12 @@ title: MeshGrip
 tagline: Put weapons and props into a 3D character's hand in your browser with measured Open, Relaxed, and Fist hand shapes ready for game engines.
 kind: tool
 category: rigging-animation
+platforms:
+  - universal
+  - threejs
+  - godot
+  - unity
+  - unreal
 tags:
 - 3d
 - glb

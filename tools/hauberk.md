@@ -3,6 +3,8 @@ title: "Hauberk"
 tagline: "Classic Dart roguelike architecture featuring mixed-style dungeon generation, acoustic AI alertness, and speed-energy turn scheduling."
 kind: library
 category: level-design
+platforms:
+  - universal
 tags:
   - roguelike
   - dungeon-generation

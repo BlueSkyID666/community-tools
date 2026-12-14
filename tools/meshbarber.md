@@ -3,6 +3,12 @@ title: MeshBarber
 tagline: Browser tool that grows game-ready hair and beards tied directly to a 3D character's head and scalp skeleton. Works offline with no uploads.
 kind: tool
 category: hair-groom
+platforms:
+  - universal
+  - threejs
+  - godot
+  - unity
+  - unreal
 tags:
 - 3d
 - glb

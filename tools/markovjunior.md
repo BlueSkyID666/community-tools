@@ -3,6 +3,8 @@ title: MarkovJunior
 tagline: Probabilistic 2D/3D grid rewrite-rule engine with symmetry compilation, incremental match discovery, and One/All execution nodes.
 kind: library
 category: worlds-terrain
+platforms:
+  - universal
 tags:
 - markovjunior
 - procgen

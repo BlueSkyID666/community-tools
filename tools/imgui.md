@@ -3,6 +3,9 @@ title: Dear ImGui (Scissored Draw Replay)
 tagline: Industry-standard immediate-mode C++ GUI library with scissored indexed draw-list replay, base-vertex offsets, and sampler switching.
 kind: library
 category: ui-hud
+platforms:
+  - cpp
+  - universal
 tags:
 - immediate-mode-ui
 - imgui

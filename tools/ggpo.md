@@ -3,6 +3,8 @@ title: GGPO (Good Game Peace Out)
 tagline: Canonical C++ peer-to-peer rollback netcode SDK implementing predicted input queues, circular state snapshots, and earliest-mismatch deterministic replay.
 kind: library
 category: gameplay-physics
+platforms:
+  - cpp
 tags:
   - rollback-netcode
   - multiplayer

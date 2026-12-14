@@ -3,6 +3,10 @@ title: Google Filament
 tagline: Cross-platform C++ PBR rendering engine featuring CPU froxel clustered lighting, transient frame graphs, work-stealing jobs, and atlas-packed EVSM/PCSS shadows.
 kind: library
 category: rendering-lighting
+platforms:
+  - cpp
+  - webgl
+  - universal
 tags:
   - pbr
   - rendering

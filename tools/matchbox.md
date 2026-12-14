@@ -3,6 +3,9 @@ title: "Matchbox"
 tagline: "Rust cross-platform WebRTC data-channel transport and WebSocket room signaller for seamless browser-to-native multiplayer netcode."
 kind: library
 category: gameplay-physics
+platforms:
+  - universal
+  - rust
 tags:
   - webrtc
   - netcode

@@ -3,6 +3,10 @@ title: Singularity
 tagline: Real-time Three.js black-hole gravitational lensing shader using inverse-square steered raymarching and rotating volumetric accretion-disk noise.
 kind: library
 category: rendering-lighting
+platforms:
+  - threejs
+  - webgpu
+  - webgl
 tags:
   - black-hole
   - gravitational-lensing

@@ -3,6 +3,9 @@ title: Cloud Lab
 tagline: Seeded 3D byte-volume cumulus scaffolding and WebGL ray-marched volumetric clouds with smooth ellipsoid unions, carved clefts, and temporal stability tests.
 kind: library
 category: rendering-lighting
+platforms:
+  - webgl
+  - threejs
 tags:
 - volumetric-clouds
 - raymarching

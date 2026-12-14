@@ -3,6 +3,10 @@ title: Your Tool Name
 tagline: One-line summary of what this helps game developers build (10-160 chars).
 kind: tool
 category: cli-pipeline
+platforms:
+  - threejs
+  - webgpu
+  - universal
 tags:
   - threejs
   - glb

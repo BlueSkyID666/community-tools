@@ -3,6 +3,9 @@ title: Box2D
 tagline: Industry-standard C99 2D rigid-body physics engine featuring multithreaded bitset contact commits and cross-platform deterministic trigonometry.
 kind: library
 category: gameplay-physics
+platforms:
+  - universal
+  - cpp
 tags:
   - physics
   - 2d

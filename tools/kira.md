@@ -3,6 +3,8 @@ title: Kira
 tagline: Rust game audio library with audio-thread musical tempo clocks that release synchronized adaptive music cues and stems without main-thread jitter.
 kind: library
 category: audio-sfx
+platforms:
+  - rust
 tags:
 - audio
 - adaptive-music

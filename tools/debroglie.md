@@ -3,6 +3,9 @@ title: DeBroglie
 tagline: C# Wave Function Collapse library with reversible AC-4 constraint propagation, heap entropy tracking, and configurable backjumping.
 kind: library
 category: level-design
+platforms:
+  - universal
+  - unity
 tags:
   - wave-function-collapse
   - procgen

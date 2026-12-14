@@ -3,6 +3,8 @@ title: WaveFunctionCollapse (3D City)
 tagline: Infinite 3D voxel-tile city generator with 6-directional Wave Function Collapse, bitset domains, and exponential backtracking.
 kind: library
 category: level-design
+platforms:
+  - universal
 tags:
   - wave-function-collapse
   - 3d-procgen

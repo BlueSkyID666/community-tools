@@ -26,6 +26,18 @@ except ImportError:
 
 KINDS = {"skill", "workflow", "tool", "plugin", "library", "other"}
 
+PLATFORMS = {
+    "universal",
+    "threejs",
+    "webgpu",
+    "webgl",
+    "godot",
+    "unity",
+    "unreal",
+    "rust",
+    "cpp",
+}
+
 CATEGORIES = {
     "modeling-cad",
     "mesh-processing",
@@ -209,6 +221,23 @@ def validate_tool(path: Path) -> tuple[dict, list[str]]:
     if len(tags) > 8:
         raise ValueError("Specify at most 8 tags.")
 
+    raw_platforms = fm.get("platforms") or []
+    if isinstance(raw_platforms, str):
+        raw_platforms = [p.strip() for p in raw_platforms.split(",")]
+    if not isinstance(raw_platforms, list):
+        raise ValueError("platforms must be a YAML list or comma-separated string.")
+    platforms: list[str] = []
+    for p in raw_platforms:
+        clean_p = str(p).strip().lower()
+        if not clean_p:
+            continue
+        if clean_p not in PLATFORMS:
+            raise ValueError(f"Platform `{clean_p}` is invalid; allowed: {', '.join(sorted(PLATFORMS))}.")
+        if clean_p not in platforms:
+            platforms.append(clean_p)
+    if len(platforms) > 8:
+        raise ValueError("Specify at most 8 platforms.")
+
     raw_author = fm.get("author")
     if not isinstance(raw_author, dict):
         raise ValueError("author must be a mapping with at least `github`.")
@@ -226,6 +255,7 @@ def validate_tool(path: Path) -> tuple[dict, list[str]]:
         "tagline": tagline,
         "kind": kind,
         "category": category,
+        "platforms": platforms,
         "tags": tags,
         "repo_url": repo_url,
         "demo_url": demo_url,

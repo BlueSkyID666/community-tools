@@ -3,6 +3,8 @@ title: Mirror Networking
 tagline: Open-source C# networking library with ghosted rigidbody prediction, square/hex spatial interest grids, adaptive snapshot clocks, and dirty masks.
 kind: library
 category: gameplay-physics
+platforms:
+  - unity
 tags:
 - netcode
 - multiplayer

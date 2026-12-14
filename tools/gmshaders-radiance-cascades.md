@@ -3,6 +3,10 @@ title: GMShaders Radiance Cascades
 tagline: Public-domain 2D Radiance Cascades global illumination shaders featuring direction-first atlases and bilinear reprojection fixes.
 kind: library
 category: rendering-lighting
+platforms:
+  - universal
+  - webgl
+  - webgpu
 tags:
 - radiance-cascades
 - global-illumination

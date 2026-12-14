@@ -3,6 +3,9 @@ title: GGRS
 tagline: Request-driven peer-to-peer rollback netcode in Rust that predicts missing inputs, rewinds snapshots, and replays deterministic simulation steps.
 kind: library
 category: gameplay-physics
+platforms:
+  - rust
+  - universal
 tags:
 - rollback-netcode
 - ggpo

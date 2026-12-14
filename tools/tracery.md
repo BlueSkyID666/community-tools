@@ -3,6 +3,9 @@ title: Tracery
 tagline: Stack-scoped generative context-free grammar engine in JavaScript for procedural NPC names, dialogue barks, lore snippets, and item descriptions.
 kind: library
 category: narrative-dialogue
+platforms:
+  - universal
+  - threejs
 tags:
   - procgen
   - grammar

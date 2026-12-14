@@ -3,6 +3,8 @@ title: Crest Ocean System
 tagline: Open-source ocean rendering framework demonstrating depth-aware screen-space water refraction that eliminates shoreline halos.
 kind: library
 category: worlds-terrain
+platforms:
+  - unity
 tags:
   - ocean-rendering
   - water-shader

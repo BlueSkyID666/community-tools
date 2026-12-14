@@ -3,6 +3,8 @@ title: Shadows
 tagline: Reference HLSL shadow-mapping suite with four-moment shadow maps (MSM), Hamburger/Hausdorff bounds, 16-bit encoding, and cascade filtering.
 kind: library
 category: rendering-lighting
+platforms:
+  - cpp
 tags:
   - shadows
   - moment-shadow-maps

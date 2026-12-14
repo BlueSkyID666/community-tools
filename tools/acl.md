@@ -3,6 +3,10 @@ title: Animation Compression Library (ACL)
 tagline: Production C++ skeletal animation compressor using clip segmentation, padded range normalization, and object-space error-bounded variable-bitrate quantization.
 kind: library
 category: rigging-animation
+platforms:
+  - universal
+  - unreal
+  - cpp
 tags:
 - animation-compression
 - skeletal-animation

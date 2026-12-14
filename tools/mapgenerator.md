@@ -3,6 +3,9 @@ title: MapGenerator
 tagline: Procedural TypeScript city and building generator using tensor-field streamlines, planar face extraction, parcel subdivision, and 3D mesh export.
 kind: library
 category: level-design
+platforms:
+  - universal
+  - threejs
 tags:
   - procgen
   - city-generator

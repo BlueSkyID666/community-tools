@@ -3,6 +3,9 @@ title: mapgen4
 tagline: TypeScript procedural world-map generator combining painted elevation constraints, mountain-distance shaping, and windward rain-shadow climate sweeps.
 kind: library
 category: worlds-terrain
+platforms:
+  - universal
+  - webgl
 tags:
 - map-generation
 - procgen

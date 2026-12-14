@@ -3,6 +3,9 @@ title: "Sylves"
 tagline: "C# grid geometry library featuring Townscaper-style irregular quad grids via seeded triangle pairing and seamless hex-chunk relaxation."
 kind: library
 category: worlds-terrain
+platforms:
+  - universal
+  - unity
 tags:
   - grids
   - procedural-generation

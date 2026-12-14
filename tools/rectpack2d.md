@@ -3,6 +3,9 @@ title: rectpack2D
 tagline: Fast header-only C++ 2D rectangle packing library using flat-list guillotine splits and binary bin-size search for sprite sheets and glyph atlases.
 kind: library
 category: textures-materials
+platforms:
+  - universal
+  - cpp
 tags:
   - texture-atlas
   - bin-packing

@@ -3,6 +3,9 @@ title: Motion Matching (Learned)
 tagline: Daniel Holden's Learned Motion Matching (LMM) C++ runtime and PyTorch training scripts for neural locomotion without massive clip databases.
 kind: library
 category: rigging-animation
+platforms:
+  - universal
+  - cpp
 tags:
   - motion-matching
   - character-animation

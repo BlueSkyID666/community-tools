@@ -3,6 +3,8 @@ title: "Azgaar's Fantasy Map Generator"
 tagline: "Cultural Markov name synthesis and grammar-aware geographic toponym engine for procedural worlds and settlements."
 kind: tool
 category: worlds-terrain
+platforms:
+  - universal
 tags:
   - procedural-generation
   - toponyms

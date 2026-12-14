@@ -3,6 +3,8 @@ title: Godot Steering AI Framework
 tagline: Predictive crowd collision-avoidance and priority/blended steering arbitration architecture in GDScript.
 kind: plugin
 category: gameplay-physics
+platforms:
+  - godot
 tags:
   - steering-behaviors
   - crowd-avoidance

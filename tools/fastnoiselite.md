@@ -3,6 +3,14 @@ title: FastNoiseLite
 tagline: Cross-language portable procedural noise library with OpenSimplex2/2S kernels and progressive or independent domain warping.
 kind: library
 category: textures-materials
+platforms:
+  - universal
+  - threejs
+  - unity
+  - godot
+  - unreal
+  - rust
+  - cpp
 tags:
   - procedural-noise
   - opensimplex2

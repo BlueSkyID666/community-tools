@@ -3,6 +3,11 @@ title: Sokol (sokol_fetch)
 tagline: Bounded multi-channel, fixed-lane asynchronous asset streaming library in portable single-header C.
 kind: library
 category: cli-pipeline
+platforms:
+  - cpp
+  - webgl
+  - webgpu
+  - universal
 tags:
   - asset-streaming
   - async-io

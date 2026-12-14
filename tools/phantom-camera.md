@@ -3,6 +3,8 @@ title: "Phantom Camera"
 tagline: "Cinemachine-style virtual camera rig director for Godot with layer-masked priority selection and rule-driven live pose blends."
 kind: library
 category: gameplay-physics
+platforms:
+  - godot
 tags:
   - virtual-camera
   - camera-rig

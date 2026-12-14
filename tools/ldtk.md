@@ -3,6 +3,11 @@ title: LDtk (Level Designer Toolkit)
 tagline: Modern 2D level editor with a fast, deterministic IntGrid autotiling rule engine supporting flips, stamps, Perlin gates, and opaque pruning.
 kind: tool
 category: level-design
+platforms:
+  - universal
+  - godot
+  - unity
+  - threejs
 tags:
   - level-editor
   - 2d

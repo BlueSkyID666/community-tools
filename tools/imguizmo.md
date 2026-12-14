@@ -3,6 +3,9 @@ title: ImGuizmo
 tagline: Immediate-mode 3D transform gizmos with ray-picked handles, fixed drag planes, and cumulative snapping for game editors and web viewports.
 kind: tool
 category: cli-pipeline
+platforms:
+  - cpp
+  - universal
 tags:
   - gizmo
   - editor-tools

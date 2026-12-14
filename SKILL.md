@@ -19,8 +19,8 @@ Every community tool entry lives as a structured Markdown guide in `directed-gam
 
 | Goal | Endpoint / File |
 |---|---|
-| Browse or filter on the web | `https://directedgames.com/build/?category=<slug>&q=<query>&verified=1` |
-| Browse ordered Tool Packs | `https://directedgames.com/packs/` (Markdown per pack: `/packs/<slug>.md`) |
+| Browse or filter on the web | `https://directedgames.com/build/?platform=<slug>&category=<slug>&q=<query>&verified=1` |
+| Browse ordered Tool Packs | `https://directedgames.com/packs/?platform=<slug>` (Markdown per pack: `/packs/<slug>.md`) |
 | Concise LLM index of all tools & docs | `https://directedgames.com/llms.txt` |
 | Single-fetch full JSON registry | `https://raw.githubusercontent.com/directed-games/community-tools/main/dist/manifest.json` |
 | Full Markdown spec for one tool | `https://directedgames.com/tools/<slug>.md` |

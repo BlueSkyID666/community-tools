@@ -3,6 +3,8 @@ title: Slime Sim WebGPU
 tagline: Three-pass WebGPU WGSL Physarum slime-mold compute simulation with double-buffered trail sensing, decay, and box blur.
 kind: library
 category: shaders-vfx
+platforms:
+  - webgpu
 tags:
   - physarum
   - slime-mold

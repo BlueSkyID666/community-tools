@@ -3,6 +3,8 @@ title: enkiTS
 tagline: Lightweight C/C++ task scheduler using range-splitting work stealing, priority deques, and thread-affine pinned tasks.
 kind: library
 category: cli-pipeline
+platforms:
+  - cpp
 tags:
   - job-system
   - work-stealing

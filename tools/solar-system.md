@@ -3,6 +3,9 @@ title: "Solar System (Procedural Planets)"
 tagline: "Unity C#/HLSL compute-displaced octahedral sphere planets with multi-LOD topology caching, crater/ridge height kernels, and UV0 biome/ejecta shading."
 kind: library
 category: worlds-terrain
+platforms:
+  - unity
+  - universal
 tags:
   - procedural-planets
   - compute-shaders

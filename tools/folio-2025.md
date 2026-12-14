@@ -3,6 +3,9 @@ title: Bruno Simon Folio 2025
 tagline: Open-source Three.js/WebGPU portfolio showcasing toroidally wrapped wind-bent grass and real-time scrolling vehicle tracks with snow deformation.
 kind: library
 category: worlds-terrain
+platforms:
+  - threejs
+  - webgl
 tags:
   - threejs
   - webgpu

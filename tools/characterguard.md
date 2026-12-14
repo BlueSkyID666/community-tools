@@ -3,6 +3,9 @@ title: CharacterGuard
 tagline: 'Offline Python voice checker for game writers and AI assistants: catches lines where a character''s dialogue drifts out of voice.'
 kind: tool
 category: narrative-dialogue
+platforms:
+  - universal
+  - unreal
 tags:
 - writing
 - narrative

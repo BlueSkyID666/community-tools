@@ -3,6 +3,8 @@ title: "Wicked Engine (DDGI & Stochastic SSR)"
 tagline: "Production HLSL compute shaders for octahedral Dynamic Diffuse Global Illumination (DDGI) probes and hierarchical stochastic Hi-Z SSR."
 kind: library
 category: rendering-lighting
+platforms:
+  - cpp
 tags:
   - ddgi
   - global-illumination

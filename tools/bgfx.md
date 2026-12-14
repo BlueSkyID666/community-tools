@@ -3,6 +3,10 @@ title: bgfx
 tagline: Cross-platform rendering library featuring packed 64-bit draw/compute sort keys and radix-sorted command submission for low-overhead frame ordering.
 kind: library
 category: rendering-lighting
+platforms:
+  - cpp
+  - webgl
+  - webgpu
 tags:
 - rendering
 - draw-calls

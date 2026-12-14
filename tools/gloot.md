@@ -3,6 +3,8 @@ title: "GLoot"
 tagline: "Composable Godot inventory constraint engine for rotatable spatial grids, stack merging/splitting, weights, and item prototype inheritance."
 kind: library
 category: gameplay-physics
+platforms:
+  - godot
 tags:
   - inventory
   - grid-inventory

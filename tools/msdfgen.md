@@ -3,6 +3,9 @@ title: msdfgen
 tagline: Multi-channel signed distance field (MSDF/MTSDF) generator for razor-sharp GPU text and vector HUD rendering at any zoom level.
 kind: tool
 category: ui-hud
+platforms:
+  - universal
+  - cpp
 tags:
   - msdf
   - mtsdf

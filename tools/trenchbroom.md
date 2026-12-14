@@ -3,6 +3,12 @@ title: TrenchBroom
 tagline: Industry-favorite brush-based 3D level editor built on rock-solid double-precision half-space polyhedron clipping and convex CSG.
 kind: tool
 category: level-design
+platforms:
+  - universal
+  - godot
+  - unity
+  - unreal
+  - threejs
 tags:
   - level-editor
   - brush-geometry

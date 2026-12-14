@@ -3,6 +3,9 @@ title: GPUSorting
 tagline: High-throughput GPU OneSweep radix sort in HLSL and CUDA using upfront histograms and decoupled look-back.
 kind: library
 category: cli-pipeline
+platforms:
+  - cpp
+  - unity
 tags:
   - gpu-sorting
   - radix-sort

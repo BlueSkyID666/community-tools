@@ -3,6 +3,9 @@ title: libtcod
 tagline: Symmetric grid shadowcasting field-of-view and procedural hydrology, climate, and biome world-map generator in C/C++.
 kind: library
 category: gameplay-physics
+platforms:
+  - universal
+  - cpp
 tags:
   - shadowcasting
   - field-of-view

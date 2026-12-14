@@ -3,6 +3,10 @@ title: Ten Minute Physics (GPU Cloth)
 tagline: Matthias Mueller's parallel GPU cloth solver combining graph-colored Gauss-Seidel stretch passes with Jacobi accumulation.
 kind: library
 category: clothing
+platforms:
+  - universal
+  - webgl
+  - threejs
 tags:
 - cloth-simulation
 - pbd

@@ -3,6 +3,8 @@ title: ZetaRay
 tagline: Real-time DX12 path-tracing engine featuring HLSL ReSTIR PT path replay, reconnection shift mappings, and reservoir reuse.
 kind: library
 category: rendering-lighting
+platforms:
+  - cpp
 tags:
 - restir-pt
 - path-tracing

@@ -3,6 +3,9 @@ title: OffsetAllocator
 tagline: Fast O(1) float-binned suballocator for GPU buffers, bindless pools, and virtual heaps using 256 size classes, hierarchical bitmaps, and neighbor coalescing.
 kind: library
 category: cli-pipeline
+platforms:
+  - cpp
+  - universal
 tags:
 - memory-allocator
 - suballocator

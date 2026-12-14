@@ -3,6 +3,9 @@ title: Jolt Physics (Vehicle Suspension)
 tagline: Production C++ rigid-body physics engine featuring effective-mass suspension springs, bump-stop constraints, and anti-roll coupling.
 kind: library
 category: gameplay-physics
+platforms:
+  - universal
+  - cpp
 tags:
 - physics
 - vehicle-suspension

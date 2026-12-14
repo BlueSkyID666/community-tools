@@ -3,6 +3,9 @@ title: littlecity.io
 tagline: TypeScript browser city builder demonstrating age-preserving, frame-budgeted deferred mesh rebuilding (6 ms queue) for hitch-free world edits.
 kind: library
 category: worlds-terrain
+platforms:
+  - threejs
+  - webgl
 tags:
   - city-builder
   - mesh-streaming

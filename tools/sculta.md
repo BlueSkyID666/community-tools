@@ -3,6 +3,13 @@ title: Sculta
 tagline: 1.7 MB native / 0.8 MB WASM pure-Rust headless 3D polyhedral & B-rep CAD engine for AI agents—CLI, WASM, and MCP server.
 kind: tool
 category: modeling-cad
+platforms:
+  - universal
+  - threejs
+  - godot
+  - unity
+  - unreal
+  - rust
 tags:
 - 3d
 - cad

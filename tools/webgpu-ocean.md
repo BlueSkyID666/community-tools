@@ -3,6 +3,8 @@ title: WebGPU-Ocean
 tagline: Real-time 3D MLS-MPM particle-grid fluid simulation in WebGPU/WGSL using signed 32-bit fixed-point atomics.
 kind: library
 category: worlds-terrain
+platforms:
+  - webgpu
 tags:
   - mls-mpm
   - fluid-simulation

@@ -3,6 +3,8 @@ title: BehaviorTree.CPP
 tagline: Battle-tested C++ behavior tree runtime featuring reactive priority rescans, deterministic sibling cancellation, and async leaf lifecycle hooks.
 kind: library
 category: gameplay-physics
+platforms:
+  - cpp
 tags:
 - behavior-tree
 - game-ai

@@ -3,6 +3,10 @@ title: "ProcThreeTree"
 tagline: "Three.js procedural tree growth engine with stable quasi-random limb emergence and octahedral hemisphere impostor atlas capture."
 kind: library
 category: worlds-terrain
+platforms:
+  - threejs
+  - webgl
+  - webgpu
 tags:
   - threejs
   - procedural-trees

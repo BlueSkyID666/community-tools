@@ -3,6 +3,8 @@ title: UnityURPToonLitShaderExample
 tagline: Reference cel-shading and distance-compensated inverted-hull outline shader with depth-bias masking for stylized games.
 kind: library
 category: shaders-vfx
+platforms:
+  - unity
 tags:
   - toon-shader
   - cel-shading

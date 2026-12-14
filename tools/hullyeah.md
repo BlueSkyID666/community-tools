@@ -3,6 +3,13 @@ title: Hullyeah
 tagline: '1.0 MB pure-Rust/WASM 3D mesh conditioner: repairs scans & AI meshes, packs UVs, bakes PBR/ORM maps, LODs, and convex collision hulls.'
 kind: tool
 category: mesh-processing
+platforms:
+  - universal
+  - threejs
+  - godot
+  - unity
+  - unreal
+  - rust
 tags:
 - 3d
 - mesh-repair

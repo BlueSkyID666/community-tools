@@ -3,6 +3,8 @@ title: Proton Scatter
 tagline: Procedural foliage and prop scattering with seeded Poisson-disk sampling, GPU compute relaxation, and batched instancing.
 kind: library
 category: worlds-terrain
+platforms:
+  - godot
 tags:
 - procedural-scatter
 - poisson-disk

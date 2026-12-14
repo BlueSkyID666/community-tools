@@ -3,6 +3,8 @@ title: Gameplay Ability System for Unity
 tagline: Unreal-inspired C# gameplay ability system with tag-gated effects, ordered reversible attribute aggregation, and periodic effect ticking.
 kind: library
 category: gameplay-physics
+platforms:
+  - unity
 tags:
   - gas
   - gameplay-abilities

@@ -3,6 +3,10 @@ title: Brush
 tagline: Differentiable 3D Gaussian Splatting renderer and portable GPU radix argsort engine written in Rust for WebGPU and native targets.
 kind: tool
 category: rendering-lighting
+platforms:
+  - universal
+  - webgpu
+  - rust
 tags:
   - gaussian-splatting
   - webgpu

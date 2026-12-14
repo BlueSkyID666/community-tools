@@ -3,6 +3,9 @@ title: tinybvh
 tagline: Single-header C/C++ BVH builder and ray tracer featuring SIMD binned-SAH trees and Bonsai grid-partitioned parallel construction.
 kind: library
 category: rendering-lighting
+platforms:
+  - cpp
+  - universal
 tags:
   - bvh
   - ray-tracing

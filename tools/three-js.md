@@ -3,6 +3,10 @@ title: Three.js
 tagline: Leading WebGPU and WebGL 3D engine featuring GPU-culled meshlet LODs, BatchedMesh multi-draw, TSL dual-backend shaders, and VXGI.
 kind: library
 category: rendering-lighting
+platforms:
+  - threejs
+  - webgpu
+  - webgl
 tags:
   - threejs
   - webgpu

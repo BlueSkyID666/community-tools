@@ -3,6 +3,8 @@ title: Niagara
 tagline: Arseny Kapoulkine's modern Vulkan GPU-driven renderer demonstrating two-phase Hi-Z reversed-Z occlusion culling and packed discrete meshlet LOD pipelines.
 kind: library
 category: rendering-lighting
+platforms:
+  - cpp
 tags:
 - gpu-driven
 - hi-z-culling

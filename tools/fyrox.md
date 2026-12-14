@@ -3,6 +3,8 @@ title: Fyrox
 tagline: Rust 3D/2D game engine featuring stateful dynamic plugin hot-reloading and format-agnostic bidirectional visitor serialization for scenes and saves.
 kind: library
 category: cli-pipeline
+platforms:
+  - rust
 tags:
 - hot-reload
 - serialization

@@ -3,6 +3,9 @@ title: Luau
 tagline: Fast, sandboxable embeddable scripting VM in C++ with computed-goto dispatch, inline table-slot caching, and PI-paced incremental garbage collection.
 kind: library
 category: cli-pipeline
+platforms:
+  - universal
+  - cpp
 tags:
   - scripting-vm
   - luau

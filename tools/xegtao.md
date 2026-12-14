@@ -3,6 +3,8 @@ title: XeGTAO
 tagline: Intel's Ground-Truth Ambient Occlusion (GTAO) compute pipeline with depth prefiltering, horizon integration, and edge-aware denoising.
 kind: library
 category: rendering-lighting
+platforms:
+  - cpp
 tags:
   - ambient-occlusion
   - gtao

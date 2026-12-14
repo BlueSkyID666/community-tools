@@ -3,6 +3,9 @@ title: SoLoud
 tagline: Portable C++ game audio engine with voice-budgeted mixing, virtual inaudible voice ticking, fixed-point resampling, and nested filterable buses.
 kind: library
 category: audio-sfx
+platforms:
+  - universal
+  - cpp
 tags:
   - audio
   - mixer

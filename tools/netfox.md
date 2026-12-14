@@ -3,6 +3,8 @@ title: Netfox
 tagline: Godot rollback netcode library with bounded tick replay, object liveness rewind, and per-tick freshness tracking.
 kind: library
 category: gameplay-physics
+platforms:
+  - godot
 tags:
 - rollback-netcode
 - multiplayer

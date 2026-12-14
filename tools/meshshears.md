@@ -3,6 +3,12 @@ title: MeshShears
 tagline: Paint on a fused 3D character model in your browser to split body, clothes, and props into separate textured GLB pieces. Works offline.
 kind: tool
 category: mesh-processing
+platforms:
+  - universal
+  - threejs
+  - godot
+  - unity
+  - unreal
 tags:
 - 3d
 - glb

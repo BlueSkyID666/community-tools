@@ -3,6 +3,10 @@ title: "Tracy Profiler"
 tagline: "Nanosecond-resolution C++ frame and zone profiler built on lock-free per-thread SPSC event queues and off-thread compressed streaming."
 kind: tool
 category: cli-pipeline
+platforms:
+  - universal
+  - cpp
+  - rust
 tags:
   - profiler
   - performance

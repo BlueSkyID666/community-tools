@@ -3,6 +3,8 @@ title: "AI Town"
 tagline: "Async TypeScript architecture for LLM-driven NPCs with semantic memory retrieval, recency-importance reranking, and reflection."
 kind: library
 category: narrative-dialogue
+platforms:
+  - universal
 tags:
   - llm-npcs
   - ai-agents

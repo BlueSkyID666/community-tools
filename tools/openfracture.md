@@ -3,6 +3,8 @@ title: OpenFracture
 tagline: Real-time planar mesh fracturing and constrained cap triangulation for destructible props, debris shards, and dual-material breakable geometry.
 kind: library
 category: mesh-processing
+platforms:
+  - unity
 tags:
 - mesh-fracture
 - destruction

@@ -3,6 +3,9 @@ title: Hydraulic Erosion
 tagline: Particle-based hydraulic terrain erosion in C# and HLSL compute shaders for carving realistic gullies, ridges, and alluvial fans.
 kind: library
 category: worlds-terrain
+platforms:
+  - unity
+  - universal
 tags:
   - hydraulic-erosion
   - terrain

@@ -3,6 +3,13 @@ title: Nakama
 tagline: Open-source Go game server featuring an indexed ticket matchmaker with reverse predicate matching and whole-party trimming.
 kind: library
 category: gameplay-physics
+platforms:
+  - universal
+  - threejs
+  - unity
+  - godot
+  - unreal
+  - cpp
 tags:
   - matchmaking
   - multiplayer

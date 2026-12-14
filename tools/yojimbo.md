@@ -3,6 +3,8 @@ title: "Yojimbo"
 tagline: "Production C/C++ game netcode library multiplexing reliable-ordered messages, unreliable snapshots, and fragmented blocks over UDP."
 kind: library
 category: gameplay-physics
+platforms:
+  - cpp
 tags:
   - udp
   - netcode

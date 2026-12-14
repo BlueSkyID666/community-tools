@@ -3,6 +3,8 @@ title: CrashKonijn GOAP
 tagline: Multi-threaded, jobified backward GOAP planner in C# that resolves goal-to-action chains with spatial distance costs.
 kind: library
 category: gameplay-physics
+platforms:
+  - unity
 tags:
 - goap
 - ai-planner

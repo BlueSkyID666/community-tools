@@ -3,6 +3,13 @@ title: BoneDry
 tagline: 1.03 MB pure-Rust/WASM headless 3D & 2D rigging, IK, XPBD cloth/hair, kinematics, and procedural animation engine for AI agents.
 kind: tool
 category: rigging-animation
+platforms:
+  - universal
+  - threejs
+  - godot
+  - unity
+  - unreal
+  - rust
 tags:
 - 3d
 - rigging

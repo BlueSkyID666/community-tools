@@ -3,6 +3,8 @@ title: FoundationGuard
 tagline: 'Deterministic guard rails for AI coding agents: blocks force-pushes, weakened tests, and disabled checks before they happen.'
 kind: tool
 category: agent-guardrails
+platforms:
+  - universal
 tags:
 - ai-agents
 - claude-code

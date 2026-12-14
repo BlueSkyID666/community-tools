@@ -3,6 +3,10 @@ title: Phy (Multi-Engine Three.js Physics)
 tagline: Unified Three.js physics facade abstracting Jolt, Rapier, Ammo, and PhysX behind a Web Worker command batch and segmented Float32Array snapshot protocol.
 kind: library
 category: gameplay-physics
+platforms:
+  - threejs
+  - webgpu
+  - webgl
 tags:
   - physics
   - threejs

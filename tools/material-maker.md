@@ -3,6 +3,12 @@ title: Material Maker
 tagline: Open-source procedural PBR material authoring tool whose graph engine compiles templated node networks into clean GLSL shaders.
 kind: tool
 category: textures-materials
+platforms:
+  - universal
+  - godot
+  - unity
+  - unreal
+  - threejs
 tags:
   - procedural-materials
   - pbr-textures
