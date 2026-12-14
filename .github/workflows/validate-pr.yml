@@ -1,0 +1,31 @@
+name: Validate Community Tools PR
+
+on:
+  pull_request:
+    paths:
+      - "tools/**"
+      - "scripts/**"
+      - ".github/workflows/validate-pr.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Validate tools/*.md and check links
+        run: |
+          python3 scripts/validate_and_build.py \
+            --check-urls \
+            --out dist/manifest.json \
+            --summary-file "$GITHUB_STEP_SUMMARY"

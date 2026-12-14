@@ -1,0 +1,80 @@
+name: Sync Community Tools to directedgames.com
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "tools/**"
+      - "scripts/**"
+      - ".github/workflows/sync-to-site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-community-tools
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Build manifest.json
+        run: |
+          python3 scripts/validate_and_build.py \
+            --out dist/manifest.json \
+            --repo "${GITHUB_REPOSITORY}" \
+            --commit "${GITHUB_SHA}" \
+            --summary-file "$GITHUB_STEP_SUMMARY"
+
+      - name: Push signed manifest to directedgames.com
+        env:
+          SYNC_SECRET: ${{ secrets.DIRECTED_TOOLS_SYNC_SECRET }}
+          SYNC_URL: ${{ vars.DIRECTED_SYNC_URL || 'https://directedgames.com/wp-json/directed/v1/tools/sync' }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, hmac, json, os, sys, urllib.error, urllib.request
+          from pathlib import Path
+
+          secret = os.environ.get("SYNC_SECRET", "").strip()
+          if not secret:
+              print("ERROR: DIRECTED_TOOLS_SYNC_SECRET repo secret is not set.", file=sys.stderr)
+              sys.exit(1)
+
+          url = os.environ["SYNC_URL"].strip()
+          body = Path("dist/manifest.json").read_bytes()
+          sig = "sha256=" + hmac.new(secret.encode("utf-8"), body, hashlib.sha256).hexdigest()
+
+          req = urllib.request.Request(
+              url,
+              data=body,
+              method="POST",
+              headers={
+                  "Content-Type": "application/json",
+                  "Accept": "application/json",
+                  "User-Agent": "DirectedGames-CommunityTools-Sync/1.0",
+                  "X-Directed-Signature-256": sig,
+              },
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  payload = json.loads(resp.read().decode("utf-8"))
+                  print(f"HTTP {resp.status}: synced {payload.get('total')} tool(s) "
+                        f"(added={payload.get('added')}, updated={payload.get('updated')}, "
+                        f"restored={payload.get('restored')}, pulled={payload.get('pulled')})")
+          except urllib.error.HTTPError as e:
+              err_body = e.read().decode("utf-8", errors="replace")
+              print(f"ERROR: Sync failed with HTTP {e.code}: {err_body}", file=sys.stderr)
+              sys.exit(1)
+          PY
