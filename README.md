@@ -5,6 +5,11 @@ This repository powers the verified community tools directory on **[directedgame
 Every file in [`tools/`](tools/) becomes:
 - A searchable, categorized card on **https://directedgames.com/build/**
 - A dedicated showcase page at **https://directedgames.com/tools/\<slug\>/** with your Markdown guide, repository link, install command, and a copyable **"Set it up with your coding agent"** prompt.
+- A clean LLM-readable Markdown spec at **https://directedgames.com/tools/\<slug\>.md** indexed automatically in **https://directedgames.com/llms.txt** and **https://directedgames.com/wp-sitemap.xml**.
+
+### Using this library with an AI coding agent (`SKILL.md`)
+
+Install [`SKILL.md`](SKILL.md) (also served live at **https://directedgames.com/tools-skill.md**) into Claude Code, Codex, Cursor, or another coding agent so it can search `dist/manifest.json` or `/llms.txt`, audit upstream licenses, inspect pinned source files, and cleanly integrate or port open-source game-engine techniques into your project.
 
 When a pull request is reviewed and merged into `main`, GitHub Actions automatically syncs it to `directedgames.com` as **Verified**.
 
