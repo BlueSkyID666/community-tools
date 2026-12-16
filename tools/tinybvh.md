@@ -56,11 +56,12 @@ technology:
   - WebAssembly
 threejs_integration: ready
 related:
-  - instanced-mesh
   - kajiya
   - spark
   - zetaray
+  - uikit
 ---
+
 > Open-source project by **[jbikker](https://github.com/jbikker)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -65,6 +65,7 @@ related:
   - magicarticulate
   - ozz-animation
 ---
+
 > Open-source project by **[pixiv](https://github.com/pixiv)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

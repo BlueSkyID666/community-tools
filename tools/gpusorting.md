@@ -48,10 +48,12 @@ threejs_integration: reference
 feature_compat:
   radix-sort-compute: requires-port
 related:
+  - instanced-mesh
   - meshoptimizer
   - brush
   - three-quarks
 ---
+
 > Open-source project by **[b0nes164](https://github.com/b0nes164)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

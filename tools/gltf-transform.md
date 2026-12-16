@@ -54,7 +54,9 @@ related:
   - meshoptimizer
   - ktx-software
   - draco
+  - instanced-mesh
 ---
+
 > Open-source project by **[donmccurdy](https://github.com/donmccurdy)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -59,6 +59,7 @@ related:
   - babylon-js
   - behaviortree-cpp
 ---
+
 > Open-source project by **[pixijs](https://github.com/pixijs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

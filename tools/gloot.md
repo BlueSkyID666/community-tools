@@ -66,6 +66,7 @@ related:
   - behaviortree-cpp
   - limboai
 ---
+
 > Open-source project by **[peter-kish](https://github.com/peter-kish)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

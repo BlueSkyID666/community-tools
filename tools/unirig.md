@@ -59,6 +59,7 @@ related:
   - meshgrip
   - magicarticulate
 ---
+
 > Open-source project by **[VAST-AI-Research](https://github.com/VAST-AI-Research)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

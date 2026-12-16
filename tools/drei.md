@@ -62,10 +62,11 @@ technology:
 threejs_integration: ready
 related:
   - bgfx
-  - instanced-mesh
   - singularity
   - babylon-js
+  - brush
 ---
+
 > Open-source project by **[pmndrs](https://github.com/pmndrs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

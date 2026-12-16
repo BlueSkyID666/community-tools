@@ -72,6 +72,7 @@ related:
   - debroglie
   - draco
 ---
+
 > Open-source project by **[Auburn](https://github.com/Auburn)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

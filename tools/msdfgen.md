@@ -58,6 +58,7 @@ related:
   - imgui
   - troika-three-text
 ---
+
 > Open-source project by **[Chlumsky](https://github.com/Chlumsky)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

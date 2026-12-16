@@ -64,6 +64,7 @@ related:
   - goap
   - godot-steering-ai-framework
 ---
+
 > Open-source project by **[MirrorNetworking](https://github.com/MirrorNetworking)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

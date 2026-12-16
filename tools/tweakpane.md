@@ -67,6 +67,7 @@ related:
   - libtcod
   - lygia
 ---
+
 > Open-source project by **[cocopon](https://github.com/cocopon)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

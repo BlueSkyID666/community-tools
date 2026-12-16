@@ -72,6 +72,7 @@ related:
   - babylon-js
   - hunyuan3d-part
 ---
+
 > Open-source project by **[MrForExample](https://github.com/MrForExample)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

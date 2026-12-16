@@ -69,6 +69,7 @@ related:
   - hi3dgen
   - hunyuan3d-2
 ---
+
 > Open-source project by **[zjp-shadow](https://github.com/zjp-shadow)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

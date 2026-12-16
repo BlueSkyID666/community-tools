@@ -54,8 +54,8 @@ CURATED: dict[str, dict] = {
         "benchmarks": "112x80x112 8-bit 3D scaffold volume with automated 16x13 wisp temporal-stability regression harness.",
     },
     "threejs-skills": {
-        "capabilities": ["agent-skills", "volumetric-clouds", "weather-precipitation", "dynamic-sky", "foliage-vegetation", "ocean-water", "global-illumination", "physics-vehicles", "character-controller"],
-        "search_terms": ["Three.js r187 WebGPU", "TSL materials", "realistic weather", "blizzard snow rain", "photo sky dome", "clustered lighting", "Jolt driving"],
+        "capabilities": ["agent-skills", "volumetric-clouds", "weather-precipitation", "dynamic-sky", "foliage-vegetation", "ocean-water", "global-illumination", "physics-vehicles", "character-controller", "procedural-cities"],
+        "search_terms": ["Three.js r187 WebGPU", "TSL materials", "realistic weather", "blizzard snow rain", "photo sky dome", "clustered forward lighting", "Jolt driving", "parallax building window interiors", "megacity facades", "far terrain canopy ambient occlusion", "Gerstner ocean planar reflection"],
         "technology": ["Three.js", "WebGPU", "TSL", "Jolt Physics", "JavaScript"],
         "threejs_integration": "ready",
         "feature_compat": {"tsl-materials": "native", "clustered-lighting": "native", "snow-weather": "native", "ocean-water": "native", "indirect-lighting": "experimental"},
@@ -236,11 +236,11 @@ CURATED: dict[str, dict] = {
         "technology": ["Three.js", "TypeScript", "JavaScript"],
         "threejs_integration": "ready",
         "feature_compat": {"bvh-raycast": "native", "webgpu-compatible": "native"},
-        "related": ["three-bvh-csg", "three-gpu-pathtracer", "instancedmesh2", "meshoptimizer"],
+        "related": ["three-bvh-csg", "three-gpu-pathtracer", "instanced-mesh", "meshoptimizer"],
     },
-    "instancedmesh2": {
+    "instanced-mesh": {
         "capabilities": ["webgpu-optimization", "gpu-culling", "instancing", "lod-impostors"],
-        "search_terms": ["frustum culling Three.js", "draw call reduction", "millions of instances", "WebGPU instancing LOD"],
+        "search_terms": ["frustum culling Three.js", "InstancedMesh LOD", "draw call reduction", "millions of instances", "WebGPU instancing LOD"],
         "technology": ["Three.js", "WebGPU", "WebGL", "TypeScript"],
         "threejs_integration": "ready",
         "feature_compat": {"instanced-lod": "native", "frustum-culling": "native", "webgpu": "native"},
@@ -252,7 +252,7 @@ CURATED: dict[str, dict] = {
         "technology": ["HLSL", "WGSL", "WebGPU", "DirectX 12"],
         "threejs_integration": "reference",
         "feature_compat": {"radix-sort-compute": "requires-port"},
-        "related": ["instancedmesh2", "meshoptimizer", "brush", "three-quarks"],
+        "related": ["instanced-mesh", "meshoptimizer", "brush", "three-quarks"],
     },
     "littlecity-io": {
         "capabilities": ["procedural-cities", "living-cities", "level-design", "urban-generation"],
@@ -304,14 +304,14 @@ CURATED: dict[str, dict] = {
         "technology": ["C++", "WebAssembly", "JavaScript"],
         "threejs_integration": "ready",
         "feature_compat": {"wasm-decoder": "native", "lod-simplifier": "native", "meshlets": "native"},
-        "related": ["gltf-transform", "instancedmesh2", "three-mesh-bvh", "draco"],
+        "related": ["gltf-transform", "instanced-mesh", "three-mesh-bvh", "draco"],
     },
     "gltf-transform": {
         "capabilities": ["webgpu-optimization", "glb-compression", "mesh-processing", "textures-materials"],
         "search_terms": ["optimize GLB for web", "KTX2 texture compression", "meshopt Draco pipeline", "reduce draw calls"],
         "technology": ["TypeScript", "Node.js", "JavaScript"],
         "threejs_integration": "ready",
-        "related": ["meshoptimizer", "ktx-software", "draco", "instancedmesh2"],
+        "related": ["meshoptimizer", "ktx-software", "draco", "instanced-mesh"],
     },
     "ktx-software": {
         "capabilities": ["webgpu-optimization", "textures-materials", "gpu-textures"],
@@ -616,7 +616,7 @@ def main() -> int:
     for slug, (path, fm_text, _fm, body) in parsed.items():
         clean_fm = strip_existing_semantic_keys(fm_text)
         sem_yaml = format_semantic_yaml(inferred[slug])
-        new_content = f"---\n{clean_fm}\n{sem_yaml}\n---{body}\n" if not body.startswith("\n") else f"---\n{clean_fm}\n{sem_yaml}\n---{body}\n"
+        new_content = f"---\n{clean_fm}\n{sem_yaml}\n---\n\n{body.lstrip()}\n"
         # Preserve single trailing newline
         new_content = new_content.rstrip("\n") + "\n"
         if new_content != path.read_text(encoding="utf-8"):

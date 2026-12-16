@@ -69,6 +69,7 @@ related:
   - blockbench
   - direct3d-v3
 ---
+
 > Open-source project by **[Stable-X](https://github.com/Stable-X)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

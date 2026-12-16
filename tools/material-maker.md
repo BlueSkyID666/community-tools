@@ -67,6 +67,7 @@ related:
   - tone-js
   - rectpack2d
 ---
+
 > Open-source project by **[RodZill4](https://github.com/RodZill4)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

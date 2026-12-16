@@ -58,6 +58,7 @@ related:
   - comfyui-hunyuan3dwrapper
   - comfyui-trellis2
 ---
+
 > Open-source project by **[dougbinks](https://github.com/dougbinks)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

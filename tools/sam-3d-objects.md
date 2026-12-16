@@ -69,6 +69,7 @@ related:
   - charactergen
   - direct3d-v3
 ---
+
 > Open-source project by **[facebookresearch](https://github.com/facebookresearch)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

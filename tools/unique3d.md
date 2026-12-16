@@ -68,6 +68,7 @@ related:
   - instantmesh
   - triposr
 ---
+
 > Open-source project by **[AiuniAI](https://github.com/AiuniAI)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

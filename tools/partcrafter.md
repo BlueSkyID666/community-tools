@@ -70,6 +70,7 @@ related:
   - hunyuan3d-part
   - comfyui-trellis2
 ---
+
 > Open-source project by **[wgsxm](https://github.com/wgsxm)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

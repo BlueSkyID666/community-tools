@@ -71,6 +71,7 @@ related:
   - charactergen
   - direct3d-v3
 ---
+
 > Open-source project by **[TencentARC](https://github.com/TencentARC)** (Dong-Yang Li et al., SIGGRAPH 2026). Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

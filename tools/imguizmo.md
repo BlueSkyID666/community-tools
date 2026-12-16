@@ -63,6 +63,7 @@ related:
   - offsetallocator
   - webgpu-inspector
 ---
+
 > Open-source project by **[CedricGuillemet](https://github.com/CedricGuillemet)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

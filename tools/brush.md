@@ -66,6 +66,7 @@ related:
   - 3dgrut
   - bgfx
 ---
+
 > Open-source project by **[ArthurBrussee](https://github.com/ArthurBrussee)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

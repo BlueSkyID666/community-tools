@@ -61,6 +61,7 @@ related:
   - three-quarks
   - unityurptoonlitshaderexample
 ---
+
 > Open-source project by **[software-mansion](https://github.com/software-mansion)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

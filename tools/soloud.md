@@ -60,6 +60,7 @@ related:
   - tone-js
   - zzfx
 ---
+
 > Open-source project by **[jarikomppa](https://github.com/jarikomppa)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

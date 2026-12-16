@@ -55,8 +55,10 @@ feature_compat:
 related:
   - three-bvh-csg
   - three-gpu-pathtracer
+  - instanced-mesh
   - meshoptimizer
 ---
+
 > Open-source project by **[gkjohnson](https://github.com/gkjohnson)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

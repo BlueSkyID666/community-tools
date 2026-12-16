@@ -58,6 +58,7 @@ related:
   - yarn-spinner
   - ai-town
 ---
+
 > Open-source project by **[klembot](https://github.com/klembot)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

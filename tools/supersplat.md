@@ -68,6 +68,7 @@ related:
   - comfyui-3d-pack
   - playcanvas-engine
 ---
+
 > Open-source project by **[playcanvas](https://github.com/playcanvas)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

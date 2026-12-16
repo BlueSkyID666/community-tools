@@ -72,6 +72,7 @@ related:
   - kira
   - littlejs
 ---
+
 > Open-source project by **[munificent](https://github.com/munificent)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

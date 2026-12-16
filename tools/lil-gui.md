@@ -66,6 +66,7 @@ related:
   - imgui
   - troika-three-text
 ---
+
 > Open-source project by **[georgealways](https://github.com/georgealways)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

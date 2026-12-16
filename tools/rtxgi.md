@@ -60,6 +60,7 @@ related:
   - gmshaders-radiance-cascades
   - voxel-cone-tracing
 ---
+
 > Open-source project by **[NVIDIA-RTX](https://github.com/NVIDIA-RTX)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

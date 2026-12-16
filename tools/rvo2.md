@@ -53,6 +53,7 @@ related:
   - ai-town
   - godot-steering-ai-framework
 ---
+
 > Open-source project by **[snape](https://github.com/snape)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

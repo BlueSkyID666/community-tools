@@ -35,36 +35,33 @@ agent_prompt: |
   5. Enable `sortObjects = true` only for transparent materials (or opaque front-to-back early-Z when overdraw is heavy), and keep `createEntities: false` unless per-instance `Object3D`-like ergonomics are explicitly needed.
   6. Verify by logging `renderer.info.render.triangles` and `calls` while panning the camera across the world to confirm frustum culling, LOD transitions, and accurate BVH raycast hits.
 capabilities:
-  - lighting-post-processing
-  - global-illumination
-  - foliage-vegetation
-  - wind-simulation
-  - reflections
-  - character-realism
-  - skeletal-rigging
-  - procedural-cities
+  - webgpu-optimization
+  - gpu-culling
+  - instancing
+  - lod-impostors
 search_terms:
-  - photorealistic lighting
-  - real-time rendering
-  - realistic vegetation
-  - procedural foliage
-  - cinematic lighting
-  - post-processing
-  - realistic characters
-  - 3D avatars
-  - procedural cities
-  - urban environments
+  - frustum culling Three.js
+  - InstancedMesh LOD
+  - draw call reduction
+  - millions of instances
+  - WebGPU instancing LOD
 technology:
   - Three.js
   - WebGPU
   - WebGL
+  - TypeScript
 threejs_integration: ready
+feature_compat:
+  instanced-lod: native
+  frustum-culling: native
+  webgpu: native
 related:
-  - tinybvh
-  - drei
-  - kajiya
-  - spark
+  - three-mesh-bvh
+  - meshoptimizer
+  - gpusorting
+  - directed-desert
 ---
+
 > Open-source project by **[agargaro](https://github.com/agargaro)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

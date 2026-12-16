@@ -70,6 +70,7 @@ related:
   - magicarticulate
   - make-it-animatable
 ---
+
 > Open-source project by **[Seed3D](https://github.com/Seed3D)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

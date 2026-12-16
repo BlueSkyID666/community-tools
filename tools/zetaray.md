@@ -67,8 +67,9 @@ related:
   - kajiya
   - xegtao
   - falcor
-  - instanced-mesh
+  - rtxpt
 ---
+
 > Open-source project by **[alipbcs](https://github.com/alipbcs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

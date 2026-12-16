@@ -58,6 +58,7 @@ related:
   - rtxgi
   - postprocessing
 ---
+
 > Open-source project by **[gkjohnson](https://github.com/gkjohnson)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

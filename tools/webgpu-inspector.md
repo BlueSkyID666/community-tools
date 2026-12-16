@@ -62,6 +62,7 @@ related:
   - offsetallocator
   - comfyui-3d-pack
 ---
+
 > Open-source project by **[brendan-duncan](https://github.com/brendan-duncan)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

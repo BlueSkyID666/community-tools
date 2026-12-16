@@ -75,6 +75,7 @@ related:
   - rtxpt
   - zetaray
 ---
+
 > Open-source project by **[turanszkij](https://github.com/turanszkij)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

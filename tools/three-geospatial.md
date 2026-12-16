@@ -66,6 +66,7 @@ related:
   - threejs-skills
 benchmarks: "Precomputed Bruneton atmosphere LUTs native on WebGPURenderer; @takram/three-clouds WebGPU rewrite in progress."
 ---
+
 > Open-source project by **[takram-design-engineering](https://github.com/takram-design-engineering)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

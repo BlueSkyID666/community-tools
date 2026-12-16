@@ -67,6 +67,7 @@ related:
   - rtxcr
 benchmarks: "120 Hz grooming brushes + 60 Hz GPU FTL-XPBD guide solver skinned via RGBA32F DataTexture."
 ---
+
 > Open-source project by **[vibegameengine](https://github.com/vibegameengine)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## What It Solves

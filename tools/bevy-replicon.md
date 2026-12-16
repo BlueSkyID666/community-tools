@@ -56,6 +56,7 @@ related:
   - geckos-io
   - ggpo
 ---
+
 > Open-source project by **[simgine](https://github.com/simgine)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

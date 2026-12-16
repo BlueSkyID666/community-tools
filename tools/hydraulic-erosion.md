@@ -53,6 +53,7 @@ related:
   - rootcause
   - terrain3d-scatter
 ---
+
 > Open-source project by **[SebLague](https://github.com/SebLague)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

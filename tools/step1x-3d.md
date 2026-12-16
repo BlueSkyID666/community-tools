@@ -69,6 +69,7 @@ related:
   - pixal3d
   - sam-3d-objects
 ---
+
 > Open-source project by **[stepfun-ai](https://github.com/stepfun-ai)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

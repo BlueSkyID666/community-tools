@@ -63,6 +63,7 @@ related:
   - ai-town
   - three-mesh-bvh
 ---
+
 > Open-source project by **[isaac-mason](https://github.com/isaac-mason)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -61,6 +61,7 @@ related:
   - scatter
 benchmarks: "Worker-threaded 32m cell scattering directly into Terrain3D native instancer with baked impostors."
 ---
+
 > Open-source GDExtension by **[aL1-robot](https://github.com/aL1-robot)** under the **MIT license**.
 
 ## What It Does

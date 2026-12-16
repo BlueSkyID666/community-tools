@@ -65,6 +65,7 @@ related:
   - sylves
   - godot-voxel
 ---
+
 > Open-source project by **[mxgmn](https://github.com/mxgmn)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

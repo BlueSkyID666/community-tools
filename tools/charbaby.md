@@ -66,6 +66,7 @@ related:
   - charactergen
   - unirig
 ---
+
 > Open-source project by **[Directed Games](https://github.com/directed-games)** under the **MIT license** with **CC0 base meshes**.
 
 ## What It Does

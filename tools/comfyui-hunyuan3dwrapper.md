@@ -73,6 +73,7 @@ related:
   - comfyui-trellis2
   - gltfjsx
 ---
+
 > Open-source project by **[kijai](https://github.com/kijai)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

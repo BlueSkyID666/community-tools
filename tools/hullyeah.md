@@ -55,8 +55,8 @@ technology:
   - Unreal Engine
   - Rust
   - WebAssembly
+  - Python
   - Blender
-  - ComfyUI
 threejs_integration: ready
 related:
   - meshshears
@@ -64,6 +64,7 @@ related:
   - partcrafter
   - rtxmg
 ---
+
 > Created by **[wrong-nebula](https://github.com/wrong-nebula)** · **[wrong.systems](https://wrong.systems/)**. Community tool listed on Directed Games with full attribution to wrong.systems.
 
 ## What it is for (and when you need it)

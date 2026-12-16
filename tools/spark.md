@@ -60,11 +60,12 @@ technology:
   - WebGPU
 threejs_integration: ready
 related:
-  - instanced-mesh
   - tinybvh
   - 3dgrut
   - brush
+  - drei
 ---
+
 > Open-source project by **[sparkjsdev](https://github.com/sparkjsdev)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

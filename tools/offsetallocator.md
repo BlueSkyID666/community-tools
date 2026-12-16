@@ -61,6 +61,7 @@ related:
   - webgpu-inspector
   - comfyui-3d-pack
 ---
+
 > Open-source project by **[sebbbi](https://github.com/sebbbi)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

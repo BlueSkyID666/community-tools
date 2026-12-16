@@ -108,7 +108,7 @@ BENCHMARK_PROMPTS: list[PromptCase] = [
     PromptCase("desert plants rocks and wind Three.js WebGPU", "threejs", "webgpu", "187", ("directed-desert", "threejs-skills", "living-trees")),
     PromptCase("procedural forest scattering and canopy shade", "threejs", "webgpu", "187", ("terrain3d-scatter", "living-trees", "ez-tree", "scatter")),
     PromptCase("far terrain canopy ambient occlusion without shadow pass", "threejs", "webgpu", "187", ("threejs-skills", "directed-desert")),
-    PromptCase("procedural foliage placement for large open worlds", "threejs", "webgpu", "187", ("terrain3d-scatter", "directed-desert", "living-trees", "ez-tree", "instancedmesh2")),
+    PromptCase("procedural foliage placement for large open worlds", "threejs", "webgpu", "187", ("terrain3d-scatter", "directed-desert", "living-trees", "ez-tree", "instanced-mesh")),
 
     # --- 7. Character Realism, Hair & Cloth (10) ---
     PromptCase("character realism hair and cloth simulation", "threejs", "webgpu", "187", ("humanoit", "mesh-2-hair", "frostbitten-hair-webgpu", "nedo", "meshtailor", "charbaby", "rtxcr"), None, True, "character-realism-hair-cloth"),
@@ -147,11 +147,11 @@ BENCHMARK_PROMPTS: list[PromptCase] = [
     PromptCase("interactive car driving physics sandbox WebGPU", "threejs", "webgpu", "187", ("threejs-skills", "folio-2025", "joltphysics", "rapier")),
 
     # --- 10. WebGPU Performance Optimization & Core Infra (10) ---
-    PromptCase("WebGPU performance optimization and draw call reduction", "threejs", "webgpu", "187", ("instancedmesh2", "meshoptimizer", "gltf-transform", "three-mesh-bvh", "ktx-software", "gpusorting"), None, True, "webgpu-performance-optimization"),
-    PromptCase("frustum culling and LOD for InstancedMesh Three.js WebGPU", "threejs", "webgpu", "187", ("instancedmesh2", "three-mesh-bvh")),
+    PromptCase("WebGPU performance optimization and draw call reduction", "threejs", "webgpu", "187", ("instanced-mesh", "meshoptimizer", "gltf-transform", "three-mesh-bvh", "ktx-software", "gpusorting"), None, True, "webgpu-performance-optimization"),
+    PromptCase("frustum culling and LOD for InstancedMesh Three.js WebGPU", "threejs", "webgpu", "187", ("instanced-mesh", "three-mesh-bvh")),
     PromptCase("fast BVH raycasting and triangle collision Three.js", "threejs", "webgpu", "187", ("three-mesh-bvh", "three-bvh-csg")),
     PromptCase("optimize GLB file size meshopt KTX2 compression", "threejs", "webgpu", "187", ("gltf-transform", "meshoptimizer", "ktx-software", "draco")),
-    PromptCase("GPU radix sort WebGPU compute transparency splats", "threejs", "webgpu", "187", ("gpusorting", "instancedmesh2")),
+    PromptCase("GPU radix sort WebGPU compute transparency splats", "threejs", "webgpu", "187", ("gpusorting", "instanced-mesh")),
     PromptCase("meshlet optimization and vertex cache LOD simplifier", "threejs", "webgpu", "187", ("meshoptimizer", "gltf-transform")),
     PromptCase("KTX2 Basis Universal GPU texture compression", "threejs", "webgpu", "187", ("ktx-software", "gltf-transform")),
     PromptCase("3D spatial audio occlusion reverb propagation", "threejs", "webgpu", "187", ("steam-audio", "resonance-audio", "howler-js", "strudel")),

@@ -65,6 +65,7 @@ related:
   - mirror
   - behaviortree-cpp
 ---
+
 > Open-source project by **[foxssake](https://github.com/foxssake)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

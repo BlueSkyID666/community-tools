@@ -60,6 +60,7 @@ related:
   - sylves
   - fluid-sim
 ---
+
 > Open-source project by **[matsuoka-601](https://github.com/matsuoka-601)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

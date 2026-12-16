@@ -62,6 +62,7 @@ related:
   - charactergen
   - direct3d-v3
 ---
+
 > Open-source project by **[Tencent-Hunyuan](https://github.com/Tencent-Hunyuan)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

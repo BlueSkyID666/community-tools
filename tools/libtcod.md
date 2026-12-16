@@ -62,6 +62,7 @@ related:
   - godot-voxel
   - lygia
 ---
+
 > Open-source project by **[libtcod](https://github.com/libtcod)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

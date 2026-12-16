@@ -64,6 +64,7 @@ related:
   - godot-steering-ai-framework
   - mirror
 ---
+
 > Open-source project by **[vleue](https://github.com/vleue)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

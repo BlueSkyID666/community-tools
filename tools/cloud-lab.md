@@ -60,6 +60,7 @@ related:
   - threejs-skills
 benchmarks: "112x80x112 8-bit 3D scaffold volume with automated 16x13 wisp temporal-stability regression harness."
 ---
+
 > Open-source project by **[lovisdotio](https://github.com/lovisdotio)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

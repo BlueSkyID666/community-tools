@@ -63,6 +63,7 @@ related:
   - rtxns
   - 3dgrut
 ---
+
 > Open-source project by **[nerfstudio-project](https://github.com/nerfstudio-project)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -64,6 +64,7 @@ related:
   - drei
   - singularity
 ---
+
 > Open-source project by **[bkaradzic](https://github.com/bkaradzic)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

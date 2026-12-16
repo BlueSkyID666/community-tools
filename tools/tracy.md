@@ -66,6 +66,7 @@ related:
   - comfyui-trellis2
   - enkits
 ---
+
 > Open-source project by **[wolfpld](https://github.com/wolfpld)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

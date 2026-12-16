@@ -48,6 +48,7 @@ related:
   - hauberk
   - workbench
 ---
+
 > Open-source project by **[marian42](https://github.com/marian42)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

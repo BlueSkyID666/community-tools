@@ -73,6 +73,7 @@ related:
   - pixal3d
   - sam-3d-objects
 ---
+
 > Open-source project by **[Seed3D](https://github.com/Seed3D)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

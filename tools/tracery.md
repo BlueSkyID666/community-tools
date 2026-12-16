@@ -64,6 +64,7 @@ related:
   - clipen
   - characterguard
 ---
+
 > Open-source project by **[galaxykate](https://github.com/galaxykate)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

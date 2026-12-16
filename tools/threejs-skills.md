@@ -44,14 +44,19 @@ capabilities:
   - global-illumination
   - physics-vehicles
   - character-controller
+  - procedural-cities
 search_terms:
   - Three.js r187 WebGPU
   - TSL materials
   - realistic weather
   - blizzard snow rain
   - photo sky dome
-  - clustered lighting
+  - clustered forward lighting
   - Jolt driving
+  - parallax building window interiors
+  - megacity facades
+  - far terrain canopy ambient occlusion
+  - Gerstner ocean planar reflection
 technology:
   - Three.js
   - WebGPU
@@ -72,6 +77,7 @@ related:
   - three-geospatial
 benchmarks: "30 Three.js 0.187 WebGPU skills; 64k-flake GPU compute blizzard, 1,500+ clustered lights, 3x3 streamed Jolt terrain."
 ---
+
 > Open-source Agent Skills catalog by **[Ciprian Popescu (wolffe)](https://github.com/wolffe)** under the **MIT license**. Extracted from real browser WebGPU games ([Hard Road](https://hardroad.xyz/) and [Vault 80](https://vault80.com/3d/)).
 
 ## What It Is

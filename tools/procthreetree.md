@@ -59,6 +59,7 @@ related:
   - living-trees
   - directed-desert
 ---
+
 > Open-source project by **[SamG-Coder](https://github.com/SamG-Coder)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

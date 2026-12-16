@@ -66,6 +66,7 @@ related:
   - godot-steering-ai-framework
   - limboai
 ---
+
 > Open-source project by **[BehaviorTree](https://github.com/BehaviorTree)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -57,6 +57,7 @@ related:
   - mirror
   - polyanya
 ---
+
 > Open-source project by **[GDQuest](https://github.com/GDQuest)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

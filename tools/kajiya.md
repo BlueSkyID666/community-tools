@@ -59,8 +59,9 @@ related:
   - zetaray
   - xegtao
   - falcor
-  - instanced-mesh
+  - rtxpt
 ---
+
 > Open-source project by **[EmbarkStudios](https://github.com/EmbarkStudios)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

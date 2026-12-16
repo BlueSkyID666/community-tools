@@ -64,6 +64,7 @@ related:
   - manifold
   - fantasy-map-generator
 ---
+
 > Open-source project by **[Zylann](https://github.com/Zylann)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

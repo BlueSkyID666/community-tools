@@ -67,6 +67,7 @@ related:
   - spector-js
   - stats-gl
 ---
+
 > Open-source project by **[theatre-js](https://github.com/theatre-js)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

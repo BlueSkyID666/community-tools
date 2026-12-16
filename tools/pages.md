@@ -65,6 +65,7 @@ related:
   - sam-3d-objects
   - accesskit
 ---
+
 > Open-source project by **[matthias-research](https://github.com/matthias-research)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

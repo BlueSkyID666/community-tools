@@ -63,6 +63,7 @@ related:
   - sylves
   - webgpu-ocean
 ---
+
 > Open-source project by **[wave-harmonic](https://github.com/wave-harmonic)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

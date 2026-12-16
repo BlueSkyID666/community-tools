@@ -60,6 +60,7 @@ related:
   - comfyui-trellis2
   - enkits
 ---
+
 > Open-source project by **[Orama-Interactive](https://github.com/Orama-Interactive)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

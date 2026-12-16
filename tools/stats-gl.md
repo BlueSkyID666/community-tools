@@ -66,6 +66,7 @@ related:
   - bgfx
   - rtxpt
 ---
+
 > Open-source project by **[RenaudRohlinger](https://github.com/RenaudRohlinger)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

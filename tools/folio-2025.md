@@ -62,6 +62,7 @@ related:
   - directed-desert
   - living-trees
 ---
+
 > Open-source project by **[brunosimon](https://github.com/brunosimon)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

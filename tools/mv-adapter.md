@@ -71,6 +71,7 @@ related:
   - comfyui-hunyuan3dwrapper
   - comfyui-unirig
 ---
+
 > Open-source project by **[huanngzh](https://github.com/huanngzh)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

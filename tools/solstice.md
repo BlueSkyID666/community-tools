@@ -65,6 +65,7 @@ related:
   - threejs-skills
 benchmarks: "16-tap midpoint sun-ray optical depth into RGBA16F shadow map + 256-bin GPU coverage histogram."
 ---
+
 > Open-source project by **[SamG-Coder](https://github.com/SamG-Coder)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

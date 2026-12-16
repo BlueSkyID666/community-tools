@@ -63,6 +63,7 @@ related:
   - three-vrm
   - theatre-js
 ---
+
 > Open-source project by **[guillaumeblanc](https://github.com/guillaumeblanc)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

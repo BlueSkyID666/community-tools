@@ -63,6 +63,7 @@ related:
   - behaviortree-cpp
   - bevy-replicon
 ---
+
 > Open-source project by **[skypjack](https://github.com/skypjack)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

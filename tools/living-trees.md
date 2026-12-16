@@ -62,6 +62,7 @@ related:
   - threejs-skills
 benchmarks: "Pure ES modules with worker-audited leaf contact resolution across 4 tree species."
 ---
+
 > Open-source study and library by **[lovisdotio](https://github.com/lovisdotio)**. Listed in the Directed Games open-source toolkit with full upstream attribution. **License note:** The repository has no root `LICENSE` file (`lib/LICENSE` covers the bundled Three.js core under MIT); confirm licensing with the author before bundling code in commercial projects.
 
 ## What It Does

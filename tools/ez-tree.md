@@ -57,6 +57,7 @@ related:
   - terrain3d-scatter
   - directed-desert
 ---
+
 > Open-source project by **[dgreenheck](https://github.com/dgreenheck)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -61,6 +61,7 @@ related:
   - voxel-cone-tracing
   - rtxdi
 ---
+
 > Open-source project by **[Yaazarai](https://github.com/Yaazarai)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

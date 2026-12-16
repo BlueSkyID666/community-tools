@@ -74,6 +74,7 @@ related:
   - tiny-cuda-nn
   - manifold
 ---
+
 > Open-source project by **[patriciogonzalezvivo](https://github.com/patriciogonzalezvivo)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

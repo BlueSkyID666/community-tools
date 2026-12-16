@@ -70,6 +70,7 @@ related:
   - nedo
 benchmarks: "Browser Three.js 0.181 editor exporting rigged GLB, neutral animation-rig GLB, OBJ, and CSV measurements."
 ---
+
 > Open-source 3D character editor by **[Avetis Zakharyan](https://github.com/azakhary)** under the **MIT license** (original code, docs, and Soft Porcelain v1 texture maps; separately downloaded character packs and optional solvers carry their own upstream licenses in [`LICENSES.md`](https://github.com/azakhary/humanoit/blob/main/LICENSES.md)).
 
 ## What It Does

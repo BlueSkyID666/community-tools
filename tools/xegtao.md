@@ -57,9 +57,10 @@ threejs_integration: reference
 related:
   - kajiya
   - zetaray
-  - instanced-mesh
   - charactergen
+  - unityurptoonlitshaderexample
 ---
+
 > Open-source project by **[GameTechDev](https://github.com/GameTechDev)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

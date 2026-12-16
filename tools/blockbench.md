@@ -69,6 +69,7 @@ related:
   - hunyuan3d-2
   - pixal3d
 ---
+
 > Open-source project by **[JannisX11](https://github.com/JannisX11)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

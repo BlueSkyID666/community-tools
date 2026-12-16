@@ -67,6 +67,7 @@ related:
   - fluid-hierarchical-task-network
   - phy
 ---
+
 > Open-source project by **[jrouwe](https://github.com/jrouwe)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

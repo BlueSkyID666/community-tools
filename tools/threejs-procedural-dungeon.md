@@ -64,6 +64,7 @@ related:
   - drei
   - niagara
 ---
+
 > Open-source project by **[majidmanzarpour](https://github.com/majidmanzarpour)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

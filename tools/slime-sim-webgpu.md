@@ -56,6 +56,7 @@ related:
   - typegpu
   - unityurptoonlitshaderexample
 ---
+
 > Open-source project by **[SuboptimalEng](https://github.com/SuboptimalEng)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games
