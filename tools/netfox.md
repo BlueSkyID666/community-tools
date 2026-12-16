@@ -36,8 +36,35 @@ agent_prompt: |
   4. Preserve the critical invariants: exact-tick input snapshots gate execution, liveness spans inclusive [spawn, despawn] intervals and only destroys subjects when despawn < history_floor, display restoration targets max(0, T - D) after the replay loop, and irreversible VFX/SFX should consult tick freshness.
   5. Verify with a deterministic replay fixture: T=8, H=8, F=3, D=3, arrival=3, actor spawns@4 and despawns@5 with x=10 and inputs +2, +3 -> assert replay window [3,8), states x(5)=12 and x(6)=15, liveness trace deactivate@3 -> activate@4 -> deactivate@6 -> activate@display5, visible x=12, non-fresh second rewind, and destruction only at threshold 6 (not 5).
 verify_note: Reviewed foxssake/netfox rollback coordinator, history server, simulation freshness tracker, and liveness server.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - weather-precipitation
+  - wind-simulation
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic weather
+  - dynamic weather
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - multiplayer netcode
+  - rollback sync
+technology:
+  - Godot
+threejs_integration: reference
+related:
+  - ggrs
+  - gloot
+  - mirror
+  - behaviortree-cpp
 ---
-
 > Open-source project by **[foxssake](https://github.com/foxssake)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

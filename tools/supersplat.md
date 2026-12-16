@@ -38,8 +38,36 @@ agent_prompt: |
   3. Ask me before cloning or installing Node dependencies if we only need a quick manual asset cleanup in the hosted editor.
   4. Verify exported splat files by checking final splat count, coordinate alignment (Y-up / origin grounding), bounding box, and compressed file size—then test runtime loading in our Three.js (Spark) or PlayCanvas scene.
 verify_note: Reviewed playcanvas/supersplat README (MIT; TypeScript WebGL/WebGPU 3DGS editor, hosted at superspl.at/editor, native WebMCP tool contract + llms.txt guides index).
+capabilities:
+  - mesh-processing
+  - webgpu-optimization
+  - volumetric-clouds
+  - cloud-shadows
+  - gaussian-splatting
+  - photorealistic-environments
+search_terms:
+  - mesh repair
+  - LOD decimation
+  - realistic weather
+  - moving cloud cover
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - 3dgs
+  - editor
+  - webgpu
+  - webgl
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+  - TypeScript
+threejs_integration: ready
+related:
+  - draco
+  - babylon-js
+  - comfyui-3d-pack
+  - playcanvas-engine
 ---
-
 > Open-source project by **[playcanvas](https://github.com/playcanvas)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

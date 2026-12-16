@@ -37,8 +37,36 @@ agent_prompt: |
   3. Wrap the orthographic height-capture state save/restore (exclusions, MRT, render target, override material) in a `try/finally` block, and clear uncovered texels to alpha 0 so out-of-footprint or sky pixels are handled safely.
   4. Verify UV mapping orientation `(u, v) = ((x - Cx)/W + 0.5, (z - Cz)/H + 0.5)`, toroidal XZ wrapping (`+S/2` wraps to `-S/2`), strict impact recycling (`Y < sampledY + 0.05`), independent splash cycle placement (`sampledY + 0.06`), and renderer state restoration with deterministic unit/harness tests.
 verify_note: "Reviewed ektogamat/threejs-conference collision heightmap and GPU rain compute shaders at commit 8cc2059."
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - weather-precipitation
+  - wind-simulation
+  - dynamic-sky
+  - atmospheric-scattering
+  - ocean-water
+  - fluid-simulation
+search_terms:
+  - real-time shaders
+  - visual effects
+  - realistic weather
+  - dynamic weather
+  - photorealistic sky
+  - atmospheric scattering
+  - realistic water
+  - ocean waves
+  - procedural terrain
+  - erosion landscape
+technology:
+  - Three.js
+  - WebGPU
+threejs_integration: ready
+related:
+  - lygia
+  - bevy
+  - fluid-hierarchical-task-network
+  - godot-voxel
 ---
-
 > Open-source project by **[ektogamat](https://github.com/ektogamat)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -36,8 +36,36 @@ agent_prompt: |
   4. IMPORTANT PORT HARDENING: Fix four known upstream quirks when porting—use proper x-fast strides (Nx in 2D; Nx, Nx*Ny in 3D) with multi-occupant cell buckets (since cell diagonal exceeds r in 3D at r/sqrt(2)), cap startup seed retries cleanly instead of an infinite OR loop, use an explicit no-neighbor sentinel instead of 99999/999999, and align CPU fallback relaxation to read a frozen position snapshot matching GPU semantics.
   5. Verify with a closed 4x2 planar box fixture (r=1, points (0.5,0,0.5) and (1.5,0,0.5)): assert squared-distance acceptance at exact r=1, 3-iteration snapshot relaxation (steps 0.01, 0.005, 0.0025 -> total 0.0175) placing points at (0.4825,0,0.5) and (1.5175,0,0.5), and 65-point GPU padding parity against CPU reference within 1e-6.
 verify_note: Reviewed HungryProton/scatter Poisson-disk sampler, GLSL relaxation compute shader, and instanced modifier stack.
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - weather-precipitation
+  - wind-simulation
+  - hydraulic-erosion
+  - foliage-vegetation
+  - procedural-cities
+  - living-cities
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic weather
+  - dynamic weather
+  - procedural terrain
+  - erosion landscape
+  - realistic vegetation
+  - procedural foliage
+  - procedural cities
+  - urban environments
+technology:
+  - Godot
+  - GLSL
+threejs_integration: reference
+related:
+  - fantasy-map-generator
+  - mapgen4
+  - solar-system
+  - tiled
 ---
-
 > Open-source project by **[HungryProton](https://github.com/HungryProton)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

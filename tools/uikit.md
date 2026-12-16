@@ -34,8 +34,37 @@ agent_prompt: |
   4. Wire a `Root` (or `Fullscreen`) layout container with Yoga Flexbox properties, update `root.update(delta)` in vanilla Three.js frame loops, and bind interactive states (`hover`, `active`) and scrolling cleanly.
   5. Keep dynamic HUD counters isolated so text updates do not rebuild unrelated layout subtrees every frame.
   6. Verify by testing pointer hover/click accuracy across window resizes (and VR ray pointers if WebXR is enabled) while checking `renderer.info.render.calls` to confirm panels stay batched.
+capabilities:
+  - ui-hud
+  - ui-text
+  - foliage-vegetation
+  - wind-simulation
+  - lighting-post-processing
+  - reflections
+  - character-realism
+  - skeletal-rigging
+search_terms:
+  - game UI
+  - HUD rendering
+  - realistic vegetation
+  - procedural foliage
+  - cinematic lighting
+  - post-processing
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+threejs_integration: ready
+related:
+  - accesskit
+  - instanced-mesh
+  - tinybvh
+  - tweakpane
 ---
-
 > Open-source project by **[pmndrs](https://github.com/pmndrs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -39,8 +39,37 @@ agent_prompt: |
   3. Ask me before cloning into `ComfyUI/custom_nodes/`, running `python install.py`, or downloading multi-GB UniRig/MIA model checkpoints.
   4. Wire a ComfyUI workflow connecting our 3D mesh generator (e.g., `ComfyUI-TRELLIS2` or `ComfyUI-Hunyuan3DWrapper`) into `ComfyUI-UniRig`: default to the **MIA backend for humanoid characters** (fast Mixamo rigs) and **UniRig for non-humanoid creatures/props**.
   5. Verify the exported rigged `.glb`/`.fbx` by testing pose manipulation inside the graph, then inspecting bone hierarchy, skinning deformation, root transform, and max 4 bone influences per vertex in Blender and our target game engine.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - character-realism
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+  - comfyui
+  - auto rigging
+  - unirig
+  - make it animatable
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Blender
+  - ComfyUI
+threejs_integration: ready
+related:
+  - make-it-animatable
+  - meshgrip
+  - unirig
+  - magicarticulate
 ---
-
 > Open-source project by **[PozzettiAndrea](https://github.com/PozzettiAndrea)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

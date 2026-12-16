@@ -35,8 +35,37 @@ agent_prompt: |
   4. Keep Yuka cleanly decoupled from the renderer: attach each Three.js `Object3D` via `entity.setRenderComponent(mesh, sync)` where `sync` copies `entity.worldMatrix` to `mesh.matrix` (with `mesh.matrixAutoUpdate = false`), and step `entityManager.update(delta)` with a clamped fixed/variable timestep.
   5. If the game needs dynamic runtime navmesh baking from arbitrary levels, consider pairing `recast-navigation-js` for navmesh generation with Yuka's steering/FSM/perception layers.
   6. Verify with a deterministic headless simulation test (stepping `EntityManager` without a WebGL context) confirming agents reach waypoints, transition states cleanly, and serialize/deserialize via `toJSON()` / `fromJSON()` without NaN transforms.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - crowd-npcs
+  - navmesh-pathfinding
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+  - multiplayer netcode
+  - rollback sync
+  - game ai
+  - steering behaviors
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+  - JavaScript
+threejs_integration: ready
+related:
+  - behaviortree-cpp
+  - goap
+  - godot-steering-ai-framework
+  - mirror
 ---
-
 > Open-source project by **[Mugen87](https://github.com/Mugen87)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

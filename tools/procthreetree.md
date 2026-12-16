@@ -42,8 +42,23 @@ agent_prompt: |
   3. Capture hemisphere octahedral impostor atlases (`g in 3..13`, tiles `32..1024 px`) incrementally across frames via a persistent cursor, restoring renderer target, clear state, and XR flags inside `try/finally` even on cancellation, and padding tile borders for bleed-free mipmaps.
   4. Verify with deterministic fixtures: at `development = 0` candidate `0` opens while `1` stays closed, at `0.5` both open with identical candidate-0 RNG sequences, doubling leaf density leaves branch transforms byte-identical, and a `3x3` zero-yaw impostor capture places the center tile straight up (`+Y`), corners on the horizon, and leaves renderer state spotless after mid-capture cancellation.
 verify_note: "Reviewed SamG-Coder/ProcThreeTree src/grow.js deterministic branch/leaf seeding and src/impostor.js hemisphere atlas capture at commit b50623b."
+capabilities:
+  - foliage-vegetation
+  - procedural-trees
+  - wind-simulation
+search_terms:
+  - procedural trees
+  - forest generation
+  - tree meshes Three.js
+technology:
+  - Three.js
+  - TypeScript
+threejs_integration: ready
+related:
+  - ez-tree
+  - living-trees
+  - directed-desert
 ---
-
 > Open-source project by **[SamG-Coder](https://github.com/SamG-Coder)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

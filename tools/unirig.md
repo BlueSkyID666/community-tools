@@ -32,8 +32,33 @@ agent_prompt: |
   4. Ask before creating Python/Conda environments, downloading model checkpoints, or modifying existing character asset scripts.
   5. Wire a two-stage pipeline—skeleton tree prediction followed by bone-point cross-attention skinning weight prediction—and add a verification/post-process step clamping max bone influences per vertex to 4 (the WebGL/Three.js GPU skinning limit) and renormalizing weights to sum to `1.0`.
   6. Verify by posing the rigged output mesh through extreme joint rotations (arms, knees, tail/wings) and confirming the exported `.glb` loads into Three.js `SkinnedMesh` without collapsed vertices or inverted bind matrices.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - character-realism
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+  - auto rigging
+  - rigging
+  - skinning
+  - skeletal animation
+technology:
+  - Python
+  - Blender
+threejs_integration: ready
+related:
+  - comfyui-unirig
+  - make-it-animatable
+  - meshgrip
+  - magicarticulate
 ---
-
 > Open-source project by **[VAST-AI-Research](https://github.com/VAST-AI-Research)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

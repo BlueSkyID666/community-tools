@@ -34,8 +34,34 @@ agent_prompt: |
   3. Ask me before installing `warp-lang` or `warp-lang[examples]` into a virtual environment.
   4. Verify installation with a minimal `@wp.kernel` launch + `wp.Tape()` gradient check on CPU or CUDA and confirm deterministic array outputs before scaling up simulations.
 verify_note: Reviewed NVIDIA/warp README (Apache-2.0; Python 3.11+, `warp-lang` PyPI wheels, JIT-compiled differentiable GPU/CPU kernels, PyTorch/JAX interop, foundation for Newton Physics).
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-terrain
+  - hydraulic-erosion
+  - cloth-simulation
+  - character-realism
+  - destruction-fracture
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural terrain
+  - erosion landscape
+  - realistic cloth
+  - garment simulation
+  - destructible environments
+  - real-time fracture
+  - gpu physics
+  - differentiable physics
+technology:
+  - Python
+threejs_integration: adaptation
+related:
+  - bitecs
+  - ecctrl
+  - joltphysics-js
+  - libtcod
 ---
-
 > Open-source project by **[NVIDIA](https://github.com/NVIDIA)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

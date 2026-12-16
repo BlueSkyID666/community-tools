@@ -33,8 +33,34 @@ agent_prompt: |
   4. Preserve reversed-Z (`znear / z`, clear `0.0`), conservative ceiling-division odd-dimension min reduction, frame-local early-submission markers to prevent double draws across phases, strict `< threshold` LOD selection, and 16-bit vs. 32-bit delta-encoded meshlet vertex references.
   5. Verify with deterministic unit fixtures: Hi-Z `8×8` viewport (`sphere (0,0,9), r=1`) rejects against uniform `1/4` depth and emits late when pixel `(3,3)` clears to `0`, plus odd `5×3` edge coverage; meshlet LOD fixture (`view=(0,0,10), scaledR=2, scale=2, lodTarget=1/64`, errors `[0, 1/32, 1/16]`) selects LOD `1` and packs refs `[100,105,102]` + corners `[0,2,1]` into exact words `[0x00050000, 0x00000002, 0x00010200]`.
 verify_note: Reviewed zeux/niagara two-phase Hi-Z culling shaders, meshlet visibility tracking, and packed discrete meshlet LOD cooking at commit 4a6e611.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - procedural-cities
+  - living-cities
+  - webgpu-optimization
+  - lod-impostors
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - gpu driven
+  - hi z culling
+  - occlusion culling
+  - meshlets
+technology:
+  - C++
+  - Vulkan
+threejs_integration: reference
+related:
+  - babylon-js
+  - playcanvas-engine
+  - bgfx
+  - drei
 ---
-
 > Open-source project by **[zeux](https://github.com/zeux)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

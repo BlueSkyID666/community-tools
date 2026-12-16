@@ -36,8 +36,39 @@ agent_prompt: |
   3. Ask before creating the `sam3d-objects` mamba environment, installing `.[dev]` / `.[p3d]` / `.[inference]` + `./patching/hydra`, authenticating Hugging Face (`hf auth login`), or downloading multi-GB gated checkpoints into `checkpoints/hf`.
   4. Wire a repeatable Python script based on `demo.py` / `notebook/demo_single_object.ipynb` (or `demo_multi_object.ipynb` for full-room layout reconstruction) that accepts an RGB image + object segmentation mask(s) and exports either 3D Gaussian Splats (`output["gs"].save_ply(...)`) or textured `.glb` meshes.
   5. Convert/optimize exported meshes through Blender and `glTF-Transform` (decimate, compress textures to WebP/KTX2, normalize real-world meter scale and bottom-center pivot `minY = 0`), then verify occlusion completion, scale, pose alignment, and triangle budget in Three.js or Godot.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - weather-precipitation
+  - wind-simulation
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic weather
+  - dynamic weather
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - pixal3d
+  - blockbench
+  - charactergen
+  - direct3d-v3
 ---
-
 > Open-source project by **[facebookresearch](https://github.com/facebookresearch)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

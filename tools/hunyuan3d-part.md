@@ -39,8 +39,39 @@ agent_prompt: |
   3. Ask me before creating virtual environments, compiling CUDA/point-cloud extensions, or downloading multi-GB Hugging Face weights (`tencent/Hunyuan3D-Part`).
   4. Wire a two-stage CLI pipeline: run P3-SAM to produce native 3D part masks and bounding boxes on a holistic character mesh (e.g., from Hunyuan3D-2 or TRELLIS), then run X-Part (light release) to synthesize complete, non-intersecting sub-part meshes (helmet, pauldrons, cloak, torso, weapon).
   5. Export separated parts as named nodes inside a clean `.glb` or `.fbx`, then optimize UV atlases, triangle budgets, and scale via Blender or `glTF-Transform` and verify part alignment and watertightness before rigging.
+capabilities:
+  - mesh-processing
+  - webgpu-optimization
+  - hair-groom
+  - character-realism
+  - cloth-simulation
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - mesh repair
+  - LOD decimation
+  - realistic hair
+  - character hair
+  - realistic cloth
+  - garment simulation
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - rtxmg
+  - three-vrm
+  - meshshears
+  - partcrafter
 ---
-
 > Open-source project by **[Tencent-Hunyuan](https://github.com/Tencent-Hunyuan)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

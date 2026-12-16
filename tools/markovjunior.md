@@ -36,8 +36,35 @@ agent_prompt: |
   4. Preserve the core rewrite contracts: x-fast 3D indexing (`x + y*W + z*W*H`), allowed-symbol bitmask inputs and `255` wildcard output no-ops, strided full-grid scan on rebuild vs. append-only edit-log scan on incremental turns, `One` swap-removal + revalidation logging only changed cells, and `All` shuffled batch execution checking disjoint *explicit output* footprints without rechecking input overlaps.
   5. Verify with a 4x1x1 fixture (`[A,A,A,A]`, rule `[A,A]->[B,B]`): rebuild samples x=1,3 yielding anchors `[1,0,2]`; forcing `One` slot 0 or `All` order `[1,0,2]` yields `[A,B,B,A]`, logs x=1,2, and sets execution count=1; next call returns false. Also verify disjoint-output `[B,255]` yields `[B,B,B,A]` under order `[1,0,2]`, and incremental discovery after editing `[A,B,A]->[A,A,A]` finds anchors 0 and 1 exactly once.
 verify_note: Reviewed mxgmn/MarkovJunior Rule, RuleNode, OneNode, AllNode, and Node factory implementations.
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - ocean-water
+  - fluid-simulation
+  - hydraulic-erosion
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic water
+  - ocean waves
+  - procedural terrain
+  - erosion landscape
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+technology:
+  - TypeScript
+threejs_integration: adaptation
+related:
+  - webgpu-ocean
+  - crest
+  - sylves
+  - godot-voxel
 ---
-
 > Open-source project by **[mxgmn](https://github.com/mxgmn)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

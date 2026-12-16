@@ -37,8 +37,35 @@ agent_prompt: |
   3. For native integration, choose between the NRI-based `NRDIntegration.h` wrapper (`NRD_NRI=ON`) or binding NRD's API natively to our engine's render graph. For WebGPU/Three.js, study NRD's guide-buffer packing (`NRD.hlsli`), hit-distance reconstruction, and disocclusion math to harden a custom WGSL denoiser.
   4. Ask me before compiling SDK binaries or changing G-buffer formats, and verify guide-buffer encodings (normal, roughness, viewZ, motion vectors) using NRD's built-in validation views before tuning filter radii.
 verify_note: Reviewed NVIDIA-RTX/NRD v4.18.1 README (REBLUR, RELAX, SIGMA, SH/SG modes, D3D12/Vulkan/D3D11 + NRI integration); upstream NVIDIA SDK license applies.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - ray-tracing
+  - reflections
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - global illumination
+  - cinematic lighting
+  - post-processing
+  - denoiser
+  - ray tracing
+  - path tracing
+  - spatio temporal
+  - hlsl
+technology:
+  - C++
+  - Unreal Engine
+  - HLSL
+  - Vulkan
+  - DirectX 12
+threejs_integration: reference
+related:
+  - 3dgrut
+  - falcor
+  - jolteon
+  - kajiya
 ---
-
 > Open-source project by **[NVIDIA-RTX](https://github.com/NVIDIA-RTX)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

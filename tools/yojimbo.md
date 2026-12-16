@@ -38,8 +38,32 @@ agent_prompt: |
   3. Preserve channel budget accounting, reliable block takeover at `oldestUnackedMessageId` (with fragment 0 carrying type/body metadata), ACK-driven retirement of message lists and individual fragment bits, and parse-before-apply validation.
   4. Verify with a fake-clock test harness: reproduce the 128-byte rounded / 150-byte block (`F=64` -> `64, 64, 22` bytes) out-of-order delivery + dropped-fragment retry fixture, out-of-order reliable delivery (`1, 0, 0`), 65535->0 wraparound, truncated-packet rejection, and zero leaked references after `Reset`.
 verify_note: "Reviewed mas-bandwidth/yojimbo connection packet packing, sequence buffers, reliable-ordered block fragmentation, and unreliable channels at commit 5cbbe94."
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - udp
+  - netcode
+  - multiplayer
+  - cpp
+technology:
+  - C++
+threejs_integration: reference
+related:
+  - bevy-replicon
+  - box2d
+  - colyseus
+  - geckos-io
 ---
-
 > Open-source project by **[mas-bandwidth](https://github.com/mas-bandwidth)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

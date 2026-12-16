@@ -39,8 +39,40 @@ agent_prompt: |
   3. Ask me before cloning into `ComfyUI/custom_nodes/`, compiling C++/CUDA rasterizer extensions, installing optional BPT (`bpt-8-16-500m.pt`), or downloading multi-GB safetensors checkpoints into `ComfyUI/models/diffusion_models/`.
   4. Wire a reproducible ComfyUI graph separating shape generation (`Hunyuan3D-DiT`) from multi-view texture baking (`Hunyuan3D-Paint` + optional vertex inpainting), with clean `.glb` export and optional upstream multi-view conditioning from `ComfyUI-MVAdapter`.
   5. Verify UV unwrapping quality (note upstream `xatlas` high-poly notes), texture seam continuity, polygon count, and scale on the exported `.glb` in Blender and Directed's GLB Viewer.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+  - spatial audio
+  - procedural SFX
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - ComfyUI
+threejs_integration: ready
+related:
+  - comfyui-3d-pack
+  - comfyui-mvadapter
+  - comfyui-trellis2
+  - gltfjsx
 ---
-
 > Open-source project by **[kijai](https://github.com/kijai)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

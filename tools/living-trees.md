@@ -35,8 +35,33 @@ agent_prompt: |
   3. Before modifying scene or foliage code, check our scene's Three.js version, world units (SI meters, Y-up), draw-call/leaf-instance budget, and shared wind vector contract so integrating `forest/index.js` or headless `lib/tree.js` does not break our build or frame budget.
   4. Ask whether I want to run the local WebGL 2 studio (`python3 -m http.server 8072 --bind 127.0.0.1`) and Node tests (`npm install && npm test`), or wire the headless simulation module (`lib/tree.js`) into an existing scene.
   5. Verify determinism and performance by running `npm test` and checking frame times across species presets (red maple, English oak, silver birch, weeping willow).
+capabilities:
+  - foliage-vegetation
+  - wind-simulation
+  - procedural-trees
+  - leaf-physics
+search_terms:
+  - realistic vegetation
+  - wind blown trees
+  - procedural trees
+  - swaying leaves
+  - forest wind simulation
+technology:
+  - Three.js
+  - WebGL
+  - JavaScript
+threejs_integration: adaptation
+feature_compat:
+  threejs-webgl: native
+  webgpu-tsl: requires-port
+  headless-simulation: native
+related:
+  - ez-tree
+  - procthreetree
+  - directed-desert
+  - threejs-skills
+benchmarks: "Pure ES modules with worker-audited leaf contact resolution across 4 tree species."
 ---
-
 > Open-source study and library by **[lovisdotio](https://github.com/lovisdotio)**. Listed in the Directed Games open-source toolkit with full upstream attribution. **License note:** The repository has no root `LICENSE` file (`lib/LICENSE` covers the bundled Three.js core under MIT); confirm licensing with the author before bundling code in commercial projects.
 
 ## What It Does

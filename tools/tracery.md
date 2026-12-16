@@ -35,8 +35,35 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing dialogue/localization files.
   5. Preserve key contracts: select a tag's rule *before* running its pre-actions, push/pop scoped action frames cleanly (fixing double-pop hazards on nested actions), unwind stacks on failure/cancellation, enforce depth and node-visit budgets, and apply modifiers left-to-right after child concatenation.
   6. Verify with deterministic seeded fixtures: `#[chosen:#name#]pair.inQuotes#` producing `"Lin meets Lin"`, lookup-order test `#[x:new]x#/#x#` yielding `old/old`, and stack-cleanup checks on nested actions and recursive depth exhaustion.
+capabilities:
+  - narrative-dialogue
+  - crowd-npcs
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+  - navmesh-pathfinding
+search_terms:
+  - branching dialogue
+  - game narrative
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+  - procgen
+  - grammar
+technology:
+  - Three.js
+  - JavaScript
+threejs_integration: ready
+related:
+  - ink
+  - recastnavigation
+  - clipen
+  - characterguard
 ---
-
 > Open-source project by **[galaxykate](https://github.com/galaxykate)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

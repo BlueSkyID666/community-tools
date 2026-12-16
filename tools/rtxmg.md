@@ -36,8 +36,37 @@ agent_prompt: |
   3. Ask me before downloading massive demo datasets (note: the Zorah Textured glTF scene is a 70 GB archive / ~79 GB extracted and peaks at up to 64 GB RAM during initial LOD baking—use `--bake-workers <n>` if memory-constrained).
   4. Verify smaller scenes first (`amy_kitchenset.scene.json` or `amy_abeautifulgame.scene.json`), inspecting the Profiler and VRAM Budget windows to confirm steady frame times and CLAS memory caps.
 verify_note: Reviewed NVIDIA-RTX/RTXMG README (DX12 DXR/NVAPI & Vulkan VK_NV_cluster_acceleration_structure; Cluster LOD streaming + Cluster Tessellation, BLAS sharing/merging, Zorah 1.6B-tri sample); upstream NVIDIA SDK license applies.
+capabilities:
+  - mesh-processing
+  - webgpu-optimization
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+  - lod-impostors
+search_terms:
+  - mesh repair
+  - LOD decimation
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - mega geometry
+  - cluster lod
+technology:
+  - C++
+  - Unreal Engine
+  - Vulkan
+  - DirectX 12
+threejs_integration: reference
+related:
+  - hunyuan3d-part
+  - hullyeah
+  - comfyui-3d-pack
+  - comfyui-hunyuan3dwrapper
 ---
-
 > Open-source project by **[NVIDIA-RTX](https://github.com/NVIDIA-RTX)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

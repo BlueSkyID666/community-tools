@@ -38,8 +38,35 @@ agent_prompt: |
   3. Ask whether I want to run the interactive browser studio (`npm run dev` on port 3000) for sculpting with Comb/Cut/Delete/Smooth/Pinch/Grow/Puff brushes, or wire the headless TypeScript API (`convertMeshToHair`, `serializeToAlembicOgawa`) into an automated asset script.
   4. Ask before adding dependencies, modifying build configs, or overwriting existing character assets.
   5. Verify the exported `.glb` (in directedgames.com/viewer/) or `.abc`/`.obj` groom loads cleanly with expected zone groups (`head_hair`, `mustache`, `beard`, `stubble`, `eyebrows`) and triangle/strand budgets.
+capabilities:
+  - hair-groom
+  - cloth-simulation
+  - strand-hair
+  - xpbd-physics
+search_terms:
+  - realistic hair
+  - 3D hair grooming
+  - facial hair beard
+  - WebGPU hair strands
+  - UE5 Alembic groom
+technology:
+  - Three.js
+  - WebGPU
+  - TSL
+  - TypeScript
+threejs_integration: ready
+feature_compat:
+  webgpu-strands: native
+  xpbd-hair-physics: native
+  glb-export: native
+  alembic-export: native
+related:
+  - frostbitten-hair-webgpu
+  - humanoit
+  - charbaby
+  - rtxcr
+benchmarks: "120 Hz grooming brushes + 60 Hz GPU FTL-XPBD guide solver skinned via RGBA32F DataTexture."
 ---
-
 > Open-source project by **[vibegameengine](https://github.com/vibegameengine)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## What It Solves

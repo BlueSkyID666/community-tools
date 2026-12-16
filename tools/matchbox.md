@@ -39,8 +39,34 @@ agent_prompt: |
   3. Register incoming peers in the signaling room *before* broadcasting `NewPeer` to avoid join races, buffer early remote ICE candidates on both browser and native sides, and ensure established peer-to-peer sessions keep running even if the signaling WebSocket drops.
   4. Verify with local two-peer tests: reject empty channel tables, confirm `Connected` waits for all channels (e.g., ID 1 opens before ID 0), test byte-exact binary delivery isolated per channel, verify signaling dial retry intervals (0, 3, 6 s), and confirm established peers survive signaling disconnect while signaling errors before any peer connects terminate the socket with that error.
 verify_note: "Reviewed johanhelsing/matchbox full-mesh signaller, socket builder, and WASM/native WebRTC backends at commit 02ca848."
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - webrtc
+  - netcode
+  - multiplayer
+  - rust
+technology:
+  - Rust
+  - TypeScript
+  - WebAssembly
+threejs_integration: ready
+related:
+  - bevy-replicon
+  - box2d
+  - colyseus
+  - geckos-io
 ---
-
 > Open-source project by **[johanhelsing](https://github.com/johanhelsing)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

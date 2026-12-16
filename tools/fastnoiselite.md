@@ -36,8 +36,42 @@ agent_prompt: |
   4. Preserve deterministic unsigned 32-bit wrapping hash arithmetic, explicit coordinate-transform steps (including XY/XZ plane improvement in 3D), and separate accumulator vs. lookup coordinates in progressive/independent domain warping.
   5. Verify the implementation with unit tests: check progressive vs. independent warp divergence on a synthetic 2-octave linear vector field, verify negative-lattice floor boundaries, confirm OpenSimplex2 single-site analytic output at `(1/32, -1/32)` with seed `0`, and check shared-face continuity on BasicGrid within `1e-6`.
 verify_note: Reviewed Auburn/FastNoiseLite C, C++, and GLSL kernels for OpenSimplex2/2S and fractal domain warping.
+capabilities:
+  - textures-materials
+  - pbr-materials
+  - volumetric-clouds
+  - cloud-shadows
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+search_terms:
+  - PBR textures
+  - procedural materials
+  - realistic weather
+  - moving cloud cover
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - procedural terrain
+  - erosion landscape
+  - realistic characters
+technology:
+  - Three.js
+  - Unity
+  - Godot
+  - Unreal Engine
+  - Rust
+  - C++
+  - TSL
+  - WGSL
+threejs_integration: ready
+related:
+  - material-maker
+  - bonedry
+  - debroglie
+  - draco
 ---
-
 > Open-source project by **[Auburn](https://github.com/Auburn)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

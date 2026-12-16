@@ -34,8 +34,33 @@ agent_prompt: |
   3. Remind me to close the Godot editor before copying or updating `addons/terrain3d_scatter` from a GitHub Release archive (not GitHub's source ZIP) next to `addons/terrain_3d`, or ask if I want to build from source with SCons.
   4. Ask before modifying scene trees or overwriting existing `ScatterProfile` / `TerrainArea` / `TerrainPath` resources.
   5. Use `addons/terrain3d_scatter/example_setup.gd` as reference to wire up an initial `TerrainScatter` + `TerrainArea` + `ScatterProfile`, then verify the Output panel logs `Terrain3D Scatter <version>` with no warnings.
+capabilities:
+  - foliage-vegetation
+  - procedural-terrain
+  - wind-simulation
+  - lod-impostors
+  - rivers-roads
+search_terms:
+  - procedural foliage scattering
+  - impostor LODs
+  - Godot terrain vegetation
+  - roads and rivers
+  - open world biome scatter
+technology:
+  - Godot
+  - C++
+  - GDExtension
+threejs_integration: reference
+feature_compat:
+  godot-terrain3d: native
+  impostor-baking: requires-port
+related:
+  - living-trees
+  - directed-desert
+  - hydraulic-erosion
+  - scatter
+benchmarks: "Worker-threaded 32m cell scattering directly into Terrain3D native instancer with baked impostors."
 ---
-
 > Open-source GDExtension by **[aL1-robot](https://github.com/aL1-robot)** under the **MIT license**.
 
 ## What It Does

@@ -33,8 +33,39 @@ agent_prompt: |
   4. Always import from granular `@babylonjs/core/...` ES6 subpaths (e.g., `@babylonjs/core/Engines/webgpuEngine`, `@babylonjs/core/Meshes/meshBuilder`) instead of barrel-importing the entire library so Vite/Rollup tree-shaking strips unused features.
   5. Register side-effect modules explicitly when needed (e.g., `@babylonjs/loaders/glTF`, `@babylonjs/core/Loading/sceneLoader`) and keep `@babylonjs/inspector` dynamically imported behind `import.meta.env.DEV`.
   6. Verify by testing clean engine/scene disposal, resize handling (`engine.resize()`), WebGPU-to-WebGL2 fallback behavior, and production bundle size.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - gaussian-splatting
+  - photorealistic-environments
+  - procedural-cities
+  - living-cities
+  - webgpu-optimization
+  - lod-impostors
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - multiplayer netcode
+  - rollback sync
+technology:
+  - WebGPU
+  - WebGL
+  - WGSL
+  - TypeScript
+  - WebAssembly
+threejs_integration: ready
+related:
+  - playcanvas-engine
+  - brush
+  - niagara
+  - bgfx
 ---
-
 > Open-source project by **[BabylonJS](https://github.com/BabylonJS)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

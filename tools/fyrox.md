@@ -33,8 +33,31 @@ agent_prompt: |
   4. When porting, keep filesystem watching strictly signaling-only (swap on the engine thread at a frame boundary), stage deserialization into an isolated scene before publishing, and enforce bounded allocation and depth limits.
   5. Verify with automated tests: hot-swap two plugin revisions preserving node handles `(4,1)` and script slot `1` while advancing the updated behavior; round-trip the 55-byte `FBAF` binary and `FTAX:0;` text fixture (`Scene.X = 300`), reject truncated streams and duplicate writes, and enforce max nesting depth.
 verify_note: Reviewed FyroxEngine/Fyrox dynamic plugin hot-reload and visitor binary/text serialization modules at commit ab0bc08.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - procedural cities
+  - urban environments
+  - hot reload
+  - serialization
+  - save load
+  - scene graph
+  - rust
+  - game engine
+technology:
+  - Rust
+threejs_integration: reference
+related:
+  - comfyui-3d-pack
+  - comfyui-hunyuan3dwrapper
+  - comfyui-trellis2
+  - enkits
 ---
-
 > Open-source project by **[FyroxEngine](https://github.com/FyroxEngine)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

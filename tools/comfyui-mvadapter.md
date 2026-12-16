@@ -39,8 +39,39 @@ agent_prompt: |
   3. Ask me before cloning into `ComfyUI/custom_nodes/`, installing `requirements.txt`, or triggering Hugging Face auto-downloads of SDXL and MV-Adapter safetensors weights.
   4. Wire a repeatable turnaround workflow using either Diffusers checkpoints (`stabilityai/stable-diffusion-xl-base-1.0`) or local LDM `.safetensors` checkpoints (`Ldm**Loader`) with optional style LoRAs, ControlNet guidance, and perspective selection (e.g., 2-view front/back or 4–6 view orthographic sheets).
   5. Feed the resulting consistent multi-view character renders into downstream 3D mesh generators (such as `ComfyUI-Hunyuan3DWrapper` MV mode or `ComfyUI-3D-Pack`) and verify view consistency and clean alpha backgrounds before reconstruction.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - hair-groom
+  - character-realism
+  - skeletal-rigging
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - realistic hair
+  - character hair
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+  - comfyui
+  - mv adapter
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - ComfyUI
+threejs_integration: ready
+related:
+  - comfyui-hunyuan3dwrapper
+  - meshbarber
+  - hullyeah
+  - meshshears
 ---
-
 > Open-source project by **[huanngzh](https://github.com/huanngzh)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

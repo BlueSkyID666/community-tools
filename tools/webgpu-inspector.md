@@ -33,8 +33,35 @@ agent_prompt: |
   4. Help the user add descriptive `.label` strings to `GPUDevice` resources (`createBuffer`, `createTexture`, `createRenderPipeline`, `createComputePipeline`, `beginRenderPass`, `beginComputePass`) and `pushDebugGroup` / `popDebugGroup` markers so captured frames in WebGPU Inspector are immediately readable.
   5. Do not leave verbose debug readbacks or heavy inspector hooks enabled in production builds; gate optional debug labels or hooks behind `import.meta.env.DEV`.
   6. Verify by capturing a live frame in the WebGPU Inspector DevTools panel and confirming labeled passes, shader WGSL source, bind groups, and buffer contents match expected game state.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - procedural-cities
+  - living-cities
+  - lod-impostors
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - webgpu
+  - debugger
+  - devtools
+  - frame capture
+technology:
+  - WebGPU
+  - Three.js
+  - WGSL
+  - JavaScript
+threejs_integration: ready
+related:
+  - gltfjsx
+  - imguizmo
+  - offsetallocator
+  - comfyui-3d-pack
 ---
-
 > Open-source project by **[brendan-duncan](https://github.com/brendan-duncan)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

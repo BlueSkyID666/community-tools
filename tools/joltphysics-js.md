@@ -35,8 +35,38 @@ agent_prompt: |
   4. Initialize `Jolt` asynchronously once, configure `ObjectLayerPairFilterTable`, `BroadPhaseLayerInterfaceTable`, and `JoltInterface`, and step physics inside a clamped fixed-timestep accumulator (`joltInterface.Step(dt, subSteps)`) before copying rigid-body transforms (`GetPosition()`, `GetRotation()`) into Three.js meshes.
   5. Enforce strict Emscripten heap hygiene: wrap temporary `Jolt.Vec3`, `Jolt.Quat`, `Jolt.RVec3`, and `BodyCreationSettings` objects with `Jolt.destroy(obj)` immediately after use—or reuse pre-allocated scratch instances—so WASM memory never leaks.
   6. Verify with a stress test (100+ stacked rigid bodies + static `MeshShape` terrain + `CharacterVirtual` or vehicle) checking stable 60 fps, accurate Three.js visual-to-collider alignment, and flat WASM heap usage over 5 minutes of spawning/despawning bodies.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - cloth-simulation
+  - character-realism
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - realistic cloth
+  - garment simulation
+  - realistic characters
+  - 3D avatars
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - WebAssembly
+threejs_integration: ready
+related:
+  - newton
+  - ecctrl
+  - fluid-hierarchical-task-network
+  - phy
 ---
-
 > Open-source project by **[jrouwe](https://github.com/jrouwe)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -35,8 +35,30 @@ agent_prompt: |
   3. For native C++/HLSL engines, inspect `Libraries/Rtxdi` (host setup utilities + DI/GI/PT shader includes) and start from `Samples/MinimalSample` before adding denoisers like NRD ReLAX. For browser/WebGPU projects, extract the lightweight reservoir struct, Weighted Reservoir Sampling (WRS), and temporal/spatial reuse passes into WGSL compute shaders rather than compiling C++/Donut samples.
   4. Ask me before cloning large asset/NRD/DLSS submodules or modifying existing render passes, and verify energy conservation and unbiasedness (check MIS weights and boiling-filter / temporal history clamping) against a reference multi-sample render.
 verify_note: Reviewed NVIDIA-RTX/RTXDI v3.2.0 README (ReSTIR DI, GI, and v3.0+ ReSTIR PT; integrable RTXDI-Library + MinimalSample/FullSample); upstream NVIDIA SDK license applies.
+capabilities:
+  - global-illumination
+  - restir
+  - many-lights
+  - lighting-post-processing
+search_terms:
+  - ReSTIR direct illumination
+  - thousands of dynamic lights
+  - photorealistic city lighting
+  - ray traced shadows
+technology:
+  - C++
+  - HLSL
+  - DirectX 12
+  - Vulkan
+threejs_integration: reference
+feature_compat:
+  restir-di: requires-port
+related:
+  - rtxgi
+  - directed-lighting
+  - threejs-skills
+  - three-gpu-pathtracer
 ---
-
 > Open-source project by **[NVIDIA-RTX](https://github.com/NVIDIA-RTX)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

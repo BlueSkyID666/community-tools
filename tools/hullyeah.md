@@ -29,8 +29,41 @@ author:
   name: wrong-nebula (wrong.systems)
   url: https://wrong.systems/
 verify_note: Reviewed wrong-nebula/hullyeah repository and wrong.systems documentation.
+capabilities:
+  - mesh-processing
+  - webgpu-optimization
+  - character-realism
+  - skeletal-rigging
+  - lod-impostors
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - mesh repair
+  - LOD decimation
+  - realistic characters
+  - 3D avatars
+  - WebGPU performance
+  - draw call optimization
+  - AI 3D asset generation
+  - GLB pipeline
+  - uv atlas
+  - lod
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Rust
+  - WebAssembly
+  - Blender
+  - ComfyUI
+threejs_integration: ready
+related:
+  - meshshears
+  - meshbarber
+  - partcrafter
+  - rtxmg
 ---
-
 > Created by **[wrong-nebula](https://github.com/wrong-nebula)** · **[wrong.systems](https://wrong.systems/)**. Community tool listed on Directed Games with full attribution to wrong.systems.
 
 ## What it is for (and when you need it)

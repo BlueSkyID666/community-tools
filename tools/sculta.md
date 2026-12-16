@@ -29,8 +29,40 @@ author:
   name: wrong-nebula (wrong.systems)
   url: https://wrong.systems/
 verify_note: Reviewed wrong-nebula/sculta repository and wrong.systems documentation.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - ocean-water
+  - fluid-simulation
+  - procedural-cities
+  - living-cities
+  - image-to-3d
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic water
+  - ocean waves
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+  - cad
+  - rust
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Rust
+  - WebAssembly
+  - Blender
+threejs_integration: ready
+related:
+  - triposg
+  - hunyuan3d-2
+  - triposr
+  - blockbench
 ---
-
 > Created by **[wrong-nebula](https://github.com/wrong-nebula)** · **[wrong.systems](https://wrong.systems/)**. Community tool listed on Directed Games with full attribution to wrong.systems.
 
 ## What it is for (and when you need it)

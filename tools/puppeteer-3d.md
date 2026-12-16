@@ -39,8 +39,37 @@ agent_prompt: |
   3. Ask me before creating a Conda environment, compiling CUDA wheels (`flash-attn`, `torch-scatter`, `pytorch3d`), or downloading multi-GB checkpoints from `Seed3D/Puppeteer`.
   4. Wire a reproducible rigging pass (`demo_rigging.sh` / per-stage `skeleton` and `skinning` commands) followed by `python export.py --mesh <input.obj> --rig results/final_rigging/<name>.txt --output <name>.fbx`, and optionally convert to `.glb` for Three.js/WebGPU.
   5. If video-guided animation (`demo_animation.sh`) is requested, document the differentiable optimization runtime and verify exported rig joint hierarchies, skinning weight normalization, and mesh deformation in Blender and our target engine.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - weather-precipitation
+  - wind-simulation
+  - foliage-vegetation
+  - character-realism
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic weather
+  - dynamic weather
+  - realistic vegetation
+  - procedural foliage
+  - realistic characters
+  - 3D avatars
+  - auto rigging
+  - skeleton generation
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - motion-matching
+  - bonedry
+  - magicarticulate
+  - make-it-animatable
 ---
-
 > Open-source project by **[Seed3D](https://github.com/Seed3D)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

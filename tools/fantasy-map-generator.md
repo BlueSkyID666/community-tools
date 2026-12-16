@@ -38,8 +38,35 @@ agent_prompt: |
   3. Preserve immutable corpus arrays (since caches key on array/object identity), UTF-16 length accounting, boundary-padded trigram strangeness scoring, strict-to-unrestricted template layout relaxation, and batch collision tracking.
   4. Verify with deterministic tests covering one-entry Markov chains, part-length and total-length fit checks (`total <= 2 * max` and each part `<= max`), collision-driven salt advancement, and bounded 12-attempt proper-name fallback.
 verify_note: "Reviewed Azgaar/Fantasy-Map-Generator society naming, Markov corpora, lexicon, and toponym modules at commit 65c74ff."
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - weather-precipitation
+  - wind-simulation
+  - hydraulic-erosion
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic weather
+  - dynamic weather
+  - procedural terrain
+  - erosion landscape
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - TypeScript
+threejs_integration: ready
+related:
+  - solar-system
+  - scatter
+  - ecctrl
+  - crest
 ---
-
 > Open-source project by **[Azgaar](https://github.com/Azgaar)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

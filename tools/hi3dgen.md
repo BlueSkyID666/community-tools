@@ -36,8 +36,39 @@ agent_prompt: |
   3. Ask before creating the `stablex` Conda environment or downloading multi-GB Hugging Face checkpoints (normal predictor + Hi3DGen geometry weights).
   4. Launch `python app.py` for interactive verification or build a clean headless Python script invoking the normal-bridging predictor (`StableNormal` / normal bridge) followed by Hi3DGen sparse-latent geometry decoding to `.glb`/`.obj`.
   5. Because Hi3DGen focuses on ultra-crisp untextured geometry (reliefs, cloth folds, armor details, facial structure), bake high-poly detail into tangent-space normal maps onto a decimated low-poly game cage via Blender or Hullyeah, compress with `glTF-Transform`, and verify silhouette, scale, and triangle budget in Three.js or Godot.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - lighting-post-processing
+  - reflections
+  - hair-groom
+  - character-realism
+  - cloth-simulation
+  - skeletal-rigging
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - cinematic lighting
+  - post-processing
+  - realistic hair
+  - character hair
+  - realistic cloth
+  - garment simulation
+  - realistic characters
+  - 3D avatars
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - charactergen
+  - unique3d
+  - blockbench
+  - direct3d-v3
 ---
-
 > Open-source project by **[Stable-X](https://github.com/Stable-X)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

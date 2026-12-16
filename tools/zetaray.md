@@ -36,8 +36,39 @@ agent_prompt: |
   4. When porting to WebGPU/WGSL, Three.js custom ray tracers, or native engines, start with unpacked reservoir/context structs and a Lambertian directional-light baseline before enabling temporal reprojection or packed formats.
   5. Verify with a deterministic unit harness: check reservoir selection weight updates (including finite zero-weight offers incrementing M and NaN/Inf rejection), verify Case 1 Jacobian scaling across connection distances, confirm k=2 triggers zero prefix traces while k=3 triggers one, and validate local RGB fallback when neighbor lookup or anchor IDs fail.
 verify_note: Reviewed alipbcs/ZetaRay ReSTIR PT HLSL passes, reservoir updates, and shift-mapping reconnection headers.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - global illumination
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - restir pt
+technology:
+  - C++
+  - WGSL
+  - GLSL
+  - HLSL
+  - DirectX 12
+threejs_integration: reference
+related:
+  - kajiya
+  - xegtao
+  - falcor
+  - instanced-mesh
 ---
-
 > Open-source project by **[alipbcs](https://github.com/alipbcs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

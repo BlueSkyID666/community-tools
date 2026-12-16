@@ -33,8 +33,34 @@ agent_prompt: |
   4. Instantiate `Text` (or `BatchedText` for many labels), configure `font`, `fontSize`, `anchorX`, `anchorY`, `maxWidth`, and outline/stroke properties, and call `text.sync()` whenever properties change—using `preloadFont()` at startup to prevent first-frame pop-in.
   5. Always invoke `text.dispose()` when removing dynamic labels (such as floating combat text or despawned NPC nameplates) to release geometry and derived shader programs.
   6. Verify by zooming tightly into rendered glyphs to confirm razor-sharp SDF edges, checking Web Worker execution without main-thread hitches, and auditing memory after spawning/disposing 100+ labels.
+capabilities:
+  - ui-hud
+  - ui-text
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game UI
+  - HUD rendering
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - threejs
+  - text
+  - sdf
+  - typography
+technology:
+  - Three.js
+  - WebGL
+threejs_integration: adaptation
+related:
+  - accesskit
+  - imgui
+  - lil-gui
+  - msdfgen
 ---
-
 > Open-source project by **[protectwise](https://github.com/protectwise)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

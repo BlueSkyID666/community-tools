@@ -27,8 +27,39 @@ author:
   name: khelevaster-ship-it (@ParadigmFoundry)
   url: https://github.com/khelevaster-ship-it/
 verify_note: Reviewed repository; listed with @ParadigmFoundry / khelevaster-ship-it permission.
+capabilities:
+  - mesh-processing
+  - webgpu-optimization
+  - cloth-simulation
+  - character-realism
+  - skeletal-rigging
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - mesh repair
+  - LOD decimation
+  - realistic cloth
+  - garment simulation
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+  - glb
+  - mesh splitting
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Blender
+  - ComfyUI
+threejs_integration: ready
+related:
+  - hullyeah
+  - partcrafter
+  - hunyuan3d-part
+  - comfyui-hunyuan3dwrapper
 ---
-
 > Created by **[@ParadigmFoundry](https://x.com/ParadigmFoundry)** ([github.com/khelevaster-ship-it](https://github.com/khelevaster-ship-it/)). Listed on Directed Games with the author's permission — this is a community tool, not built by Directed Games.
 
 ## What it is for (and when you need it)

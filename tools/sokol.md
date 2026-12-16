@@ -32,8 +32,39 @@ agent_prompt: |
   Ask before adding build steps or replacing existing asset loaders.
   Verify with a manually stepped fake backend: stream a 10-byte file in 4-byte chunks (`ABCD`, `EFGH`, `IJ`) followed by a queued 1-byte file on a 1-channel/1-lane/2-slot pool; test pause + cancel of a waiting request; verify `K > B` rejection and whole-file `B < S` error; and regression-test near-32-bit-EOF tail calculation (`S=4294967295, o=4294967292, K=4` must read exactly 3 bytes).
 verify_note: Reviewed floooh/sokol sokol_fetch.h channel/lane scheduler, request validation, worker handoff, and pump lifecycle.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+  - spatial-audio
+  - procedural-audio
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - spatial audio
+  - procedural SFX
+  - asset streaming
+  - async io
+technology:
+  - C++
+  - WebGL
+  - WebGPU
+  - TypeScript
+  - WebAssembly
+threejs_integration: ready
+related:
+  - comfyui-trellis2
+  - luau
+  - spector-js
+  - bgfx
 ---
-
 > Open-source project by **[floooh](https://github.com/floooh)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

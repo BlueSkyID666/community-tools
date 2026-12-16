@@ -29,8 +29,33 @@ agent_prompt: |
   Ask before adding networking crates/packages or altering existing ECS component schemas.
   Verify with deterministic in-memory queue tests: entity priority 0.5 skips tick 11 and emits at tick 12 with dependency 11; delivering the mutation before update 11 emits an immediate ACK while buffering until update 11 applies; dropping a mutation re-serializes fresh value 9 (not stale bytes); test MTU packing boundary `fit(10,1190)=true`, `fit(10,1191)=false`, `fit(1200,0)=false`, and deferred reliable head blocking.
 verify_note: Reviewed simgine/bevy_replicon Rust server/client replication streams, MTU packing, and buffered mutation tick gating.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - netcode
+  - state replication
+  - ecs
+  - bevy
+technology:
+  - Rust
+  - TypeScript
+threejs_integration: reference
+related:
+  - box2d
+  - colyseus
+  - geckos-io
+  - ggpo
 ---
-
 > Open-source project by **[simgine](https://github.com/simgine)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -34,8 +34,37 @@ agent_prompt: |
   4. Register `new VRMLoaderPlugin(parser)` on `GLTFLoader`, apply `VRMUtils.removeUnnecessaryVertices` / `VRMUtils.combineSkeletons` / `VRMUtils.combineMorphs` on load for draw-call and memory savings, call `VRMUtils.rotateVRM0(vrm)` when normalizing legacy VRM 0.0 facing direction, and invoke `vrm.update(delta)` every frame.
   5. Ensure clean teardown with `VRMUtils.deepDispose(vrm.scene)` when swapping avatars so textures, skeletons, and MToon shaders do not leak VRAM.
   6. Verify by testing both a VRM 1.0 and VRM 0.0 model (if user-uploaded avatars are supported), confirming forward orientation, spring-bone stability under frame drops, expression blending, and draw-call counts.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - hair-groom
+  - character-realism
+  - cloth-simulation
+  - procedural-cities
+  - living-cities
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic hair
+  - character hair
+  - realistic cloth
+  - garment simulation
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+  - Blender
+threejs_integration: ready
+related:
+  - hunyuan3d-part
+  - acl
+  - magicarticulate
+  - ozz-animation
 ---
-
 > Open-source project by **[pixiv](https://github.com/pixiv)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -38,8 +38,37 @@ agent_prompt: |
   4. When porting, preserve exact coordinate conventions (kilometers for planetary shells, reversed-Z NDC for Hi-Z and visibility buffers, nanosecond integer arithmetic for fixed timesteps, and 64-bit packed depth/ID visibility words).
   5. Write and run targeted unit or headless GPU tests matching the numeric fixtures for whichever subsystem is implemented.
 verify_note: Reviewed bevyengine/bevy WESL shaders and Rust engine modules across bevy_pbr, bevy_solari, bevy_ecs, and bevy_time.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - dynamic-sky
+  - atmospheric-scattering
+  - ocean-water
+  - fluid-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - photorealistic sky
+  - atmospheric scattering
+  - realistic water
+  - ocean waves
+  - procedural terrain
+  - erosion landscape
+  - global illumination
+  - procedural cities
+technology:
+  - Rust
+  - WebGPU
+  - WGSL
+threejs_integration: reference
+related:
+  - three-js
+  - godot-voxel
+  - lygia
+  - threejs-conference
 ---
-
 > Open-source project by **[bevyengine](https://github.com/bevyengine)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

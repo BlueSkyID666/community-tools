@@ -30,8 +30,28 @@ agent_prompt: |
   Ask before adding build dependencies or modifying existing compute pipelines.
   Verify against a stable CPU reference sort across N=0, 1, P-1, P, P+1, all-equal keys, 0xffffffff tails, and a small P=2 fixture (`[257/A, 2/B, 1/C, 257/D, 0/E]`), checking exact key+payload stability after every byte pass and verifying zero out-of-bounds writes.
 verify_note: Reviewed b0nes164/GPUSorting HLSL and CUDA OneSweep radix sort shaders; upstream license not declared in metadata so manual license verification is required.
+capabilities:
+  - webgpu-optimization
+  - gpu-compute
+  - particle-sorting
+search_terms:
+  - GPU radix sort
+  - WebGPU compute sorting
+  - Gaussian splat sorting
+  - transparency sorting
+technology:
+  - HLSL
+  - WGSL
+  - WebGPU
+  - DirectX 12
+threejs_integration: reference
+feature_compat:
+  radix-sort-compute: requires-port
+related:
+  - meshoptimizer
+  - brush
+  - three-quarks
 ---
-
 > Open-source project by **[b0nes164](https://github.com/b0nes164)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -34,8 +34,32 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing audio files.
   5. Preserve key real-time contracts: preallocated planar float scratch buffers (channel * stride + frame, stride padded to 16), zero heap allocations in the audio callback, Q=2^20 fixed-point resampling phase with two-block history pool, deterministic tie-breaking on voice priority, zero-progress loop guards on virtual refills, and cyclic bus rejection.
   6. Verify with a 4-frame unity-rate stereo bus fixture (delayed mono voice with gain ramp + inaudible tick peer + half-gain bus filter), a K=2 priority contention test, and a 6-frame scalar ramp regression check.
+capabilities:
+  - spatial-audio
+  - procedural-audio
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D spatial audio
+  - procedural sound effects
+  - procedural cities
+  - urban environments
+  - spatial audio
+  - procedural SFX
+  - audio
+  - mixer
+  - dsp
+  - game audio
+technology:
+  - C++
+  - WebAssembly
+threejs_integration: ready
+related:
+  - howler-js
+  - kira
+  - tone-js
+  - zzfx
 ---
-
 > Open-source project by **[jarikomppa](https://github.com/jarikomppa)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

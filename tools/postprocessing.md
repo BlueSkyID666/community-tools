@@ -33,8 +33,29 @@ agent_prompt: |
   4. Configure `WebGLRenderer` cleanly (`powerPreference: "high-performance"`, `antialias: false`, `stencil: false`, `depth: false`, `toneMapping: THREE.NoToneMapping`), initialize `EffectComposer` with `frameBufferType: THREE.HalfFloatType` for HDR workflows, and bundle compatible effects (e.g., `BloomEffect`, `SMAAEffect` or MSAA, `ToneMappingEffect`, `VignetteEffect`) into minimal `EffectPass` instances.
   5. Wire window resize handlers (`composer.setSize(width, height)`) and explicit disposal (`composer.dispose()`) on unmount or scene teardown.
   6. Verify by checking emissive bloom threshold response (no dark-scene 8-bit banding), uniform tone mapping across clear color + scene geometry, and frame-time delta against the un-composed render loop.
+capabilities:
+  - lighting-post-processing
+  - bloom-tonemapping
+  - ambient-occlusion
+  - anti-aliasing
+search_terms:
+  - cinematic post-processing
+  - Three.js bloom SSAO
+  - color grading LUT
+  - tone mapping DOF
+technology:
+  - Three.js
+  - WebGL
+  - TypeScript
+threejs_integration: adaptation
+feature_compat:
+  threejs-webgl: native
+  webgpu: unsupported
+related:
+  - directed-lighting
+  - threejs-skills
+  - three-gpu-pathtracer
 ---
-
 > Open-source project by **[pmndrs](https://github.com/pmndrs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

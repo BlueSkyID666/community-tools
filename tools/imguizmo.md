@@ -35,8 +35,34 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing editor/viewport files.
   5. Preserve key invariants: freeze screen factor F during capture, solve drags against the press-time snapshot rather than accumulating per-frame deltas, reject near-parallel plane rays (|n·D| < 1e-6 or t < 0), and snap cumulative values before composing the absolute world matrix.
   6. Verify with a deterministic +X axis drag fixture, an 11.999 px vs 12.0 px segment hit test, a parallel-ray hold test, an X-scale ratio check, and a +pi/2 Z-rotation test.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - weather-precipitation
+  - wind-simulation
+  - procedural-cities
+  - living-cities
+  - lod-impostors
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - realistic weather
+  - dynamic weather
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - gizmo
+  - editor tools
+technology:
+  - C++
+threejs_integration: ready
+related:
+  - puffin
+  - gltfjsx
+  - offsetallocator
+  - webgpu-inspector
 ---
-
 > Open-source project by **[CedricGuillemet](https://github.com/CedricGuillemet)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

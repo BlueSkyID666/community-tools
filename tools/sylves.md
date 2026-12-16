@@ -38,8 +38,33 @@ agent_prompt: |
   3. Preserve the exact dual-triangle blending math (`FindNearbyHexes`) and incident-face-weighted Laplacian averaging (`Relax`) so adjacent chunks agree seamlessly on borders regardless of generation order.
   4. Verify with unit tests: `n=1` triangle pairing quad count (`18 - 2P`), two-unit-square adjacency multiplicity (`(1,0)` moves to `(1, 0.5)`), exact dual-hex blend fixture at midpoint `(sqrt(3)/2, 0)`, and seam position agreement within `1e-6` across both chunk request orders.
 verify_note: "Reviewed BorisTheBrave/sylves TownscaperGrid, Conway Ortho, mesh welding/relaxation, and RelaxModifier at commit 56bcc5e."
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - ocean-water
+  - fluid-simulation
+  - procedural-cities
+  - living-cities
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic water
+  - ocean waves
+  - procedural cities
+  - urban environments
+  - grids
+  - procedural generation
+  - townscaper
+  - irregular quads
+technology:
+  - Unity
+threejs_integration: reference
+related:
+  - crest
+  - markovjunior
+  - webgpu-ocean
+  - fluid-sim
 ---
-
 > Open-source project by **[BorisTheBrave](https://github.com/BorisTheBrave)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

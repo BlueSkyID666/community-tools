@@ -31,8 +31,36 @@ agent_prompt: |
   4. Preserve single-space mesh/ray coordinates, AABB-midpoint binning (not vertex mean), recomputed child bounds after partitioning, half-open leaf ranges referencing original triangle IDs, and bounded spatial split duplication (<= 10% extra refs when enabled).
   5. Verify with an analytic 6-triangle fixture (`z=0`, `x = 0,0,0,4,4,12`): confirm the joined tree has 5 nodes and leaves `{0,1,2}`, `{3,4}`, `{5}`, a ray from `(12.25, 0.25, 1)` along `(0, 0, -1)` hits ID `5` at `t=1, u=v=0.25`, single- vs. multi-worker builds match, and fixed-seed ray batches match brute-force intersection within `1e-5 * max(1, |t|)`.
 verify_note: Reviewed jbikker/tinybvh NEON/AVX binned-SAH subtree kernels and Bonsai HQ spatial clipping/classification routines.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - foliage-vegetation
+  - wind-simulation
+  - ray-tracing
+  - reflections
+  - character-realism
+  - skeletal-rigging
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - realistic vegetation
+  - procedural foliage
+  - global illumination
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+technology:
+  - C++
+  - WebAssembly
+threejs_integration: ready
+related:
+  - instanced-mesh
+  - kajiya
+  - spark
+  - zetaray
 ---
-
 > Open-source project by **[jbikker](https://github.com/jbikker)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

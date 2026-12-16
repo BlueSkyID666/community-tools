@@ -32,8 +32,34 @@ agent_prompt: |
   4. Preserve spec-compliant WebGPU practices from the samples: explicit `depth24plus` / `depth32float` formats, `navigator.gpu.getPreferredCanvasFormat()`, proper uniform buffer alignment, and graceful feature checks (`adapter.features.has(...)`) for optional extensions like `timestamp-query` or `subgroups`.
   5. Keep BSD-3-Clause attribution notices intact when porting substantial sample shaders or utilities directly.
   6. Verify the ported pass in a WebGPU-capable browser with zero console/validation warnings, checking visual output, resize handling, and GPU frame time.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - reflections
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - webgpu
+  - wgsl
+  - compute shaders
+  - rendering samples
+technology:
+  - WebGPU
+  - WGSL
+  - TypeScript
+threejs_integration: ready
+related:
+  - bgfx
+  - brush
+  - drei
+  - falcor
 ---
-
 > Open-source project by **[webgpu](https://github.com/webgpu)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

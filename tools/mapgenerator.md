@@ -35,8 +35,36 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing world-generation files.
   5. Preserve key contracts: decode double-angle tensors via atan2(B, A)/2, enforce half-open bounds [O, O+(W,H)) and rebuilt spatial grids per regeneration, split streets explicitly at intersections before face walking, prune degree-1 dead ends, filter exterior walks by signed area, and check d > h before perspective roof projection.
   6. Verify with the 7-vertex Euler streamline fixture on [0,25)x[0,20), radial tensor check at offset (2,0), and the [0,24]x[0,16] four-street parcel fixture yielding two depth-30 prisms ([4,12]x[4,12] and [12,20]x[4,12], 12 triangles each).
+capabilities:
+  - level-design
+  - procedural-cities
+  - weather-precipitation
+  - wind-simulation
+  - dynamic-sky
+  - atmospheric-scattering
+  - character-realism
+  - skeletal-rigging
+search_terms:
+  - level design
+  - procedural worlds
+  - realistic weather
+  - dynamic weather
+  - photorealistic sky
+  - atmospheric scattering
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - Three.js
+  - TypeScript
+threejs_integration: ready
+related:
+  - accesskit
+  - fantasy-map-generator
+  - magicarticulate
+  - pages
 ---
-
 > Open-source project by **[ProbableTrain](https://github.com/ProbableTrain)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

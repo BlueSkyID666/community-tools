@@ -35,8 +35,37 @@ agent_prompt: |
   4. Wire `new GUI({ title })` cleanly with grouped `gui.addFolder(...)` sections, numeric ranges (`min`, `max`, `step`), `addColor` for Three.js colors (handling linear vs. sRGB color space carefully), and `.onChange()` / `.onFinishChange()` callbacks for expensive rebuilds.
   5. Avoid attaching `.listen()` to dozens of controllers unnecessarily; prefer `controller.updateDisplay()` on explicit state changes, and ensure `gui.destroy()` runs on hot-reload or scene teardown.
   6. Verify by tuning live parameters, testing `gui.save()` / `gui.load()` preset round-trips, and confirming `gui.destroy()` leaves no orphaned DOM panels.
+capabilities:
+  - ui-hud
+  - ui-text
+  - lighting-post-processing
+  - reflections
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game UI
+  - HUD rendering
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - debug ui
+  - gui
+  - threejs
+  - webgpu
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - TypeScript
+  - JavaScript
+threejs_integration: ready
+related:
+  - msdfgen
+  - stats-gl
+  - imgui
+  - troika-three-text
 ---
-
 > Open-source project by **[georgealways](https://github.com/georgealways)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

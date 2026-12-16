@@ -31,8 +31,34 @@ agent_prompt: |
   4. Preserve `(u64 wholeTicks, f64 fractionalTick in [0,1))` clock coordinates, chunk-based audio-thread advancement (updating modulators → clocks → listeners → mixer), inclusive threshold comparison (`Now` / `Later` / `Never`), latching active cues so later pauses/resets cannot re-arm them, and generation-safe clock IDs.
   5. Verify with an offline 8 Hz synthetic audio fixture (`2 frames/chunk`, `120 ticks/min`, two cues targeting `(1, 0.5)` with initial PCM `0.25` and `0.5`): confirm silence across frames `0–3`, synchronized release at frame `4` summing to `0.75`, carry `(3, 0.75) + 2.5 → (6, 0.25)`, and `Later` when a clock is paused even past the target tick.
 verify_note: Reviewed tesselode/kira Clock, ClockTime, renderer chunk update ordering, and cue start-time gating at commit b032571.
+capabilities:
+  - spatial-audio
+  - procedural-audio
+  - procedural-cities
+  - living-cities
+  - webgpu-optimization
+  - lod-impostors
+search_terms:
+  - 3D spatial audio
+  - procedural sound effects
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - spatial audio
+  - procedural SFX
+  - audio
+  - adaptive music
+technology:
+  - Rust
+  - WebAssembly
+threejs_integration: ready
+related:
+  - sokol
+  - howler-js
+  - soloud
+  - tone-js
 ---
-
 > Open-source project by **[tesselode](https://github.com/tesselode)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -35,8 +35,40 @@ agent_prompt: |
   4. When building a minimal clean-room interpreter or wrapper, preserve path resolution rules (ordered children fall through to parent next slot; named-only children do not), per-offer detached thread snapshots (deep-copying frames and temporary-variable maps), visit-gated once-only filtering, invisible fallback choices, and generation-token validation on UI menu selections.
   5. Verify with the branching fixture: root sets `n=9` and spawns a child setting copied `n=4` that offers `scene.A` (`"Take "` + `"key"`) when `n==4`; root offers once-only `scene.B` (`visits[B]=1`) and invisible `scene.C`. Assert only index `0` (`"Take key"`) appears, selecting it emits `"4"` with `turn=1` and `visits=(1,1,0)`, and toggling `A`'s condition to `n==5` auto-runs `C` with `turn=0`.
 verify_note: Reviewed inkle/ink C# narrative VM container, choice, call-stack, flow, and story execution files at commit 4011b8c.
+capabilities:
+  - narrative-dialogue
+  - crowd-npcs
+  - foliage-vegetation
+  - wind-simulation
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - branching dialogue
+  - game narrative
+  - realistic vegetation
+  - procedural foliage
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+technology:
+  - Unity
+  - Godot
+  - Unreal Engine
+  - Three.js
+  - TypeScript
+  - JavaScript
+threejs_integration: ready
+related:
+  - tracery
+  - yarn-spinner
+  - limboai
+  - accesskit
 ---
-
 > Open-source project by **[inkle](https://github.com/inkle)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

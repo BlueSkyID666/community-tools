@@ -30,8 +30,36 @@ agent_prompt: |
   4. Preserve point-clamp depth sampling, positive-forward view-space Z reconstruction, 2-bit packed LRTB depth-edge masks, and the `1/1.5` working-term encoding that is rescaled by `1.5` strictly on the final denoise pass.
   5. Verify with analytic unit tests: check the depth-mip reduction `[10, 10, 8.5, 7]` (`R=8/3, f=0.5`) yields `9.7` within `1e-5`; verify center `Z=10` with LRTB `[9, 10, 10, 10]` packs edge byte `63`; confirm a constant working byte `120` stays `120` on intermediate passes and becomes `180` on the final pass; test non-multiple-of-16 viewports (e.g., `17x19`) for clean boundary writes.
 verify_note: Reviewed GameTechDev/XeGTAO depth prefilter, horizon integration, bent-normal moment accumulation, and edge-preserving denoiser.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - reflections
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - cinematic lighting
+  - post-processing
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - ambient occlusion
+  - gtao
+technology:
+  - C++
+  - WGSL
+  - HLSL
+threejs_integration: reference
+related:
+  - kajiya
+  - zetaray
+  - instanced-mesh
+  - charactergen
 ---
-
 > Open-source project by **[GameTechDev](https://github.com/GameTechDev)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

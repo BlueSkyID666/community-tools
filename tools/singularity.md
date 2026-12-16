@@ -33,8 +33,37 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing shader/scene files.
   5. Preserve key contracts: transform camera position and ray direction consistently into proxy-local space before swizzling (x, y, z) -> (x, -z, y), keep the delayed-turn double-advance order (compute turn at p, shade at p + s*d, advance to p + 2*s*d, commit new d), guard r <= 1e-6 and vanishing candidate directions, and composite disk/sky via lerp(C, sky, 1 - A) with consistent color-space conversions.
   6. Verify with the 1-iteration analytical fixture (p = (0.5, 0, 0), d = (0, 1, 0), s = 0.0071, P = 0.3 -> sample (0.5, 0.0071, 0), end (0.5, 0.0142, 0), turn coeff 0.00852), origin-guard check, core-radius (< 0.13) black-opaque check, and the 2-step red/green/blue-sky compositing check within 1e-6.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - dynamic-sky
+  - atmospheric-scattering
+  - reflections
+  - procedural-cities
+  - living-cities
+  - webgpu-optimization
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - photorealistic sky
+  - atmospheric scattering
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+threejs_integration: ready
+related:
+  - bgfx
+  - drei
+  - babylon-js
+  - brush
 ---
-
 > Open-source project by **[MisterPrada](https://github.com/MisterPrada)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

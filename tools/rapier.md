@@ -33,8 +33,30 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing player controller files.
   5. Preserve key contracts: fixed character rotation, explicit unit up vector, target skin gap g, exclusion of self collider, up to 20 sweep iterations, 4-probe autostep clearance (up, forward, down slope check, down settle), and separate impulse application after collecting hit records.
   6. Verify with a scripted stair-step fixture (wall hit + autostep lift/forward transfer), ceiling-blocked step fallback test, idle depenetration budget test, and inverted gravity (-Y up) grounding test.
+capabilities:
+  - gameplay-physics
+  - destruction-fracture
+  - environmental-interaction
+  - character-controller
+search_terms:
+  - Three.js WASM physics
+  - rigid body collisions
+  - destructible props physics
+  - fast Rust physics
+technology:
+  - Rust
+  - WebAssembly
+  - TypeScript
+threejs_integration: ready
+feature_compat:
+  wasm-physics: native
+  threejs: native
+related:
+  - joltphysics
+  - newton
+  - threejs-skills
+  - openfracture
 ---
-
 > Open-source project by **[dimforge](https://github.com/dimforge)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -35,8 +35,34 @@ agent_prompt: |
      - For Three.js/WebGPU games, treat Neural Appearance Models as an offline look-dev & research benchmark—or export tiny multi-instance-trained MLP weights + latent maps into experimental WGSL/TSL shaders, while shipping standard MaterialX-baked PBR KTX2 maps for universal browser compatibility.
   3. Ask me before creating `.venv` or running `setup.bat` / `./setup.sh` (which prepares `falcor2` and `SlangPy`), and verify training on the bundled `assets/materials/FauxLeather.mtlx` sample with `-v` visualizer inspection.
 verify_note: Reviewed NVlabs/neuralappearance README (Apache-2.0; SIGGRAPH 2024 Real-Time Neural Appearance Models & SIGGRAPH 2026 Taming Optimization Variance; Slang/SlangPy/falcor2 MaterialX & MDL training pipeline).
+capabilities:
+  - textures-materials
+  - pbr-materials
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - cloth-simulation
+  - character-realism
+search_terms:
+  - PBR textures
+  - procedural materials
+  - global illumination
+  - photorealistic lighting
+  - realistic cloth
+  - garment simulation
+  - neural materials
+  - materialx
+  - mdl
+  - bsdf
+technology:
+  - C++
+threejs_integration: reference
+related:
+  - kajiya
+  - tinybvh
+  - zetaray
+  - mv-adapter
 ---
-
 > Open-source project by **[NVlabs](https://github.com/NVlabs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

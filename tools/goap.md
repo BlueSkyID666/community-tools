@@ -35,8 +35,35 @@ agent_prompt: |
   4. Preserve the key contracts: prebuild immutable condition-to-producer adjacency tables once, filter already-satisfied goals before copying request snapshots into worker buffers, inherit downstream target positions when an action lacks its own, and validate request tokens before applying completed plans.
   5. Verify using a deterministic 2-action fixture (Goal `Done` cost 2 -> `Finish` cost 3 at (10,0,0) -> `Gather` cost 4 at (4,0,0), agent at origin, distance multiplier 0.5): assert exact P/G/H/F scores (`Finish`: P=5,G=10,H=4; `Gather`: P=12,G=14,H=0), output `[Gather, Finish]`, position inheritance when `Gather` has no position, dead-end pruning, and stale request cancellation cleanup.
 verify_note: Reviewed crashkonijn/GOAP graph builder, Burst resolver job, resolve handles, and agent runner lifecycle.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - crowd-npcs
+  - navmesh-pathfinding
+  - destruction-fracture
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+  - destructible environments
+  - real-time fracture
+  - goap
+  - ai planner
+technology:
+  - Unity
+  - TypeScript
+threejs_integration: reference
+related:
+  - behaviortree-cpp
+  - godot-steering-ai-framework
+  - mirror
+  - polyanya
 ---
-
 > Open-source project by **[crashkonijn](https://github.com/crashkonijn)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -31,8 +31,35 @@ agent_prompt: |
   4. Note upstream's workflow tip: for text-to-3D, generating a clean concept image first and feeding it into `TRELLIS-image` produces significantly sharper silhouettes and details than direct `TRELLIS-text`.
   5. Ask before creating Conda environments, compiling CUDA submodules, or overwriting existing asset pipeline scripts.
   6. Wire an automatic post-processing pass (`glTF-Transform` / `meshoptimizer` to decimate, compress textures to WebP/KTX2, and center/normalize meter scale) and verify by generating one test prop and confirming its GLB loads cleanly in Three.js under budget.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - weather-precipitation
+  - wind-simulation
+  - foliage-vegetation
+  - gaussian-splatting
+  - photorealistic-environments
+  - procedural-cities
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic weather
+  - dynamic weather
+  - realistic vegetation
+  - procedural foliage
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - procedural cities
+  - urban environments
+technology:
+  - Python
+threejs_integration: ready
+related:
+  - pixal3d
+  - sam-3d-objects
+  - hunyuan3d-2-1
+  - instantmesh
 ---
-
 > Open-source project by **[microsoft](https://github.com/microsoft)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

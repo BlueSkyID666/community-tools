@@ -33,8 +33,27 @@ agent_prompt: |
   4. Preserve key streaming invariants: simulation always publishes the *complete* outstanding dirty set (not just single-tick deltas), first-occurrence ordering preserves deferral age even when dirty IDs reorder across frames, keep existing meshes visible until replacements finish (discarding stale async worker results via generation counters), and compare immutable cell/edge keys plus order-independent attachment anchor matrices before deferring cosmetic-only rebuilds.
   5. Verify with deterministic checks: given `waiting = [B, A]` and `dirty = [A, C, B, C]`, assert `oldestFirst` returns `[B, A, C]`; with synthetic build times `4, 3, 1 ms` under a `6 ms` budget, assert `B` and `A` complete while `[C]` remains waiting; remove `C` from dirty before the next tick and confirm zero builds; confirm a `0 ms` budget on a nonempty queue still completes one item.
 verify_note: Reviewed yaoderek/littlecity.io src/render/rebuild-budget.ts oldest-first queue ordering and frame-budgeted remeshing loop.
+capabilities:
+  - procedural-cities
+  - living-cities
+  - level-design
+  - urban-generation
+search_terms:
+  - procedural city generator
+  - desert city buildings
+  - urban street layout
+  - city blocks
+technology:
+  - JavaScript
+  - Three.js
+  - WebGL
+threejs_integration: adaptation
+related:
+  - wavefunctioncollapse
+  - ai-town
+  - rvo2
+  - threejs-skills
 ---
-
 > Open-source project by **[yaoderek](https://github.com/yaoderek)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

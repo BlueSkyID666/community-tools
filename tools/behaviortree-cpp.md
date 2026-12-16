@@ -36,8 +36,36 @@ agent_prompt: |
   4. Preserve the strict lifecycle contract: `IDLE` is stored state only (never returned from a tick), reactive composites rescan from index 0 and halt every non-active sibling when a child returns `RUNNING`, and async workers must reject stale generation tokens after cancellation.
   5. Verify with a deterministic manually ticked fixture: a 3-child reactive sequence `[Guard, TwoStepAction, Counter]` where flipping `Guard` to false on tick 3 cancels `TwoStepAction` without ticking `Counter`, plus tests for `SKIPPED` empty composites, reactive fallback priority preemption, and canceled async result suppression.
 verify_note: Reviewed BehaviorTree/BehaviorTree.CPP reactive control nodes, action leaf lifecycles, and tree tick drivers.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - foliage-vegetation
+  - wind-simulation
+  - procedural-cities
+  - living-cities
+  - crowd-npcs
+  - navmesh-pathfinding
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic vegetation
+  - procedural foliage
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+  - destructible environments
+  - real-time fracture
+technology:
+  - C++
+  - TypeScript
+threejs_integration: reference
+related:
+  - mirror
+  - goap
+  - godot-steering-ai-framework
+  - limboai
 ---
-
 > Open-source project by **[BehaviorTree](https://github.com/BehaviorTree)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

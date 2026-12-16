@@ -30,8 +30,35 @@ agent_prompt: |
   Ask the user before adding new crate/package dependencies or overwriting existing UI layout or input routing code.
   Verify with deterministic unit tests: push node updates in reversed record order and assert identical exposed hierarchy and focus, test host blur versus stored keyboard focus, verify clipped ScrollView adjacent-sibling retention, confirm replaying an unchanged batch emits zero notifications, and check that grafting/pruning invalid or unloaded subtrees fails atomically without partial state publication.
 verify_note: Reviewed AccessKit/accesskit Rust crates, semantic tree update contract, graft handling, and consumer filtering rules.
+capabilities:
+  - ui-hud
+  - ui-text
+  - weather-precipitation
+  - wind-simulation
+  - foliage-vegetation
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+search_terms:
+  - game UI
+  - HUD rendering
+  - realistic weather
+  - dynamic weather
+  - realistic vegetation
+  - procedural foliage
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - Rust
+threejs_integration: reference
+related:
+  - uikit
+  - troika-three-text
+  - fantasy-map-generator
+  - ink
 ---
-
 > Open-source project by **[AccessKit](https://github.com/AccessKit)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

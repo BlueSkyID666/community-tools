@@ -32,8 +32,36 @@ agent_prompt: |
   4. Preserve dirty-stage caching (mountain distance on seed/jaggedness change, 6 noise bands on seed change, wind sort on angle change, rainfall after elevation), strictly upwind neighbor averaging for orographic rain shadows, and the coastal negative-incident region rule (`-0.001`).
   5. Verify with exact numeric fixtures: constant paint `0.5`, zero noise, `hillHeight=0.125`, `sharpness=6`, `distance=1` must yield triangle elevation `0.28125`; the 3-region wind path (`x=0,1,2`, `wind=0°`, `elev=-0.5, 0.75, 0`, first boundary, `raininess=evap=shadow=0.5`) must yield exports `(1.25, 0.75, 0.75)` and rainfall `(0, 0.875, 0.375)`.
 verify_note: Reviewed redblobgames/mapgen4 dual-mesh loader, mountain-distance BFS, elevation blending, and windward rain-shadow sweep at commit 860a3ae.
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - hydraulic-erosion
+  - foliage-vegetation
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - procedural terrain
+  - erosion landscape
+  - realistic vegetation
+  - procedural foliage
+technology:
+  - WebGL
+  - TypeScript
+threejs_integration: adaptation
+related:
+  - godot-voxel
+  - scatter
+  - solar-system
+  - lygia
 ---
-
 > Open-source project by **[redblobgames](https://github.com/redblobgames)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

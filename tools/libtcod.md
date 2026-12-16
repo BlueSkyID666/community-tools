@@ -32,8 +32,36 @@ agent_prompt: |
   Ask before adding dependencies or modifying existing map or AI perception structures.
   Verify FOV with a 5x1 wall fixture (`[1,0,0,0,0]` with R=3, wall lighting off), 5x5 open/radius-2 strict cutoff checks, and symmetry around an axial wall; verify worldgen with the 5-height shoreline histogram remap (`[0,0.2,0.4,0.6,0.8]` -> `q=52/255`), equator biome classification (tropical evergreen forest at 30°C), and isolated 3-cell wind sweep checks.
 verify_note: Reviewed libtcod/libtcod symmetric shadowcasting C implementation and C++ heightfield hydrology/climate world generator.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - weather-precipitation
+  - wind-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+  - foliage-vegetation
+  - lighting-post-processing
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic weather
+  - dynamic weather
+  - procedural terrain
+  - erosion landscape
+  - realistic vegetation
+  - procedural foliage
+  - cinematic lighting
+  - post-processing
+technology:
+  - C++
+  - TypeScript
+threejs_integration: reference
+related:
+  - ecctrl
+  - tiny-cuda-nn
+  - godot-voxel
+  - lygia
 ---
-
 > Open-source project by **[libtcod](https://github.com/libtcod)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

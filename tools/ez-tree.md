@@ -34,8 +34,29 @@ agent_prompt: |
   4. Instantiate `new Tree()`, load a preset (`tree.loadPreset('Oak Medium')`) or JSON options config with deterministic `seed`, call `tree.generate()`, and reuse the generated `branchesMesh` and `leavesMesh` geometries across instanced variations rather than generating hundreds of unique meshes at runtime.
   5. Tune `branch.levels`, `sections`, `segments`, and `leaves.count` to match the game's vertex and alpha-overdraw budget, and dispose geometries/materials cleanly when unloading biomes.
   6. Verify by inspecting triangle counts per tree variant, checking shadow-map alpha cutout quality on leaves, and profiling frame time across a full forest canopy.
+capabilities:
+  - foliage-vegetation
+  - procedural-trees
+  - wind-simulation
+search_terms:
+  - Three.js procedural trees
+  - realistic trees
+  - forest foliage
+  - tree generator
+technology:
+  - Three.js
+  - JavaScript
+  - WebGL
+threejs_integration: ready
+feature_compat:
+  threejs-geometry: native
+  wind-shader: requires-port
+related:
+  - living-trees
+  - procthreetree
+  - terrain3d-scatter
+  - directed-desert
 ---
-
 > Open-source project by **[dgreenheck](https://github.com/dgreenheck)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

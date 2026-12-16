@@ -34,8 +34,38 @@ agent_prompt: |
   4. Ask before adding npm packages, installing peer dependencies (`postprocessing` for WebGL), or modifying camera near/far planes and lighting rigs.
   5. Wire synchronized sun/moon directions (optionally via `astronomy-engine`), sky/aerial perspective, and camera-relative precision (avoiding float32 jitter at planetary coordinates).
   6. Verify across sunrise, noon, sunset, and high-altitude/orbital camera elevations—checking horizon smoothness, aerial perspective depth alignment, and GPU frame time.
+capabilities:
+  - atmospheric-scattering
+  - volumetric-clouds
+  - dynamic-sky
+  - aerial-perspective
+  - planetary-rendering
+search_terms:
+  - realistic weather
+  - photorealistic sky
+  - Rayleigh Mie scattering
+  - Three.js clouds
+  - orbital to ground atmosphere
+  - flight sim sky
+technology:
+  - Three.js
+  - TypeScript
+  - WebGPU
+  - WebGL
+  - TSL
+threejs_integration: ready
+feature_compat:
+  atmospheric-scattering: native
+  aerial-perspective: native
+  volumetric-clouds: experimental
+  3d-tiles: native
+related:
+  - solstice
+  - cloud-lab
+  - directed-lighting
+  - threejs-skills
+benchmarks: "Precomputed Bruneton atmosphere LUTs native on WebGPURenderer; @takram/three-clouds WebGPU rewrite in progress."
 ---
-
 > Open-source project by **[takram-design-engineering](https://github.com/takram-design-engineering)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

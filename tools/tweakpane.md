@@ -35,8 +35,38 @@ agent_prompt: |
   4. Use the v4 `Pane` API (`pane.addBinding(params, 'key', opts)`, `pane.addFolder`, `pane.addTab`, `pane.addButton`), bind Three.js vectors/colors cleanly (`{ x, y, z }`, `{ r, g, b }` with `color: { type: 'float' }`), and include JSON preset copy/import buttons via `pane.exportState()` / `pane.importState()`.
   5. Keep `readonly: true` telemetry monitors throttled with `interval` (e.g., 100–250 ms) so DOM updates never skew frame-time profiling.
   6. Verify by adjusting sliders/colors live in the viewport, exporting and re-importing a preset snapshot, and confirming `pane.dispose()` removes all DOM nodes and listeners.
+capabilities:
+  - ui-hud
+  - ui-text
+  - weather-precipitation
+  - wind-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+  - lighting-post-processing
+  - reflections
+search_terms:
+  - game UI
+  - HUD rendering
+  - realistic weather
+  - dynamic weather
+  - procedural terrain
+  - erosion landscape
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - TypeScript
+threejs_integration: ready
+related:
+  - uikit
+  - godot-voxel
+  - libtcod
+  - lygia
 ---
-
 > Open-source project by **[cocopon](https://github.com/cocopon)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

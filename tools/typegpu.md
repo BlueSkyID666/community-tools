@@ -33,8 +33,34 @@ agent_prompt: |
   4. Define shared CPU/GPU structs using `typegpu/data` (`d.struct`, `d.vec3f`, `d.arrayOf`) so uniform and storage buffer byte layouts match WGSL `std140`/`std430` alignment rules automatically without manual padding math.
   5. Keep GPU allocations (`root.createBuffer`, pipelines, bind groups) out of per-frame loops; write uniform updates via `buffer.write(...)` and release resources cleanly on scene teardown.
   6. Verify by inspecting generated WGSL via `tgpu.resolve(...)`, confirming zero WebGPU validation errors in browser DevTools, and benchmarking compute/render pass execution time.
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - procedural-cities
+  - living-cities
+search_terms:
+  - real-time shaders
+  - visual effects
+  - procedural cities
+  - urban environments
+  - webgpu
+  - wgsl
+  - typescript
+  - shaders
+  - compute shaders
+  - type safety
+technology:
+  - WebGPU
+  - WGSL
+  - TypeScript
+  - JavaScript
+threejs_integration: ready
+related:
+  - slang
+  - slime-sim-webgpu
+  - three-quarks
+  - unityurptoonlitshaderexample
 ---
-
 > Open-source project by **[software-mansion](https://github.com/software-mansion)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

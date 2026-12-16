@@ -31,8 +31,29 @@ agent_prompt: |
   4. Preserve separate exterior (slot 0) and interior cap (slot 1) submeshes, keep exterior and cap vertices unwelded across attribute seams, orient top caps toward `-n` and bottom caps toward `+n`, and treat failed cuts transactionally so the parent mesh remains intact.
   5. Verify with a closed tetrahedron cut fixture (`o=(0,1,0)`, `n=(1,0,0)`): confirm 6 exterior + 2 interior triangles per child, exact interpolated edge hit `(0,0,1)` and UV `(0.5,0.5)`, outward cap normals, watertight edges, and a 2-cut FIFO test preserving clipped interior faces in slot 1.
 verify_note: Reviewed dgreenheck/OpenFracture FIFO fragmenter, planar mesh slicer, and constrained cap triangulator at commit 6d0ddff.
+capabilities:
+  - destruction-fracture
+  - mesh-cutting
+  - voronoi-fracture
+  - physics-interaction
+search_terms:
+  - destructible buildings
+  - real-time mesh fracture
+  - Voronoi shattering
+  - breakable props
+  - environmental destruction
+technology:
+  - "C#"
+  - Unity
+threejs_integration: reference
+feature_compat:
+  voronoi-fracture: requires-port
+related:
+  - three-bvh-csg
+  - meshshears
+  - manifold
+  - rapier
 ---
-
 > Open-source project by **[dgreenheck](https://github.com/dgreenheck)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -33,8 +33,34 @@ agent_prompt: |
   4. Preserve clip-level then padded segment-level normalization, inverse decode order (undo segment range then clip range), and object-space 6-point shell-radius error evaluation across ancestor-to-descendant bone chains.
   5. Verify with the single-root 30 Hz fixture (`X = 0..8`, `ideal=4`, `max=5`): assert segment split `[5, 4]` with starts `[0, 5]`, clip-normalized segment-0 range `[0, 0.5]` padded to `(min=0, extent=128)`, 2-bit failure at `X=2` (`1024/765` vs tol `0.5`), 4-bit passing codes `[0,4,7,11,15]`, and a hierarchy test confirming a 1-unit parent translation produces a 1-unit child object-space error.
 verify_note: Reviewed nfrechette/acl segmentation, range normalization/padding, and object-space variable-bitrate quantization headers at commit a4ef589.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - character-realism
+  - procedural-cities
+  - living-cities
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - animation compression
+  - skeletal animation
+  - quantization
+  - rigging
+technology:
+  - Unreal Engine
+  - C++
+  - WebAssembly
+threejs_integration: ready
+related:
+  - magicarticulate
+  - ozz-animation
+  - three-vrm
+  - theatre-js
 ---
-
 > Open-source project by **[nfrechette](https://github.com/nfrechette)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

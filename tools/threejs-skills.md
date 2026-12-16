@@ -34,8 +34,44 @@ agent_prompt: |
   3. Ask which skills fit this project (copy only the needed skill folders rather than all 30 if the project is focused) and whether to install via `npx skills@latest add wolffe/three.js-skills`, Claude Code plugin marketplace, or manual copy into `.claude/skills/` or `.agents/skills/`.
   4. Check our project's installed `three` and `jolt-physics` versions first; flag any version mismatch (especially `jolt-physics` 1.0 vs 1.1 if combining `character-kit` and `jolt-driving`, or non-r187 TSL/lighting APIs) before copying shipped `scripts/*.js` modules into our repo.
   5. Note that a few newest r187 skills (such as `indirect-lighting`) explicitly mark their LightProbeGrid/LightMapper settings as drawn from r187 examples rather than run inside the author's demos—verify on a small scene fixture before wiring into production.
+capabilities:
+  - agent-skills
+  - volumetric-clouds
+  - weather-precipitation
+  - dynamic-sky
+  - foliage-vegetation
+  - ocean-water
+  - global-illumination
+  - physics-vehicles
+  - character-controller
+search_terms:
+  - Three.js r187 WebGPU
+  - TSL materials
+  - realistic weather
+  - blizzard snow rain
+  - photo sky dome
+  - clustered lighting
+  - Jolt driving
+technology:
+  - Three.js
+  - WebGPU
+  - TSL
+  - Jolt Physics
+  - JavaScript
+threejs_integration: ready
+feature_compat:
+  tsl-materials: native
+  clustered-lighting: native
+  snow-weather: native
+  ocean-water: native
+  indirect-lighting: experimental
+related:
+  - directed-lighting
+  - directed-ocean
+  - directed-desert
+  - three-geospatial
+benchmarks: "30 Three.js 0.187 WebGPU skills; 64k-flake GPU compute blizzard, 1,500+ clustered lights, 3x3 streamed Jolt terrain."
 ---
-
 > Open-source Agent Skills catalog by **[Ciprian Popescu (wolffe)](https://github.com/wolffe)** under the **MIT license**. Extracted from real browser WebGPU games ([Hard Road](https://hardroad.xyz/) and [Vault 80](https://vault80.com/3d/)).
 
 ## What It Is

@@ -36,8 +36,39 @@ agent_prompt: |
   3. Set up a clean two-stage script using `Step1X3DGeometryPipeline` -> `remove_degenerate_face` / `reduce_face` -> `Step1X3DTexturePipeline` exporting `.glb`, or run `python inference.py` / `python app.py`. Point out `Step1X-3D-Geometry-Label-1300m` and LoRA fine-tuning (`system.use_lora=True`) if the studio wants consistent stylized art direction across characters.
   4. Condition exported `.glb` assets through `glTF-Transform` / `meshoptimizer` (decimation, WebP/KTX2 texture compression, ground-plane pivot `minY = 0`, real-world meter scale) before loading into Three.js, Godot, Unity, or Unreal.
   5. Verify silhouette fidelity, geometry-to-texture alignment, UV seam cleanliness, scale, and triangle budget on one test character or prop.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - character-realism
+  - skeletal-rigging
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - instantmesh
+  - manifold
+  - pixal3d
+  - sam-3d-objects
 ---
-
 > Open-source project by **[stepfun-ai](https://github.com/stepfun-ai)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

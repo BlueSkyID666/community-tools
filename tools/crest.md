@@ -30,8 +30,39 @@ agent_prompt: |
   4. Preserve separate opaque color and depth UV transforms, reject refracted samples that hit foreground objects in front of the water surface (reverting *both* color UV and depth together so optical fog thickness stays consistent), keep underwater rendering on an explicit branch, and apply caustics strictly to submerged geometry.
   5. Verify with an analytic fixture: surface eye depth `4`, background eye depth `5`, refraction strength `0.2`, horizontal normal `0.5` must yield offset `0.01`; if the displaced probe hits foreground depth `3`, the shader must revert to unperturbed color UV and optical thickness `1.0`. Orbit a half-submerged rock at multiple distances (including MSAA and reversed-Z) to confirm zero silhouette bleed or dark halos.
 verify_note: Reviewed wave-harmonic/crest depth-aware refraction offset scaling and foreground rejection in OceanEmission.hlsl.
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - ocean-water
+  - fluid-simulation
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic water
+  - ocean waves
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - ocean rendering
+  - water shader
+technology:
+  - Unity
+  - TSL
+  - WGSL
+  - GLSL
+  - HLSL
+threejs_integration: reference
+related:
+  - fluid-sim
+  - markovjunior
+  - sylves
+  - webgpu-ocean
 ---
-
 > Open-source project by **[wave-harmonic](https://github.com/wave-harmonic)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

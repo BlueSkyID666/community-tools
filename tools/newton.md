@@ -37,8 +37,32 @@ agent_prompt: |
   3. Note that Newton is a Python/Warp GPU simulation engine for offline baking, RL policy training, and research—NOT a browser runtime. For live Three.js/WebGPU gameplay physics, use Rapier or Jolt while exporting Newton-trained locomotion policies or baked cloth/granular caches.
   4. Ask me before installing `newton` / `warp-lang` dependencies, and verify with a minimal OpenUSD/URDF/MJCF rollout checking energy stability, contact penetration, and throughput.
 verify_note: Reviewed newton-physics/newton README (Linux Foundation Apache-2.0; initiated by Disney Research, Google DeepMind, and NVIDIA; multi-solver GPU physics on NVIDIA Warp).
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - weather-precipitation
+  - wind-simulation
+  - cloth-simulation
+  - character-realism
+  - skeletal-rigging
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic weather
+  - dynamic weather
+  - realistic cloth
+  - garment simulation
+  - realistic characters
+  - 3D avatars
+  - physics engine
+  - gpu physics
+threejs_integration: adaptation
+related:
+  - ecctrl
+  - joltphysics-js
+  - limboai
+  - pages
 ---
-
 > Open-source project by **[newton-physics](https://github.com/newton-physics)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

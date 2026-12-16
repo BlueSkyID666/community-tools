@@ -31,8 +31,36 @@ agent_prompt: |
   4. Preserve separate active vs. candidate `[features, latent]` buffers (never leak candidate latents after a rejected gate), keep database query standardization distinct from MLP input standardization, preserve interleaved 2-column rotation unpacking `(0,2,4)` & `(1,3,5)`, and anchor root integration strictly on the persistent raw root rather than the candidate decode.
   5. Verify with a deterministic constant-evaluator fixture (`F=2, L=1, B=2, dt=1/60`): confirm gate acceptance at `T=1` (cost `2*sqrt(2)+1`), rejection at `T=2` (cost `sqrt(20)`, active latent unchanged at `9`), root-frame angular velocity multiplication order (`+90° Z` root + local `+90° X` rate maps local `+Y` to world `+Z`), and two decode calls with only one root advance on accepted ticks.
 verify_note: Reviewed orangeduck/Motion-Matching Learned Motion Matching runtime (lmm.h, controller.cpp) and PyTorch training pipeline.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - foliage-vegetation
+  - character-realism
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - realistic vegetation
+  - procedural foliage
+  - realistic characters
+  - 3D avatars
+technology:
+  - C++
+  - Python
+threejs_integration: reference
+related:
+  - bonedry
+  - puppeteer-3d
+  - step1x-3d
+  - magicarticulate
 ---
-
 > Open-source project by **[orangeduck](https://github.com/orangeduck)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

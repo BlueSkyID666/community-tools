@@ -30,8 +30,24 @@ agent_prompt: |
   4. Preserve 6-directional opposite pairing `(d + 3) % 6`, column-template height constraints, bounded undo history with exponential backtrack doubling, single-owner solver state staged before publishing placements, and the all-ones final-word bitset mask fix for tile counts divisible by 64.
   5. Verify with deterministic fixtures: a 2-cell `+X` adjacent equality-only fixture (`weights [1, 3]`, roll `u=0.8`) must collapse cell A to tile `1`, narrow B to `{1}`, and cleanly undo both domains and counts; test range-radius caching vs. new allocation bounds, single-chunk-per-update delivery, and a 64-tile catalog with only tile `63` set.
 verify_note: Reviewed marian42/wavefunctioncollapse 3D sparse slot solver, bitset domains, backtracking barrier, and background chunk streamer.
+capabilities:
+  - procedural-cities
+  - level-design
+  - dungeon-generation
+search_terms:
+  - Wave Function Collapse
+  - procedural buildings
+  - tile-based city dungeon generator
+technology:
+  - "C#"
+  - Algorithms
+threejs_integration: reference
+related:
+  - littlecity-io
+  - threejs-procedural-dungeon
+  - hauberk
+  - workbench
 ---
-
 > Open-source project by **[marian42](https://github.com/marian42)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

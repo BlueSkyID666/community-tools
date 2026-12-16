@@ -37,8 +37,35 @@ agent_prompt: |
   3. Before running a build or writing import code, check our reference photo folder (`front.png`, `three_quarter_left.png`, `profile_left.png`, `back.png`) and run `charbaby doctor` so missing Blender/MPFB2/CUDA dependencies or bad reference views are caught upfront.
   4. Ask before installing PyTorch/diffusers GPU dependencies, compiling `rust/charbaby_core`, or writing into our game's asset folder.
   5. Run a deterministic build (`charbaby init`, `charbaby build --from ingest --to eval --pipe deterministic`, `charbaby deliver`), inspect `05_eval/compare_sheet.png` and `05_eval/metrics.json`, and validate the exported GLB in directedgames.com/viewer/.
+capabilities:
+  - character-sculpting
+  - image-to-3d
+  - hair-groom
+  - skeletal-rigging
+  - skin-shading
+search_terms:
+  - photo to 3D character
+  - realistic human avatar
+  - commercial-safe character pipeline
+  - CC0 character mesh
+technology:
+  - Python
+  - Blender
+  - Rust
+  - Three.js
+  - WebGPU
+  - MCP
+threejs_integration: ready
+feature_compat:
+  glb-export: native
+  webgpu-skin-materials: experimental
+  mcp-server: native
+related:
+  - humanoit
+  - mesh-2-hair
+  - charactergen
+  - unirig
 ---
-
 > Open-source project by **[Directed Games](https://github.com/directed-games)** under the **MIT license** with **CC0 base meshes**.
 
 ## What It Does

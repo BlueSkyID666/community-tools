@@ -35,8 +35,34 @@ agent_prompt: |
   4. Ask before adding dependencies or modifying existing animation/rigging files.
   5. Preserve key contracts: return joint-frame quaternion corrections without mutating model matrices in place, refresh FK between dependent solves (hip/knee -> ankle aim), distinguish raw vs. sign-fixed partial-weight blending between aim and two-bone jobs, and invalidate zero-denominator ray-plane hits (g = 0).
   6. Verify with the analytic soft-reach fixture (a = b = 5, soften = 0.8, target (10, 0, 0) -> rho = 1199/128, reached = false), offset-aim line-intersection fixture (f = +X, o = (1, 3, 0), t = (4, 3, 0) -> identity, reached = true), and full-chain FK round-trip within 1e-5.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - character-realism
+  - procedural-cities
+  - living-cities
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - animation
+  - inverse kinematics
+  - foot ik
+  - c plus plus
+technology:
+  - C++
+  - TypeScript
+  - WebAssembly
+threejs_integration: ready
+related:
+  - acl
+  - magicarticulate
+  - three-vrm
+  - theatre-js
 ---
-
 > Open-source project by **[guillaumeblanc](https://github.com/guillaumeblanc)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

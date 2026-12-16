@@ -33,8 +33,33 @@ agent_prompt: |
   4. Preserve exact rollback invariants: snapshot `S[F]` represents state *before* executing tick `F`, save frame `0` before stepping, separate input assembly (`SynchronizeInputs`) from earliest-mismatch correction (`CheckSimulationConsistency` / `AdjustSimulation`), reset prediction cursors without deleting actual inputs on rollback, enforce prediction barrier `F >= M && F - C >= M`, and suppress presentation/outbound resend/irreversible SFX during replay ticks.
   5. Verify with deterministic tests: start `x = 0` adding remote byte each tick, deliver remote tick `0 = 1`, step ticks `0..3` (`x = 4, F = 4`), then deliver `1 = 1` and `2 = 3`: assert rollback loads `S[2]` (`x = 2`), runs exactly 2 replay ticks (`actual 3`, `predicted 3`) to produce `x = 8` matching an all-actual `[1, 1, 3, 3]` run, and check delivering `3 = 3` triggers zero extra rollbacks.
 verify_note: Reviewed pond3r/ggpo input_queue.cpp, sync.cpp, and backends/p2p.cpp rollback prediction and snapshot ring logic.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - rollback netcode
+  - multiplayer
+  - netcode
+  - cpp
+technology:
+  - C++
+  - TypeScript
+threejs_integration: reference
+related:
+  - bevy-replicon
+  - box2d
+  - colyseus
+  - geckos-io
 ---
-
 > Open-source project by **[pond3r](https://github.com/pond3r)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

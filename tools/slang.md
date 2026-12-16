@@ -36,8 +36,40 @@ agent_prompt: |
   4. Structure shader code cleanly with Slang `module` / `import` declarations, `interface` + generic specialization (replacing brittle `#ifdef` preprocessor permutations), and explicit capability/target flags (`-target wgsl`, `-target spirv`, `-entry`, `-stage`).
   5. When targeting WebGPU, validate the emitted `.wgsl` directly in the browser's `device.createShaderModule()` (or Tint/Naga) to ensure binding groups, storage buffer layouts, and workgroup limits match WebGPU constraints.
   6. Verify by compiling a modular `.slang` compute or fragment shader via `slangc` into the target format, inspecting the generated output for readable identifiers and clean reflection metadata, and running a visual or compute parity test.
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - real-time shaders
+  - visual effects
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - shaders
+  - wgsl
+  - hlsl
+  - spir v
+technology:
+  - WebGPU
+  - C++
+  - Unreal Engine
+  - Unity
+  - WGSL
+  - GLSL
+  - HLSL
+  - Vulkan
+threejs_integration: ready
+related:
+  - unityurptoonlitshaderexample
+  - charactergen
+  - kajiya
+  - xegtao
 ---
-
 > Open-source project by **[shader-slang](https://github.com/shader-slang)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

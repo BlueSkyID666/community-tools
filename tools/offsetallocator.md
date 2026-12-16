@@ -32,8 +32,35 @@ agent_prompt: |
   4. Preserve out-of-band metadata ownership (returning `(offset, metadataIndex)` without touching managed memory), round-down insertion / round-up search across 256 3-bit-mantissa bins, 32-bit top + 8-bit leaf occupancy bitmasks, physical neighbor coalescing on free, and the cursor-0 metadata guard.
   5. Verify with the exact arena fixture (`C=8`, arena length `65`): allocate `17` (`offset=0`, tail `[17,65)` in class `28`), allocate `16` (`offset=17`, tail `[33,65)`), free both confirming full merge back to `[0,65)` with compact report `(65, 64)`; also verify request `65` fails cleanly in a fresh `65`-unit arena (class `33 > 32`) and cursor-0 exhaustion under `C=3, length=64`.
 verify_note: Reviewed sebbbi/OffsetAllocator 256-bin float encoding, bitmap lookup, tail splitting, and neighbor-coalescing implementation at commit 3610a73.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - procedural-cities
+  - living-cities
+  - lod-impostors
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - memory allocator
+  - suballocator
+  - gpu buffers
+  - webgpu
+technology:
+  - C++
+  - TypeScript
+  - Vulkan
+  - DirectX 12
+threejs_integration: reference
+related:
+  - gltfjsx
+  - imguizmo
+  - webgpu-inspector
+  - comfyui-3d-pack
 ---
-
 > Open-source project by **[sebbbi](https://github.com/sebbbi)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

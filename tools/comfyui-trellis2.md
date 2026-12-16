@@ -39,8 +39,40 @@ agent_prompt: |
   3. Ask me before cloning into `ComfyUI/custom_nodes/`, running `python install.py` (which installs `comfy-env` / `pixi` dependencies), or downloading multi-GB TRELLIS.2 weights.
   4. Wire a repeatable ComfyUI workflow JSON that chains concept-image generation or background removal (`rmbg`) into T-pose character generation via TRELLIS.2 with PBR albedo/roughness/metallic export to `.glb`, optionally connecting directly into `ComfyUI-UniRig` for auto-rigging.
   5. Verify the exported `.glb` in Blender and our target engine (triangle count, PBR metallic/roughness channel packing, UV layout, scale, and orientation) and run `glTF-Transform` compression before committing to the game repo.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - ComfyUI
+threejs_integration: ready
+related:
+  - comfyui-3d-pack
+  - comfyui-hunyuan3dwrapper
+  - luau
+  - sokol
 ---
-
 > Open-source project by **[PozzettiAndrea](https://github.com/PozzettiAndrea)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -35,8 +35,37 @@ agent_prompt: |
   4. Preserve unit/coordinate contracts and fix known edge cases when porting (e.g., use infinity for stationary DDA axes and explicit cluster lengths in lightmap grid traversal; clamp ray margin or guard zero-length spring arms intentionally).
   5. Verify each ported subsystem against its quantitative fixture: two-rectangle 0.125-margin navmesh stitch (length 1.5), 16-ray one-bounce lightmap accumulation yielding RGB (2,2,2), and z=5 plane spring-arm sweep (safe fraction 0.4375 -> 1.75 m vs. ray hit 1.99 m).
 verify_note: Reviewed godotengine/godot navigation_3d, lightmapper_rd, and spring_arm_3d C++ and GLSL implementations.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - procedural-cities
+  - living-cities
+  - crowd-npcs
+search_terms:
+  - game physics
+  - gameplay systems
+  - global illumination
+  - photorealistic lighting
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+  - godot
+  - navmesh
+technology:
+  - Godot
+  - C++
+  - GLSL
+threejs_integration: reference
+related:
+  - rtxpt
+  - behaviortree-cpp
+  - goap
+  - godot-steering-ai-framework
 ---
-
 > Open-source project by **[godotengine](https://github.com/godotengine)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

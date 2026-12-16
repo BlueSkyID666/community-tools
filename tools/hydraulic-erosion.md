@@ -31,8 +31,28 @@ agent_prompt: |
   4. Preserve row-major cell coordinates, bilinear height/gradient sampling, normalized radius-3 erosion brush weights, sufficient border margins for both brush offsets and bilinear interpolation, and crediting only actual clamped soil removal to droplet sediment.
   5. Verify with deterministic mass-balance fixtures: a drop of `0.1` at unit speed/water must give capacity `0.4`, cap erosion at `0.1`, and credit `0.1` sediment; a subsequent `0.04` climb at cell center must deposit `0.01` to each of the four corners; audit total bed height + carried sediment across a sloped ramp, ridge, and flat basin for zero NaNs and clean tile borders.
 verify_note: Reviewed SebLague/Hydraulic-Erosion C# brush initialization and HLSL compute droplet advection/erosion kernels.
+capabilities:
+  - procedural-terrain
+  - hydraulic-erosion
+  - heightmaps
+search_terms:
+  - realistic terrain erosion
+  - hydraulic erosion heightmap
+  - mountain canyons
+  - procedural landscape
+technology:
+  - "C#"
+  - Unity
+  - HLSL
+  - Compute Shaders
+threejs_integration: reference
+feature_compat:
+  compute-erosion: requires-port
+related:
+  - directed-desert
+  - rootcause
+  - terrain3d-scatter
 ---
-
 > Open-source project by **[SebLague](https://github.com/SebLague)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -36,8 +36,37 @@ agent_prompt: |
   4. Preserve key transport invariants: prefix-sum float-element segment bases (`ArPos`), strict `remove -> add -> change` command batch ordering, single in-flight ping-pong buffer ownership (returning transferred `ArrayBuffer`s in `poststep` without touching them while detached), world-generation counters on reset to discard stale replies, and explicit solver substep parity across backends.
   5. Verify with deterministic checks: assert compact total lengths `54,700` (base/Jolt/Rapier), `58,300` (Ammo), `60,860` (PhysX) and joint base `32,000`; run an 8 Hz, 2-substep gravity `(0, -8, 0)` fixture from `(1, 0, 0)` velocity `(2, 0, 0)` across direct, worker-copy, and transfer modes and confirm identical `Ar[0..7] = [1.25, -0.09375, 0, 0, 0, 0, 1, 0]`; and test remove+re-add+change in one batch plus stale-world reply rejection.
 verify_note: Reviewed lo-th/phy Config.js, motor Engine.js, and Jolt/Ammo/Rapier worker engine adapters.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - ocean-water
+  - fluid-simulation
+  - character-realism
+  - skeletal-rigging
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic water
+  - ocean waves
+  - realistic characters
+  - 3D avatars
+  - physics
+  - threejs
+  - web worker
+  - jolt
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - JavaScript
+  - WebAssembly
+threejs_integration: ready
+related:
+  - joltphysics-js
+  - bitecs
+  - camera-controls
+  - ecctrl
 ---
-
 > Open-source project by **[lo-th](https://github.com/lo-th)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -35,8 +35,34 @@ agent_prompt: |
   4. Ask before adding dependencies or modifying existing engine runtime files.
   5. Preserve key invariants: validate string identity and non-nil value on every cached slot probe, apply table GC write barriers on writes, reacquire stack pointers after fallbacks/callbacks, root newly allocated objects before GC safe points, and honor ordered threshold clamping (B then G) in the pacer.
   6. Verify with bytecode parity across switch vs. computed-goto and cached vs. uncached paths, table relocation/read-only-write tests, the exact 17,289-byte PI-pacer fixture, and tri-color barrier survival tests during mark and sweep.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - scripting vm
+  - luau
+  - lua
+  - garbage collector
+technology:
+  - C++
+  - WebAssembly
+threejs_integration: ready
+related:
+  - comfyui-trellis2
+  - sokol
+  - spector-js
+  - bgfx
 ---
-
 > Open-source project by **[luau-lang](https://github.com/luau-lang)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

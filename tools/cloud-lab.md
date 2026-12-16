@@ -32,8 +32,34 @@ agent_prompt: |
   4. Preserve the shared world-to-volume coordinate mapping across generation, lighting, and ray-marching (texel centers at half-integer indices, larger byte values farther inside, approximate distance field—never use as exact sphere-tracing steps), plus Beer-Lambert front-to-back transmittance accumulation (`t = exp(-extinction * density * ds)`).
   5. Verify with automated checks: a single ellipsoid surface point encodes ~`128`, uniform optical depth `1.0` produces transmittance ~`0.3679` invariant to doubling step count, and a moving-camera stability pass tracks thin backlit wisps for temporal luma spikes separate from silhouette motion.
 verify_note: Reviewed lovisdotio/cloud-lab 3D ellipsoid scaffold builder, cumulus cleft shader, and temporal stability test at commit f248776.
+capabilities:
+  - volumetric-clouds
+  - cloud-shadows
+  - dynamic-sky
+  - procedural-weather
+search_terms:
+  - cumulus clouds
+  - realistic weather
+  - raymarched clouds
+  - moving cloud cover
+  - temporal cloud stability
+technology:
+  - Three.js
+  - WebGL
+  - GLSL
+  - JavaScript
+threejs_integration: adaptation
+feature_compat:
+  volumetric-clouds: webgl-only
+  ellipsoid-scaffold: native
+  temporal-stability-tests: native
+related:
+  - solstice
+  - three-geospatial
+  - directed-lighting
+  - threejs-skills
+benchmarks: "112x80x112 8-bit 3D scaffold volume with automated 16x13 wisp temporal-stability regression harness."
 ---
-
 > Open-source project by **[lovisdotio](https://github.com/lovisdotio)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -36,8 +36,38 @@ agent_prompt: |
   4. Handle Tiled's Global Tile ID (GID) bitmasks strictly: strip the top flip/rotation flags (`0x80000000` horizontal, `0x40000000` vertical, `0x20000000` diagonal, `0x10000000` hex-120°) before resolving `localId = gid - tileset.firstgid`, and resolve external `.tsj` tileset references cleanly.
   5. Separate visual tile layers, physics collision rectangles/polygons (object layers), and typed gameplay spawn markers (NPCs, triggers, portals, patrol paths) into distinct named layers with typed custom properties.
   6. Verify by loading a multi-layer `.tmj` fixture with flipped tiles, custom properties, and polygon colliders, asserting exact world-coordinate alignment, proper flip transforms, and clean texture-atlas rendering without tile seams.
+capabilities:
+  - level-design
+  - procedural-cities
+  - weather-precipitation
+  - wind-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+  - living-cities
+  - webgpu-optimization
+search_terms:
+  - level design
+  - procedural worlds
+  - realistic weather
+  - dynamic weather
+  - procedural terrain
+  - erosion landscape
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+threejs_integration: ready
+related:
+  - scatter
+  - debroglie
+  - draco
+  - enkits
 ---
-
 > Open-source project by **[mapeditor](https://github.com/mapeditor)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

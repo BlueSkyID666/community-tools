@@ -38,8 +38,39 @@ agent_prompt: |
   3. Set up a repeatable CLI invocation using `infer.py`—either full generation via VecShape or refining an existing coarse `.glb`/`.obj` with `--coarse-mesh` at 1024 (or 1536) resolution using an aligned clay/normal reference image.
   4. Condition any generated mesh through Hullyeah or glTF-Transform (decimation, UV packing, LODs, Draco/Meshopt compression) and inspect the resulting `.glb` in Directed's GLB Viewer before placing it in our game.
 verify_note: Reviewed DreamTechAI/Direct3D-V3 (MIT, ACM TOG / SIGGRAPH Asia 2026) and wushuang98/Direct3D-V3 Hugging Face weights.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - procedural-terrain
+  - hydraulic-erosion
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - procedural terrain
+  - erosion landscape
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - blockbench
+  - charactergen
+  - hunyuan3d-2
+  - pixal3d
 ---
-
 > Open-source project by **[DreamTechAI](https://github.com/DreamTechAI)** (Shuang Wu et al., ACM TOG / SIGGRAPH Asia 2026). Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

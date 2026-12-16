@@ -35,8 +35,36 @@ agent_prompt: |
   4. Preserve whole-ticket atomicity (never split parties), session-collision rejection, inclusive count-bound queries (`candidate.min >= root.min`, `candidate.max <= root.max`), bidirectional reverse-predicate caching, and serialized commit + index deletion.
   5. Verify with deterministic fixtures: root A (`[4,5]`, multiple `2`, 1 player) plus four 1-player candidates B–E (`100..400 ns`) must form `{A, B, C, D}` and leave newest ticket E queued; two 2-player parties with A must produce no match rather than splitting a party; confirm shared-session rejection and wide-integer mean-timestamp tie-breaking.
 verify_note: Reviewed heroiclabs/nakama indexed matchmaker, reverse-precision checks, and DP whole-ticket trimming.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - matchmaking
+  - multiplayer
+  - netcode
+  - game server
+technology:
+  - Three.js
+  - Unity
+  - Godot
+  - Unreal Engine
+  - C++
+threejs_integration: ready
+related:
+  - bevy-replicon
+  - box2d
+  - colyseus
+  - geckos-io
 ---
-
 > Open-source project by **[heroiclabs](https://github.com/heroiclabs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

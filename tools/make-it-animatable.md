@@ -39,8 +39,39 @@ agent_prompt: |
   3. Confirm whether we should run MIA v1 (`app.py`, supports mesh and 3DGS inputs) or MIA v2 (`v2` branch, `app_v2.py`, higher capacity mesh-only backbone with improved skinning post-processing and global-transform restoration).
   4. Wire a reproducible local batch or Gradio rigging workflow that ingests unrigged character `.glb`/`.obj` meshes (even in non-standard stylized proportions or non-T-poses), predicts Mixamo joints, ortho6d pose-to-rest transforms, and linear blend skinning weights, and exports cleanly to `.fbx` and `.glb`.
   5. Verify the exported rigged character by playing a Mixamo walk/idle clip in Blender or Three.js, checking shoulder/hip deformation, joint orientation, root transform, and max bone influences per vertex (<= 4 for WebGL/WebGPU).
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - weather-precipitation
+  - wind-simulation
+  - character-realism
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic weather
+  - dynamic weather
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+  - auto rigging
+  - skinning weights
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - Blender
+threejs_integration: ready
+related:
+  - magicarticulate
+  - instantmesh
+  - bonedry
+  - comfyui-unirig
 ---
-
 > Open-source project by **[jasongzy](https://github.com/jasongzy)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

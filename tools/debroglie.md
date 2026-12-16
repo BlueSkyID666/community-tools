@@ -31,8 +31,35 @@ agent_prompt: |
   4. Preserve strict reciprocity in forward/reverse adjacency tables, keep world-space placement inside a topology adapter rather than inside the wave state, and keep pending vs. processed ban events cleanly distinguished during rollback.
   5. Verify with deterministic unit tests: run a 2-cell equality-adjacency fixture with weights `[1, 3]` and draw `0.10` to verify propagation to `[{A}, {A}]` and exact counter restoration on undo, test masked/disconnected cells produce zero neighbor events, and verify 1-frame vs. 2-frame backjump ban semantics.
 verify_note: Reviewed BorisTheBrave/DeBroglie AC-4 propagator, backtracking trail, and heap entropy tracker.
+capabilities:
+  - level-design
+  - procedural-cities
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - living-cities
+search_terms:
+  - level design
+  - procedural worlds
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - procedural cities
+  - urban environments
+  - wave function collapse
+  - procgen
+technology:
+  - Unity
+  - TypeScript
+threejs_integration: reference
+related:
+  - ldtk
+  - material-maker
+  - tone-js
+  - tiled
 ---
-
 > Open-source project by **[BorisTheBrave](https://github.com/BorisTheBrave)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

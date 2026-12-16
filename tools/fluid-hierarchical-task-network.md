@@ -31,8 +31,36 @@ agent_prompt: |
   4. Preserve speculative fact-stack checkpointing and rollback on sequence failure, separate `PlanOnly` vs. `PlanAndExecute` vs. `Permanent` effect semantics, Method Traversal Record (MTR) priority screening, and transactional rollback + inner-before-outer frame ordering on nested pauses.
   5. Verify with deterministic unit tests: run a root selector `[SetBad(Permanent x=9), Require8]` vs. `[Load(PlanAndExecute x=3), Pause, Use(Require3)]` from `x=0` asserting rollback, `Partial` queue `[Load]` with MTR `[1]`, and resumed `[Use]` after `Load` executes; test `Permanent` + `PlanOnly` commit boundary, MTR `[0,0,1]` beating `[0,1,0]` (and rejecting identical records), and nested inner pauses `[A, Pause, B, Pause, C] + D` executing `[A]`, `[B]`, `[C, D]`.
 verify_note: Reviewed ptrefall/fluid-hierarchical-task-network BaseContext, Selector/Sequence decomposition, PausePlan continuations, and Planner tick lifecycle.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - dynamic-sky
+  - atmospheric-scattering
+  - ocean-water
+  - fluid-simulation
+  - foliage-vegetation
+  - wind-simulation
+search_terms:
+  - game physics
+  - gameplay systems
+  - photorealistic sky
+  - atmospheric scattering
+  - realistic water
+  - ocean waves
+  - realistic vegetation
+  - procedural foliage
+  - procedural cities
+  - urban environments
+technology:
+  - Unity
+  - TypeScript
+threejs_integration: reference
+related:
+  - joltphysics-js
+  - threejs-conference
+  - behaviortree-cpp
+  - colyseus
 ---
-
 > Open-source project by **[ptrefall](https://github.com/ptrefall)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

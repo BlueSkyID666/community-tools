@@ -36,8 +36,30 @@ agent_prompt: |
   3. Ask me before installing CMake 4.5+, Vulkan SDK, Git LFS assets, or wiring NRC/SHaRC into an active renderer.
   4. Verify cache convergence latency when toggling dynamic lights, confirm cache eviction/age-out stability under camera movement, and compare indirect bounce accuracy against a multi-bounce path-traced reference.
 verify_note: Reviewed NVIDIA-RTX/RTXGI v2.0 README (DX12 & Vulkan NRC + SHaRC world-space radiance caching; DDGI moved to RTXGI-DDGI); upstream NVIDIA SDK License.md applies.
+capabilities:
+  - global-illumination
+  - ddgi
+  - real-time-gi
+  - reflections
+search_terms:
+  - DDGI dynamic diffuse global illumination
+  - real-time bounce light
+  - AAA global illumination
+  - photorealistic interiors
+technology:
+  - C++
+  - HLSL
+  - DirectX 12
+  - Vulkan
+threejs_integration: reference
+feature_compat:
+  ddgi-probes: requires-port
+related:
+  - directed-lighting
+  - rtxdi
+  - gmshaders-radiance-cascades
+  - voxel-cone-tracing
 ---
-
 > Open-source project by **[NVIDIA-RTX](https://github.com/NVIDIA-RTX)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -34,8 +34,35 @@ agent_prompt: |
   3. Ask me before installing PyTorch/CUDA toolchains or compiling custom CUDA extensions.
   4. After training, export cleaned `.ply` splats, verify splat count, SH degree, and PSNR on held-out views, then route the `.ply` through SuperSplat (pruning + compression) for browser delivery in Three.js via Spark (or PlayCanvas / Brush).
 verify_note: Reviewed nerfstudio-project/gsplat README (Apache-2.0; v1.5.3/v1.6.0-dev CUDA 3DGS & 3DGUT, MCMC densification, AccuTile, sparse 3DGS, multi-GPU, experimental HiGS fp16 inference).
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - weather-precipitation
+  - wind-simulation
+  - gaussian-splatting
+  - photorealistic-environments
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - realistic weather
+  - dynamic weather
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - destructible environments
+  - real-time fracture
+  - 3dgs
+  - 3dgut
+technology:
+  - Python
+threejs_integration: adaptation
+related:
+  - instant-ngp
+  - spark
+  - rtxns
+  - 3dgrut
 ---
-
 > Open-source project by **[nerfstudio-project](https://github.com/nerfstudio-project)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

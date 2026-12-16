@@ -36,8 +36,39 @@ agent_prompt: |
   3. Build a clean CLI invocation around `python run.py configs/instant-mesh-large.yaml <image.png> --export_texmap` (adding `--no_rembg` when supplying pre-masked RGBA PNGs) and convert the resulting `.obj` + texture map cleanly to `.glb` via Blender or `trimesh` + `glTF-Transform`.
   4. Post-process every exported `.glb` with `glTF-Transform` / `meshoptimizer` (decimate dense FlexiCubes triangles, compress textures to WebP/KTX2, normalize bottom-center pivot `minY = 0` and real-world meter scale).
   5. Verify 6-view Zero123++ consistency, silhouette fidelity, UV texture seams, scale, and triangle budget in Three.js or Blender.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - weather-precipitation
+  - wind-simulation
+  - character-realism
+  - skeletal-rigging
+  - image-to-3d
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic weather
+  - dynamic weather
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+  - 3d generation
+  - image to 3d
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - ComfyUI
+threejs_integration: ready
+related:
+  - pixal3d
+  - sam-3d-objects
+  - step1x-3d
+  - make-it-animatable
 ---
-
 > Open-source project by **[TencentARC](https://github.com/TencentARC)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

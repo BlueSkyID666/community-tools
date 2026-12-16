@@ -35,8 +35,33 @@ agent_prompt: |
   3. Ask me before installing CUDA toolchains, building from source, or downloading large release archives/datasets.
   4. Verify exported meshes by inspecting watertightness, polygon count, and scale, then retopologizing/compressing into `.glb` (via Hullyeah / glTF-Transform) before loading into the game engine.
 verify_note: Reviewed NVlabs/instant-ngp README (SIGGRAPH 2022; NeRF, neural SDF, neural image/volume primitives on tiny-cuda-nn, NeRF->Mesh & SDF->Mesh export, VR mode); NVIDIA Research license applies.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - weather-precipitation
+  - wind-simulation
+  - gaussian-splatting
+  - photorealistic-environments
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - realistic weather
+  - dynamic weather
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - nerf
+  - neural sdf
+  - 3d reconstruction
+  - hash grid
+technology:
+  - C++
+threejs_integration: ready
+related:
+  - gsplat
+  - spark
+  - 3dgrut
+  - babylon-js
 ---
-
 > Open-source project by **[NVlabs](https://github.com/NVlabs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

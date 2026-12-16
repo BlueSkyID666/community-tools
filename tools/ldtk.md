@@ -35,8 +35,36 @@ agent_prompt: |
   4. Implement exact rule semantics: odd square row-major signed patterns (0 skip, literal ±value, ±ANYTHING sentinel, ±group UID encoded above 999), out-of-bounds nullable substitution, modulo/checker/chance/Perlin anchor gates, 4-way flip precedence (none, X, Y, XY), stamp pivot truncation before flipping, and anchor-level break-on-match / opaque pruning.
   5. Verify with deterministic tests: test edge substitution (null fails vs. 0 passes on `-ANYTHING`), group UID `+3000`/`-3000` matching, blocked anchors preventing locks, and exact pixel output on a 3×3 X-flipped stamp fixture.
 verify_note: Reviewed deepnight/ldtk AutoLayerRuleDef.hx and LayerInstance.hx autotiling rule matcher and pruning logic.
+capabilities:
+  - level-design
+  - procedural-cities
+  - ocean-water
+  - fluid-simulation
+  - foliage-vegetation
+  - wind-simulation
+  - living-cities
+search_terms:
+  - level design
+  - procedural worlds
+  - realistic water
+  - ocean waves
+  - realistic vegetation
+  - procedural foliage
+  - procedural cities
+  - urban environments
+  - level editor
+  - autotiling
+technology:
+  - Godot
+  - Unity
+  - Three.js
+threejs_integration: ready
+related:
+  - debroglie
+  - material-maker
+  - tone-js
+  - tiled
 ---
-
 > Open-source project by **[deepnight](https://github.com/deepnight)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -35,8 +35,34 @@ agent_prompt: |
   4. Build a clean `AudioManager` wrapper that separates Music, SFX, and UI buses, handles browser autoplay unlock on the first user gesture, supports mute/focus-blur pausing (`visibilitychange`), and encodes dual codec fallbacks (`['clip.webm', 'clip.mp3']` or Opus + AAC/MP3 for Safari).
   5. When using spatial audio with Three.js, sync `Howler.pos(x, y, z)` and `Howler.orientation(fwdX, fwdY, fwdZ, upX, upY, upZ)` from the active camera each frame, and call `sound.pos(x, y, z, id)` for moving emitters.
   6. Verify by testing rapid overlapping SFX triggers, music crossfades (`fade()`), tab-switch mute/resume, and spatial left/right panning as the camera rotates around an emitter.
+capabilities:
+  - spatial-audio
+  - procedural-audio
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D spatial audio
+  - procedural sound effects
+  - procedural cities
+  - urban environments
+  - spatial audio
+  - procedural SFX
+  - web audio
+  - audio
+  - sfx
+  - sound sprites
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+  - JavaScript
+threejs_integration: ready
+related:
+  - kira
+  - soloud
+  - tone-js
+  - zzfx
 ---
-
 > Open-source project by **[goldfire](https://github.com/goldfire)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

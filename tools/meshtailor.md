@@ -27,8 +27,27 @@ author:
   name: khelevaster-ship-it (@ParadigmFoundry)
   url: https://github.com/khelevaster-ship-it/
 verify_note: Reviewed repository; listed with @ParadigmFoundry / khelevaster-ship-it permission.
+capabilities:
+  - cloth-simulation
+  - garment-draping
+  - character-realism
+  - mesh-processing
+search_terms:
+  - fit clothing to character
+  - garment fitting
+  - outfit rigging
+  - character wardrobe
+technology:
+  - Python
+  - Blender
+  - Three.js
+threejs_integration: ready
+related:
+  - nedo
+  - humanoit
+  - meshshears
+  - meshgrip
 ---
-
 > Created by **[@ParadigmFoundry](https://x.com/ParadigmFoundry)** ([github.com/khelevaster-ship-it](https://github.com/khelevaster-ship-it/)). Listed on Directed Games with the author's permission — this is a community tool, not built by Directed Games.
 
 ## What it is for (and when you need it)

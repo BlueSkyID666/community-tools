@@ -37,8 +37,31 @@ agent_prompt: |
   3. Ask me before installing Conda environments, OptiX/CUDA extensions, or downloading datasets.
   4. Verify training and rendering on a small test capture, checking secondary reflection/shadow accuracy and clean export to downstream Gaussian viewers or USDZ/PLY consumers.
 verify_note: Reviewed nv-tlabs/3dgrut README (Apache-2.0; SIGGRAPH Asia 2024 3DGRT, CVPR 2025 3DGUT, v2.0.0 Neural Harmonic Textures, NCore v4 support).
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - gaussian-splatting
+  - photorealistic-environments
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - global illumination
+  - cinematic lighting
+  - post-processing
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - ray tracing
+  - 3dgrt
+  - 3dgut
+threejs_integration: ready
+related:
+  - brush
+  - spark
+  - babylon-js
+  - falcor
 ---
-
 > Open-source project by **[nv-tlabs](https://github.com/nv-tlabs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

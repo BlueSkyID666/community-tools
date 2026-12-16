@@ -32,8 +32,35 @@ agent_prompt: |
   4. Keep simulation state strictly deterministic (including seeded PRNG) and isolate presentation/audio side effects from replayed ticks.
   5. Verify with the deterministic rollback fixture: `M=8`, dense saves, state `x += remoteInput`; confirmed frame 0 (`2`), predicted frames 1–2 (`2`), then deliver late frames 1–2 (`4`) at `C=3` and assert the exact request sequence `Load(1), Advance(1), Save(2, x=6), Advance(2), Save(3, x=10), Advance(3)` ending at frame `4, x=14`, plus sparse-save and `M=0` lockstep boundary tests.
 verify_note: Reviewed gschup/ggrs input queue, sync layer, and P2P rollback request planner at commit 5ad0e63.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - multiplayer netcode
+  - rollback sync
+  - rollback netcode
+  - ggpo
+technology:
+  - Rust
+  - TypeScript
+  - WebAssembly
+threejs_integration: ready
+related:
+  - netfox
+  - bevy-replicon
+  - box2d
+  - colyseus
 ---
-
 > Open-source project by **[gschup](https://github.com/gschup)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

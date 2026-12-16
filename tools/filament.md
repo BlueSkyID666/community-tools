@@ -37,8 +37,37 @@ agent_prompt: |
   4. Preserve exact data contracts: X-major 16-slice logarithmic froxels (`[16-bit offset | 8-bit count]`), non-reordering sink-peel frame-graph compilation with separate liveness vs. backing-storage registration, parent-completion propagation on 1→0 transitions in the job system, and Morton quadtree atlas packing with 1-texel inset viewports and even-texel cascade snapping.
   5. Verify with isolated unit tests matching the numerical fixtures (single point light landing in froxel 1160 with word `0x00010001`, 3-pass peeled frame graph hitting 24,576-byte peak, root+2-child job barrier test, and 512-atlas directional tile snap/UV check).
 verify_note: Reviewed google/filament Froxelizer, FrameGraph, WorkStealingDequeue/JobSystem, and AtlasAllocator/ShadowMapManager sources.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - procedural-terrain
+  - hydraulic-erosion
+  - reflections
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - procedural terrain
+  - erosion landscape
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - pbr
+  - rendering
+technology:
+  - C++
+  - WebGL
+  - GLSL
+  - WebAssembly
+threejs_integration: ready
+related:
+  - bgfx
+  - brush
+  - drei
+  - falcor
 ---
-
 > Open-source project by **[google](https://github.com/google)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

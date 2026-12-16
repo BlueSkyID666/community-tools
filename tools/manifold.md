@@ -34,8 +34,40 @@ agent_prompt: |
   4. In JS/TS WASM workflows, initialize `await Module()` once, call `wasm.setup()`, convert `Manifold.getMesh()` typed arrays cleanly into `THREE.BufferGeometry` (`position`, `index`, plus recomputed or interpolated `normal`/`uv` attributes), and explicitly `.delete()` WASM `Manifold` / `CrossSection` objects to prevent linear-memory leaks.
   5. Note that Manifold enforces watertight two-manifold inputs (`status() === 'NoError'`); validate or repair imported meshes (`Mesh.merge()`) before running chained booleans.
   6. Verify by executing a chained multi-cut boolean (e.g., beveled chassis with coplanar cutouts and holes), asserting `manifold.status() === 'NoError'` and `manifold.volume() > 0`, and inspecting the converted `THREE.BufferGeometry` for clean shading and zero open edges.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - procedural terrain
+  - erosion landscape
+  - cinematic lighting
+  - post-processing
+technology:
+  - Three.js
+  - C++
+  - JavaScript
+  - WebAssembly
+  - Python
+  - Blender
+threejs_integration: ready
+related:
+  - step1x-3d
+  - godot-voxel
+  - lygia
+  - mapgen4
 ---
-
 > Open-source project by **[elalish](https://github.com/elalish)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

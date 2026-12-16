@@ -35,8 +35,34 @@ agent_prompt: |
   4. Wire `@geckos.io/server` on Node.js with HTTP signaling, explicit `authorization` hooks, fixed-timestep simulation loops, and compact binary state snapshots (`DataView`/`TypedArray` via `channel.raw.emit`) for high-frequency movement while reserving `{ reliable: true }` strictly for critical discrete events (match start, spawn, weapon pickup).
   5. Implement sequence numbers, stale-packet discard, client-side entity interpolation (snapshot buffer ~100 ms behind server time), and graceful disconnect cleanup on the Three.js client.
   6. Verify with two browser clients connected locally and under simulated 100 ms latency + 5% packet loss, confirming smooth movement without TCP freeze spikes and clean room/channel teardown on tab close.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - multiplayer
+  - netcode
+  - webrtc
+  - udp
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+threejs_integration: ready
+related:
+  - bevy-replicon
+  - box2d
+  - colyseus
+  - ggpo
 ---
-
 > Open-source project by **[geckosio](https://github.com/geckosio)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

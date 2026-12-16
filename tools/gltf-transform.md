@@ -35,8 +35,26 @@ agent_prompt: |
   4. Compose a deterministic pipeline using `@gltf-transform/core`, `@gltf-transform/extensions`, and `@gltf-transform/functions` (e.g., `dedup`, `prune`, `weld`, `resample`, `quantize`/`meshopt` or `draco`, and `textureCompress` to WebP/KTX2).
   5. Preserve skinning joints, morph targets, named nodes used by gameplay code, and custom `extras` metadata when pruning or flattening scenes.
   6. Verify by inspecting input vs. output file sizes, draw-call/material counts (`gltf-transform inspect`), and confirming the output GLB loads cleanly in the project's renderer with zero missing extensions.
+capabilities:
+  - webgpu-optimization
+  - glb-compression
+  - mesh-processing
+  - textures-materials
+search_terms:
+  - optimize GLB for web
+  - KTX2 texture compression
+  - meshopt Draco pipeline
+  - reduce draw calls
+technology:
+  - TypeScript
+  - Node.js
+  - JavaScript
+threejs_integration: ready
+related:
+  - meshoptimizer
+  - ktx-software
+  - draco
 ---
-
 > Open-source project by **[donmccurdy](https://github.com/donmccurdy)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

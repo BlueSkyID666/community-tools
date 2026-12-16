@@ -35,8 +35,37 @@ agent_prompt: |
   4. Design clean `@colyseus/schema` state classes (only syncing authoritative fields needed by clients, keeping inputs minimal), handle `onJoin` / `onLeave` (with `allowReconnection` grace window) / `onMessage` input validation on the server, and wire `@colyseus/sdk` (or `@colyseus/react`) cleanly on the client with smooth `lerp`/`slerp` interpolation into Three.js meshes.
   5. Keep server tick loops (`setSimulationInterval`) fixed-timestep and validate every client input server-side to prevent speed/teleport exploits.
   6. Verify by booting the local Colyseus server, connecting two concurrent browser clients to the same room, testing movement/action synchronization, disconnecting and reconnecting one client, and verifying clean room disposal when empty.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - dynamic-sky
+  - atmospheric-scattering
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - photorealistic sky
+  - atmospheric scattering
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - multiplayer
+  - netcode
+technology:
+  - Three.js
+  - Unity
+  - Godot
+  - TypeScript
+threejs_integration: ready
+related:
+  - entt
+  - koota
+  - bevy-replicon
+  - box2d
 ---
-
 > Open-source project by **[colyseus](https://github.com/colyseus)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

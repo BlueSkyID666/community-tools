@@ -35,8 +35,35 @@ agent_prompt: |
   3. Ask me before adding dependencies, changing build scripts, or overwriting existing files.
   4. Verify determinism by generating the same seed twice and asserting identical room graphs, tile counts, and critical-path connectivity, then confirm draw calls and frame time stay within budget on an 80-room layout.
 verify_note: Reviewed majidmanzarpour/threejs-procedural-dungeon (MIT, active Three.js repository with live demo).
+capabilities:
+  - level-design
+  - procedural-cities
+  - lighting-post-processing
+  - reflections
+  - living-cities
+  - webgpu-optimization
+  - lod-impostors
+search_terms:
+  - level design
+  - procedural worlds
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - threejs
+  - procedural generation
+technology:
+  - Three.js
+  - WebGL
+threejs_integration: ready
+related:
+  - babylon-js
+  - bgfx
+  - drei
+  - niagara
 ---
-
 > Open-source project by **[majidmanzarpour](https://github.com/majidmanzarpour)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

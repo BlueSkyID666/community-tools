@@ -36,8 +36,40 @@ agent_prompt: |
   4. Preserve buffer contracts: 64-triangle padded meshlets & vec4 corner addresses, byte vs. element offsets in BatchedMesh indirect arrays, stage-ordered fragment-before-vertex TSL analysis, and anisotropic opacity mip reduction for VXGI.
   5. Verify with targeted tests: run analytic LOD/frustum culling fixtures on meshlets, check BatchedMesh opaque/transparent sort order and post-`optimize()` index rebasing, compile TSL graphs on both WebGPU and WebGL 2 with matching float readbacks, and verify VXGI 1D slab cone-trace values within `1e-6`.
 verify_note: Reviewed mrdoob/three.js MeshletDrawingPipeline, BatchedMesh, TSL WGSL/GLSL NodeBuilders, and VXGI voxel cone tracing.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - ocean-water
+  - fluid-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+  - ray-tracing
+  - reflections
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - realistic water
+  - ocean waves
+  - procedural terrain
+  - erosion landscape
+  - global illumination
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - TSL
+  - WGSL
+  - GLSL
+threejs_integration: ready
+related:
+  - bevy
+  - filament
+  - fluid-sim
+  - godot-voxel
 ---
-
 > Open-source project by **[mrdoob](https://github.com/mrdoob)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

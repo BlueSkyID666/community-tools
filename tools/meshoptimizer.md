@@ -36,8 +36,30 @@ agent_prompt: |
   4. Ask before modifying build scripts, CMakeLists, or overwriting source meshes.
   5. Preserve the recommended GPU pipeline order: indexing -> vertex cache optimization -> optional overdraw optimization -> vertex fetch optimization -> vertex quantization -> compression/filtering.
   6. Verify by testing round-trip decode or `gltfpack` output on a sample mesh, checking triangle count, error metric, UV/normal preservation, and clean load in the target renderer.
+capabilities:
+  - webgpu-optimization
+  - mesh-processing
+  - lod-impostors
+  - glb-compression
+search_terms:
+  - meshlet optimization
+  - vertex cache LOD
+  - GLB compression
+  - WebGPU geometry performance
+technology:
+  - C++
+  - WebAssembly
+  - JavaScript
+threejs_integration: ready
+feature_compat:
+  wasm-decoder: native
+  lod-simplifier: native
+  meshlets: native
+related:
+  - gltf-transform
+  - three-mesh-bvh
+  - draco
 ---
-
 > Open-source project by **[zeux](https://github.com/zeux)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

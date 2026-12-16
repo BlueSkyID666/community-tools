@@ -35,8 +35,39 @@ agent_prompt: |
   4. Design hot-path components as Structure-of-Arrays (SoA) `Float32Array` / `Int32Array` / `Uint8Array` columns indexed by integer entity ID (`eid`), keep rendering handles outside hot math arrays, and write pure deterministic system functions executed inside a fixed-timestep accumulator.
   5. Avoid allocating arrays, closures, or `THREE.Vector3` instances inside per-frame system loops; upload packed transform matrices directly to `InstancedMesh.instanceMatrix` or WebGPU buffers.
   6. Verify by spawning 10,000+ moving entities in a benchmark scene, checking stable 60+ fps frame time with flat heap usage in DevTools Memory, and testing entity creation/removal recycling and observer callbacks.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-terrain
+  - hydraulic-erosion
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural terrain
+  - erosion landscape
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - TypeScript
+  - JavaScript
+threejs_integration: ready
+related:
+  - camera-controls
+  - ecctrl
+  - limboai
+  - phantom-camera
 ---
-
 > Open-source project by **[NateTheGreatt](https://github.com/NateTheGreatt)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

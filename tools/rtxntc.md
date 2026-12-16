@@ -34,8 +34,31 @@ agent_prompt: |
   3. For browser/Three.js WebGPU targets, note that RTXNTC is a native C++/DX12/Vulkan SDK—recommend KTX2/Basis Universal (via glTF-Transform) for production shipping, or prototype a small WGSL latent-decoder experiment only if targeting custom WebGPU demos.
   4. Ask me before installing CMake/CUDA/SDK toolchains or compressing large asset packs, and verify compressed materials with PSNR/visual diffs plus exact bits-per-texel VRAM comparisons against BC7/BC5 baselines.
 verify_note: Reviewed NVIDIA-RTX/RTXNTC v0.10.1 BETA README (up to 16 PBR channels, latent shapes, inline/load/feedback decode modes); upstream NVIDIA SDK license applies.
+capabilities:
+  - textures-materials
+  - pbr-materials
+search_terms:
+  - PBR textures
+  - procedural materials
+  - neural textures
+  - texture compression
+  - pbr materials
+  - rtx kit
+  - directx12
+  - vulkan
+  - vram optimization
+  - cpp
+technology:
+  - C++
+  - Vulkan
+  - DirectX 12
+threejs_integration: reference
+related:
+  - fastnoiselite
+  - material-maker
+  - mv-adapter
+  - neuralappearance
 ---
-
 > Open-source project by **[NVIDIA-RTX](https://github.com/NVIDIA-RTX)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

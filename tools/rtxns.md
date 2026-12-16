@@ -34,8 +34,37 @@ agent_prompt: |
   3. Ask me before installing CMake, Ninja, Vulkan SDK, Agility SDK, or Python SlangPy dependencies, and before modifying existing shader build pipelines.
   4. Verify by compiling a clean CMake preset (clearing bin/<platform>/<configuration>/shaders after Slang/DXC updates) or documenting the exact MLP weight layout, quantization, and Slang-to-WebGPU parity constraints.
 verify_note: Reviewed NVIDIA-RTX/RTXNS README (Slang 2026.20+, DX12 Cooperative Vectors & Vulkan VK_NV_cooperative_vector, SlangPy workflows); upstream NVIDIA SDK license applies.
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - weather-precipitation
+  - wind-simulation
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - real-time shaders
+  - visual effects
+  - realistic weather
+  - dynamic weather
+  - destructible environments
+  - real-time fracture
+  - neural shading
+  - slang
+  - cooperative vectors
+  - rtx kit
+technology:
+  - C++
+  - JavaScript
+  - Python
+  - Vulkan
+  - DirectX 12
+threejs_integration: reference
+related:
+  - gsplat
+  - lygia
+  - three-quarks
+  - threejs-conference
 ---
-
 > Open-source project by **[NVIDIA-RTX](https://github.com/NVIDIA-RTX)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

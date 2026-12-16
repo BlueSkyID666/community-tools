@@ -36,8 +36,34 @@ agent_prompt: |
   4. Preserve exact packing contracts: reserve `N + 1` free-space slots for `N` items, scan free spaces backward (visiting the smaller residual strip first), swap-remove on fit and push full-span strip first / short strip last (`dx > dy` splits vertically vs. `dx <= dy` horizontally), evaluate both orientations when rotation is enabled (fewer splits wins, ties keep original), keep trial runs non-mutating and only write placements during final replay, and check area conservation + non-overlap.
   5. Verify with deterministic checks: pack `A = 2×3, B = 2×1` (input order, max side `8`, discard step `1`, rotation enabled) and assert `3×3` bin with `A = (0, 0, 2, 3, unrotated)` and `B = (2, 0, 1, 2, rotated)`; verify `4×2` inside `5×4` rotates to leave 1 residual instead of 2; test exact `4×3` fit leaving 0 residuals; and assert pairwise disjointness + exact area sum across randomized batches.
 verify_note: Reviewed TeamHypersomnia/rectpack2D empty_spaces.h, insert_and_split.h, best_bin_finder.h, and finders_interface.h headers.
+capabilities:
+  - textures-materials
+  - pbr-materials
+  - foliage-vegetation
+  - wind-simulation
+  - procedural-cities
+  - living-cities
+search_terms:
+  - PBR textures
+  - procedural materials
+  - realistic vegetation
+  - procedural foliage
+  - procedural cities
+  - urban environments
+  - texture atlas
+  - bin packing
+  - sprites
+  - font atlas
+technology:
+  - C++
+  - TypeScript
+threejs_integration: reference
+related:
+  - material-maker
+  - behaviortree-cpp
+  - drei
+  - ink
 ---
-
 > Open-source project by **[TeamHypersomnia](https://github.com/TeamHypersomnia)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

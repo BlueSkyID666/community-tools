@@ -36,8 +36,39 @@ agent_prompt: |
   3. Build a repeatable Python inference script around `Trellis2ImageTo3DPipeline.from_pretrained("microsoft/TRELLIS.2-4B")` (or `example_texturing.py` for re-texturing existing blockout meshes), setting `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True` and exporting via `o_voxel.postprocess.to_glb(..., extension_webp=True)` with a sensible `decimation_target` and `texture_size` (`1024`–`2048` for game props/characters).
   4. Note that `to_glb` exports materials in `OPAQUE` alpha mode by default even when opacity data is baked into the texture alpha channel—wire `alphaMode: "MASK"` or `"BLEND"` only on transparent parts (capes, glass, foliage) during post-processing.
   5. Pipe the exported `.glb` through `glTF-Transform` / `meshoptimizer` (decimation, KTX2/WebP texture compression, bottom-center pivot normalization to real-world meters) and inspect silhouette fidelity, Base Color/Roughness/Metallic PBR channels, scale, and triangle budget in Three.js or Blender before committing to the game repo.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - volumetric-clouds
+  - cloud-shadows
+  - procedural-terrain
+  - hydraulic-erosion
+  - foliage-vegetation
+  - wind-simulation
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic weather
+  - moving cloud cover
+  - procedural terrain
+  - erosion landscape
+  - realistic vegetation
+  - procedural foliage
+  - realistic cloth
+  - garment simulation
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - hunyuan3d-2-1
+  - manifold
+  - draco
+  - blockbench
 ---
-
 > Open-source project by **[microsoft](https://github.com/microsoft)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

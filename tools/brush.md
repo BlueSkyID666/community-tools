@@ -36,8 +36,36 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing project files.
   5. Preserve exact coordinate contracts (pixel centers at integer + 0.5, row-major tile ranges, unsigned-sortable depth keys, stable multi-pass radix scatter).
   6. Verify the implementation with a deterministic 1x1 two-splat compositing test (checking both forward RGBA and order invariance), empty/edge-tile bounds tests, and CPU reference parity checks for radix argsort across block and scan-chunk boundaries.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - reflections
+  - gaussian-splatting
+  - photorealistic-environments
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - cinematic lighting
+  - post-processing
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - procedural cities
+  - urban environments
+  - webgpu
+  - rust
+technology:
+  - WebGPU
+  - Rust
+  - WGSL
+threejs_integration: ready
+related:
+  - babylon-js
+  - playcanvas-engine
+  - 3dgrut
+  - bgfx
 ---
-
 > Open-source project by **[ArthurBrussee](https://github.com/ArthurBrussee)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

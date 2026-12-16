@@ -38,8 +38,40 @@ agent_prompt: |
   3. Ask me before cloning into `ComfyUI/custom_nodes/`, running `install.py` (which installs compiled CUDA wheels like `nvdiffrast`, `pytorch3d`, `kiuikit`, `diff-gaussian-rasterization`), or downloading multi-GB checkpoints into `Checkpoints/`.
   4. Select the specific example workflow from `example_workflows/` that fits our character/prop goal (e.g., `PartCrafter` single-image-to-segmented-parts, multi-view reconstruction with InstantMesh/CRM, or UV/mesh conditioning) and copy only needed sample inputs into `ComfyUI/input/`.
   5. Verify exported `.glb`/`.obj` meshes and UV textures in Blender and our target engine (triangle budget, manifold geometry, scale, and `glTF-Transform` compression) before committing game assets.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - gaussian-splatting
+  - photorealistic-environments
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - ComfyUI
+threejs_integration: ready
+related:
+  - comfyui-hunyuan3dwrapper
+  - comfyui-trellis2
+  - babylon-js
+  - hunyuan3d-part
 ---
-
 > Open-source project by **[MrForExample](https://github.com/MrForExample)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

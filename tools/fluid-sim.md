@@ -34,8 +34,37 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing simulation/shader files.
   5. Preserve key contracts: pair spatial-hash key sorting with synchronized permutation reordering of position/predicted/velocity buffers, use explicit barriers between density/pressure/viscosity passes (and snapshot velocity for deterministic viscosity if desired), bind opaque scene depth—never fluid cap depth—for additive thickness rendering, and guard near-horizontal refracted rays and sentinel depth values (> 10000).
   6. Verify with the N=2, h=1 SPH fixture (positions (0,0,0) & (0.5,0,0), dt = 1/16 -> x velocities (-3/40, +3/40) and x positions (-3/640, 323/640) within 1e-6), sorted-key offset check ([0,2,2,3] -> [0,4,1,3]), and the 3x3 bilateral + normal fixture yielding (-1/sqrt(11), -1/sqrt(11), -3/sqrt(11), 1).
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - ocean-water
+  - fluid-simulation
+  - lighting-post-processing
+  - reflections
+  - character-realism
+  - skeletal-rigging
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic water
+  - ocean waves
+  - cinematic lighting
+  - post-processing
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - Unity
+  - WGSL
+  - HLSL
+threejs_integration: reference
+related:
+  - crest
+  - godot-voxel
+  - three-js
+  - fantasy-map-generator
 ---
-
 > Open-source project by **[SebLague](https://github.com/SebLague)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

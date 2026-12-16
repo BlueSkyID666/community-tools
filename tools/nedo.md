@@ -31,8 +31,28 @@ agent_prompt: |
   4. Ask before creating Conda environments, modifying existing asset build scripts, or overwriting project files.
   5. Wire a reproducible export script that keeps garment rest topology, unit scale, and frame rate aligned with the target character rig.
   6. Verify the setup by running one bundled example config (such as `examples/configs/two-layers.yaml`) with `infer.py`, confirming clean non-divergent vertex output across all frames and checking exported mesh bounds.
+capabilities:
+  - cloth-simulation
+  - garment-draping
+  - character-realism
+search_terms:
+  - realistic clothing
+  - neural cloth simulation
+  - garment draping
+  - wrinkle deformation
+technology:
+  - Python
+  - PyTorch
+  - CUDA
+threejs_integration: reference
+feature_compat:
+  cloth-simulation: requires-port
+related:
+  - meshtailor
+  - humanoit
+  - pages
+  - newton
 ---
-
 > Open-source project by **[zhojyu](https://github.com/zhojyu)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

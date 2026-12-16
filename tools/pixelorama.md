@@ -34,8 +34,32 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing canvas/tool files.
   5. Preserve key contracts: maintain two nullable pre-write records [A, B] per independent stream (e.g., symmetry mirrors), save the exact pre-write destination color before painting C, rollback B using its saved color *directly* (bypassing blend/alpha-lock) whenever |C.x - A.x| == 1 && |C.y - A.y| == 1 and |C.x - B.x| + |C.y - B.y| == 1, retain [A, C] on rollback, reject out-of-bounds dabs before mutating history, and reset history on stroke start or mode/target switches.
   6. Verify with the 4x4 L-corner fixture ((0,0) -> (1,0) seeded blue -> (1,1) rolling back (1,0) to blue and retaining [A, C]), straight-run no-rollback check, wider-turn (0,0)->(2,1)->(1,1) rollback check, and out-of-bounds isolation test.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - procedural cities
+  - urban environments
+  - pixel art
+  - sprite editor
+  - drawing tools
+  - pixel perfect
+  - gdscript
+  - godot
+technology:
+  - Godot
+  - TypeScript
+threejs_integration: ready
+related:
+  - comfyui-3d-pack
+  - comfyui-hunyuan3dwrapper
+  - comfyui-trellis2
+  - enkits
 ---
-
 > Open-source project by **[Orama-Interactive](https://github.com/Orama-Interactive)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

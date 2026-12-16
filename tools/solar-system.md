@@ -39,8 +39,37 @@ agent_prompt: |
   3. Evaluate radial multipliers `h` and 4-channel `UV0` shading data `(ejectaAngle, normalizedCraterDist, detail, biome)` on unit-radius sample vectors (using 512-thread compute groups guarded by `id >= N`, or an equivalent CPU loop), build separate collision meshes from unperturbed displaced samples, and guard cross products near crater poles/centers against `NaN`s.
   4. Verify with the `r = 0` fixture (`N = 6, F = 8`, `h = 1`, `p = (1,0,0)`, detail `0.25`, biome at origin radius `2`, ejecta crater at `(0,0,1)` radius `1` -> exact `UV0 = (-pi/2, sqrt(2), 0.25, 0.5)` within `1e-6`), plus `r = 2` manifold checks (`38` vertices, `72` triangles, 2 incident faces per edge) and `r = 11` (`N = 577`) out-of-bounds thread-guard tests.
 verify_note: "Reviewed SebLague/Solar-System SphereMesh, CelestialBodyGenerator, MoonShape, and MoonHeight/MoonShading compute shaders at commit 0c60882."
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - weather-precipitation
+  - wind-simulation
+  - hydraulic-erosion
+  - foliage-vegetation
+  - character-realism
+  - skeletal-rigging
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic weather
+  - dynamic weather
+  - procedural terrain
+  - erosion landscape
+  - realistic vegetation
+  - procedural foliage
+  - realistic characters
+  - 3D avatars
+technology:
+  - Unity
+  - WGSL
+  - HLSL
+threejs_integration: reference
+related:
+  - fantasy-map-generator
+  - mapgen4
+  - scatter
+  - ecctrl
 ---
-
 > Open-source project by **[SebLague](https://github.com/SebLague)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

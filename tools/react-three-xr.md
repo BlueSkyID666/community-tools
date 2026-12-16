@@ -34,8 +34,33 @@ agent_prompt: |
   4. Create a module-level `createXRStore()`, wrap scene children inside `<XR store={store}>`, expose user-gesture-triggered `store.enterVR()` / `store.enterAR()` buttons outside `<Canvas>`, and mount `<XROrigin>` to control player rig position and snap/smooth turning cleanly.
   5. Read controller axes/buttons inside `useFrame` via `useXRInputSourceState('controller', 'right')` (never triggering React re-renders per frame) and enforce headset-safe frame budgets (72–90+ Hz, low draw calls, MSAA over heavy post-processing).
   6. Verify in both a desktop WebXR emulator (IWER) and on target headset hardware (Quest / VisionOS / Pico) over HTTPS, checking pointer ray/grab interactions, floor height calibration, and session entry/exit recovery.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - webxr
+  - mixed reality
+  - react three fiber
+  - threejs
+  - hand tracking
+  - spatial computing
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+threejs_integration: ready
+related:
+  - behaviortree-cpp
+  - bevy-replicon
+  - bitecs
+  - box2d
 ---
-
 > Open-source project by **[pmndrs](https://github.com/pmndrs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

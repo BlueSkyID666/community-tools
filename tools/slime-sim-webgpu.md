@@ -29,8 +29,33 @@ agent_prompt: |
   Ask before adding GPU storage textures or altering existing render pipelines.
   Verify with the 9x9 single-agent fixture (agent at `(3,4)` heading `(1,0)`, step `1`, sensor offset `1`, radius `0.5`, decay `0.2`, blur `1` -> exact 3x3 lit block `x=3..5, y=3..5` with RGB `(23,23,23)` and alpha `255`), blur-bypass check (`0.99` -> only `(4,4)` at `204`), boundary reflection at `x=9 -> 10 -> 9`, and the binary32 hash tie-break parity check (`F=2^-25, FR=0.75-2^-24, FL=0.25-2^-26` turning right).
 verify_note: Reviewed SuboptimalEng/slime-sim-webgpu WGSL Physarum shaders and TypeScript host orchestration; upstream license not declared in metadata so manual license verification is required.
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - procedural-cities
+  - living-cities
+search_terms:
+  - real-time shaders
+  - visual effects
+  - procedural cities
+  - urban environments
+  - physarum
+  - slime mold
+  - webgpu
+  - wgsl
+  - compute shaders
+  - procedural vfx
+technology:
+  - WebGPU
+  - WGSL
+  - TypeScript
+threejs_integration: ready
+related:
+  - slang
+  - three-quarks
+  - typegpu
+  - unityurptoonlitshaderexample
 ---
-
 > Open-source project by **[SuboptimalEng](https://github.com/SuboptimalEng)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

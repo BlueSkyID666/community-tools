@@ -35,8 +35,35 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing AI/navigation files.
   5. Preserve key contracts: immutable CCW convex cells with reciprocal full-edge portals and corner flags, right-then-left interval endpoint ordering entering the next cell, reflected-goal heuristic and final-turn test, cone clipping tolerances (+0.01), exact-root lowest-g dominance pruning, and stall-triggered duplicate recording.
   6. Verify with the 5-square U-shaped fixture ((0.1, 1.9) -> (2.1, 1.9) yielding waypoints [(1,1), (2,1), (2.1,1.9)], cells [3,0,1,2,4], length sqrt(1.62)+1+sqrt(0.82)), straight 3-square shortcut, gap rejection at (1.5, 1.5), collinear heuristic check, and stall-limit activation sequence [10, 9, 9.5, 10].
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - crowd-npcs
+  - navmesh-pathfinding
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+  - pathfinding
+  - navmesh
+  - any angle
+  - polyanya
+technology:
+  - Rust
+  - TypeScript
+  - WebAssembly
+threejs_integration: ready
+related:
+  - behaviortree-cpp
+  - goap
+  - godot-steering-ai-framework
+  - mirror
 ---
-
 > Open-source project by **[vleue](https://github.com/vleue)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

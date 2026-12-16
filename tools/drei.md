@@ -34,8 +34,38 @@ agent_prompt: |
   4. Avoid shipping external CDN dependencies unexpectedly: configure local HDRI files for `<Environment files="/hdri/studio.hdr" />` and self-hosted Draco/Meshopt/KTX2 decoders for `useGLTF` rather than relying on remote presets in production games.
   5. Keep tree-shaking clean via named imports (`import { useGLTF, Environment } from '@react-three/drei'`) and call `useGLTF.preload(url)` for critical assets.
   6. Verify via production bundle build (inspecting bundle size for unexpected chunks), confirming offline asset loading without third-party CDN calls, and testing interactive controls and animations at 60 fps.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - foliage-vegetation
+  - wind-simulation
+  - reflections
+  - procedural-cities
+  - living-cities
+  - webgpu-optimization
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - realistic vegetation
+  - procedural foliage
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - TypeScript
+threejs_integration: ready
+related:
+  - bgfx
+  - instanced-mesh
+  - singularity
+  - babylon-js
 ---
-
 > Open-source project by **[pmndrs](https://github.com/pmndrs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -34,8 +34,39 @@ agent_prompt: |
   4. Preserve cycle rejection on edge edits, separate declaration scoping vs. `(statementScope, node, exactCoordinateText, outputIndex)` caching so UV-transformed fan-out never aliases stale samples, and value-only uniform updates without shader recompilation.
   5. Verify with a deterministic scalar fixture: producer `A` outputs `uv.x * gain` (`gain=0.5`), consumer `B` sums `left=A(uv)`, `right=A(uv)`, `bias=0.25`; at `UV=(0.25, 0.75)` assert exact `0.5` with one `gain` uniform and one `A` assignment; sampling `right` at `(0.5, 0.75)` must emit two `A` assignments and `0.625`; updating `gain=1.0` must keep shader text identical and output `0.75`; reject back-edge cycles `B -> A`.
 verify_note: Reviewed RodZill4/material-maker templated GLSL shader graph compiler in gen_shader.gd, gen_base.gd, and gen_graph.gd.
+capabilities:
+  - textures-materials
+  - pbr-materials
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - procedural-cities
+  - living-cities
+search_terms:
+  - PBR textures
+  - procedural materials
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+technology:
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Three.js
+  - GLSL
+threejs_integration: ready
+related:
+  - fastnoiselite
+  - debroglie
+  - tone-js
+  - rectpack2d
 ---
-
 > Open-source project by **[RodZill4](https://github.com/RodZill4)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

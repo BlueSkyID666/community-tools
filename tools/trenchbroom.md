@@ -34,8 +34,37 @@ agent_prompt: |
   4. Preserve double-precision plane math (`s(p) = n·p - d <= 0` retained), shared unordered-endpoint edge caches for crossing vertices, manifold incidence validation (every edge has 2 opposite half-edges, positive volume, zero surviving untagged world-box seed faces), and atomic commit on validation failure.
   5. Verify with an analytic `[0,2]^3` box seeded inside `[-10,10]^3` clipped by `x + y <= 1` (must produce a triangular prism: 6 vertices, 9 edges, 5 faces, volume `1.0` within `1e-8`), `x + y <= 2` (reusing vertical edges, volume `4.0`), `x <= 2` (`Unchanged`), `x <= 0` (`Empty`), missing box plane (`Incomplete`), and subtracting `[1,3] x [-1,5]^2` from `[0,4]^3` (two closed volume-16 fragments at `x in [0,1]` and `[3,4]`).
 verify_note: Reviewed TrenchBroom half-space polyhedron clipping, cap sealing, and convex CSG subtraction in TbMdlLib.
+capabilities:
+  - level-design
+  - procedural-cities
+  - character-realism
+  - skeletal-rigging
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - level design
+  - procedural worlds
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - level editor
+  - brush geometry
+technology:
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Three.js
+threejs_integration: ready
+related:
+  - comfyui-trellis2
+  - phantom-camera
+  - bitecs
+  - camera-controls
 ---
-
 > Open-source project by **[TrenchBroom](https://github.com/TrenchBroom)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

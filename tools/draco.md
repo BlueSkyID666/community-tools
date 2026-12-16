@@ -36,8 +36,39 @@ agent_prompt: |
   4. Configure Three.js `DRACOLoader` with self-hosted WASM decoders (`setDecoderPath('/draco/gltf/')`), reuse a single `DRACOLoader` instance across `GLTFLoader` calls, and call `dracoLoader.dispose()` when tearing down asset loaders to terminate idle Web Workers.
   5. Tune quantization bits carefully (typically 12–14 bits for positions, 10–12 for UVs, 8–10 for normals) so seam cracks or UV swimming never appear on tiled environment meshes.
   6. Verify by checking compressed vs. raw GLB transfer sizes, inspecting UV/seam visual integrity up close, and profiling Web Worker decode latency during level load.
+capabilities:
+  - mesh-processing
+  - webgpu-optimization
+  - volumetric-clouds
+  - cloud-shadows
+  - weather-precipitation
+  - wind-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+search_terms:
+  - mesh repair
+  - LOD decimation
+  - realistic weather
+  - moving cloud cover
+  - dynamic weather
+  - procedural terrain
+  - erosion landscape
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - C++
+  - WebAssembly
+threejs_integration: ready
+related:
+  - tiled
+  - trellis-2
+  - supersplat
+  - ecctrl
 ---
-
 > Open-source project by **[google](https://github.com/google)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

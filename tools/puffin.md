@@ -35,8 +35,36 @@ agent_prompt: |
   4. Preserve the binary scope layout (`'('`, u32 id, i64 start_ns, u8 len + <=127B UTF-8 payload, u64 descendant_bytes, children, `')'`, i64 stop_ns), byte-offset patching (never raw buffer pointers), and root-only batch reporting. On WebAssembly targets, supply a custom monotonic clock because the default clock panics without web support.
   5. Verify with a scripted-clock unit test: open ID 1 at 100 ns, nested ID 2 ("x") at 120 ns, close at 150 ns and 190 ns -> assert exact 63-byte batch, descendant length 32, root child range [22, 54), UTF-8 safe truncation at 126 bytes when a 2-byte char crosses 127, and clean error reporting on truncated or negative-duration records.
 verify_note: Reviewed EmbarkStudios/puffin thread-local scope encoder, parser, and GlobalProfiler frame collector.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - weather-precipitation
+  - wind-simulation
+  - foliage-vegetation
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - realistic weather
+  - dynamic weather
+  - realistic vegetation
+  - procedural foliage
+  - procedural cities
+  - urban environments
+  - profiler
+  - rust
+technology:
+  - Rust
+  - TypeScript
+  - WebAssembly
+threejs_integration: ready
+related:
+  - imguizmo
+  - drei
+  - scatter
+  - tiled
 ---
-
 > Open-source project by **[EmbarkStudios](https://github.com/EmbarkStudios)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

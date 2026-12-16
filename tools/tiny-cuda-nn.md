@@ -34,8 +34,36 @@ agent_prompt: |
   3. Ask me before compiling CUDA extensions or installing PyTorch/CUDA toolchains. Note batch sizes must be multiples of `tcnn::BATCH_SIZE_GRANULARITY`, and benchmark v2.0 `set_jit_fusion(true)` separately for training vs. inference (especially on RTX 30-series or models >128 neurons / >20M hash params).
   4. Verify installation and throughput using the bundled `benchmarks/bench_ours.cu` or a minimal PyTorch `tcnn.NetworkWithInputEncoding` forward/backward test.
 verify_note: Reviewed NVlabs/tiny-cuda-nn README (FullyFusedMLP, HashGrid multiresolution hash encoding, v2.0 automatic JIT fusion 1.5x-2.5x speedup, C++/CUDA + PyTorch bindings); check upstream LICENSE file.
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - weather-precipitation
+  - wind-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+  - foliage-vegetation
+  - gaussian-splatting
+search_terms:
+  - real-time shaders
+  - visual effects
+  - realistic weather
+  - dynamic weather
+  - procedural terrain
+  - erosion landscape
+  - realistic vegetation
+  - procedural foliage
+  - photorealistic 3D scenes
+  - Gaussian splatting
+technology:
+  - C++
+  - Python
+threejs_integration: reference
+related:
+  - lygia
+  - libtcod
+  - godot-voxel
+  - mapgen4
 ---
-
 > Open-source project by **[NVlabs](https://github.com/NVlabs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

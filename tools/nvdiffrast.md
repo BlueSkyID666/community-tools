@@ -35,8 +35,33 @@ agent_prompt: |
   3. Ask me before installing PyTorch/CUDA/Ninja build tools or running `pip install --no-build-isolation` (which compiles CUDA/OpenGL kernels locally). Choose `RasterizeCudaContext` for pure headless CUDA servers or `RasterizeGLContext` when OpenGL rasterization is available and faster.
   4. Verify with a minimal forward + `loss.backward()` pass confirming non-zero vertex/texture gradients and crisp anti-aliased silhouette edges.
 verify_note: Reviewed NVlabs/nvdiffrast README (ACM TOG 2020; PyTorch/CUDA modular differentiable rasterization primitives); Nvidia Source Code License applies.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - AI 3D asset generation
+  - GLB pipeline
+  - differentiable rendering
+  - inverse rendering
+  - pytorch
+  - cuda
+  - rasterization
+  - texture baking
+technology:
+  - C++
+  - Python
+  - Blender
+threejs_integration: reference
+related:
+  - jolteon
+  - 3dgrut
+  - babylon-js
+  - bevy
 ---
-
 > Open-source project by **[NVlabs](https://github.com/NVlabs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

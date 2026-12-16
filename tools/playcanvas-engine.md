@@ -33,8 +33,37 @@ agent_prompt: |
   4. Use modern ESM tree-shakable imports (`import { Application, Entity, createGraphicsDevice, ... } from 'playcanvas'`) and configure `createGraphicsDevice(canvas, { deviceTypes: ['webgpu', 'webgl2'] })` with explicit `glslangUrl` / `twgslUrl` only when WebGPU shader translation is needed for the pinned engine version.
   5. Structure gameplay cleanly using `Entity` hierarchies, components (`render`, `camera`, `light`, `anim`, `gsplat`), and explicit `app.destroy()` cleanup on teardown.
   6. Verify by checking draw calls, clustered lighting performance, canvas resize behavior (`FILLMODE_FILL_WINDOW` / `RESOLUTION_AUTO`), and WebGL2 fallback parity.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - gaussian-splatting
+  - photorealistic-environments
+  - procedural-cities
+  - living-cities
+  - webgpu-optimization
+  - lod-impostors
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - playcanvas
+  - webgpu
+technology:
+  - WebGPU
+  - WebGL
+  - JavaScript
+threejs_integration: ready
+related:
+  - babylon-js
+  - brush
+  - niagara
+  - bgfx
 ---
-
 > Open-source project by **[playcanvas](https://github.com/playcanvas)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

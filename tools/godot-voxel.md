@@ -34,8 +34,36 @@ agent_prompt: |
   4. Ask before adding dependencies or modifying existing terrain/streaming files.
   5. Preserve key contracts: separate voxel data residency from mesh activation, keep padded sample grids (N + 3 per axis for gradients), enforce power-of-two chunk sizes M >= D with mathematical floor division on negative coordinates, apply 6-slab A-minus-B box deltas coarse-to-fine, only refine an active parent when all 8 siblings are loaded for that feature (visual/collision independently), and recompute transition seam masks on the finer side facing active coarser neighbors.
   6. Verify with the -Z Transvoxel fixture (h=1, (4,4,4), d = u - 0.5 -> case code 193, primary (0.5, 1, 0), secondary (0.5, 1, 0.25), offline strip area 0.5 across all 6 faces) and the clipbox streaming fixture (D=16, M=32, L=2, viewer (0,0,0) -> (64,0,0) yielding exactly 32 fine mesh and 400 fine data deltas per side, plus 8th-sibling refinement gating).
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - hydraulic-erosion
+  - lighting-post-processing
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - procedural terrain
+  - erosion landscape
+  - cinematic lighting
+  - post-processing
+technology:
+  - Godot
+  - C++
+threejs_integration: reference
+related:
+  - mapgen4
+  - lygia
+  - manifold
+  - fantasy-map-generator
 ---
-
 > Open-source project by **[Zylann](https://github.com/Zylann)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -34,8 +34,33 @@ agent_prompt: |
   4. Preserve Ambisonic channel-0 omnidirectional tail injection, exact alignment between IR ramp start `S` and live tail delay `D`, squared-amplitude overlap compensation (`sqrt(a)` on IR, subtracting `(1 - sqrt(1 - a)) * refTail` from channel 0), zero-padded FFT partitions, and atomic block-boundary configuration swaps.
   5. Verify with the overlap-splice fixture (`F=100 Hz, T=0.08 s, p=0.5, N=10` → `E=8, S=D=4`): at sample `7` (`a=0.25`), input `(4, 6)` + reference `2` must yield corrected `(sqrt(3), 3)`, live combined channel 0 `= 2 + sqrt(3)`, channel 1 `= 3`, and zeros at indices `8–9` within `1e-6`, plus FFT vs. direct FIR parity within `1e-5`.
 verify_note: Reviewed ValveSoftware/steam-audio hybrid reverb estimator, FDN reverb, and overlap-save convolution sources at commit b93101c.
+capabilities:
+  - spatial-audio
+  - procedural-audio
+  - ocean-water
+  - fluid-simulation
+search_terms:
+  - 3D spatial audio
+  - procedural sound effects
+  - realistic water
+  - ocean waves
+  - spatial audio
+  - procedural SFX
+  - reverb
+  - ambisonics
+  - convolution
+  - fdn
+technology:
+  - Unity
+  - Unreal Engine
+  - C++
+threejs_integration: reference
+related:
+  - tone-js
+  - howler-js
+  - kira
+  - soloud
 ---
-
 > Open-source project by **[ValveSoftware](https://github.com/ValveSoftware)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

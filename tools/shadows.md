@@ -34,8 +34,33 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing shadow/lighting shaders.
   5. Preserve key contracts: average powers of depth (d, d^2, d^3, d^4) per MSAA sample rather than taking powers of averaged depth, keep caster and receiver in identical [0, 1] forward light depth, apply separable blur over non-aliasing scratch with clamped texel bounds, blend biased moments b_k = (1 - a)*m_k + a/2 before LDL^T factorization, guard singular pivots/negative discriminants with a depth fallback, and multiply direct lighting (not ambient) by visibility.
   6. Verify with the 3-depth raw fixture ({1/4, 1/2, 3/4} at t = 1/2 -> visibility 2/3 within 1e-4), Hausdorff out-of-range root check ({0, 1/2, 1} at t = 1/4 -> l < 0, f = 1/2, visibility 2/3), 1x1 blur invariance at K = 3, and unquantized encoding round-trip checks at d = 0, 0.5, 1.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - reflections
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - shadows
+  - moment shadow maps
+  - hlsl
+  - rendering
+technology:
+  - C++
+  - HLSL
+threejs_integration: reference
+related:
+  - bgfx
+  - brush
+  - drei
+  - falcor
 ---
-
 > Open-source project by **[TheRealMJP](https://github.com/TheRealMJP)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

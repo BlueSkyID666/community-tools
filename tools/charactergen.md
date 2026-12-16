@@ -36,8 +36,39 @@ agent_prompt: |
   3. Run the two-stage pipeline cleanly (`python webui.py` or a headless wrapper calling `2D_Stage` pose-canonicalizing multi-view diffusion followed by `3D_Stage` sparse-view TripoSR-derived reconstruction) to export the canonical A-pose mesh and back-projected texture.
   4. Convert the exported character mesh to `.glb`, normalize height to real-world meters (~1.65–1.80 m) with feet grounded at `minY = 0` facing `+Z`, and clean up hair/limb topology in Blender before sending it straight into `UniRig` for automatic skeleton and skinning weights.
   5. Verify canonical A-pose symmetry (arms clear of torso, legs separated for clean skinning), back-view garment consistency, texture resolution, and triangle budget via `glTF-Transform` and Three.js / `three-vrm`.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - lighting-post-processing
+  - reflections
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - cinematic lighting
+  - post-processing
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - blockbench
+  - direct3d-v3
+  - hi3dgen
+  - hunyuan3d-2
 ---
-
 > Open-source project by **[zjp-shadow](https://github.com/zjp-shadow)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -31,8 +31,33 @@ agent_prompt: |
   4. Preserve linear texture sampling (sRGB and mipmaps disabled initially), compute `median(R, G, B)` strictly *after* hardware bilinear filtering, and keep MTSDF alpha as true signed distance rather than opacity.
   5. Verify with an analytic clockwise square fixture `(0,0)-(0,8)-(8,8)-(8,0)` (scale `s=1`, translation `T=(1,1)`, span `4` texels): check texel `(0,0)` encodes RGB `(0.375, 0.375, 0.375)` and alpha `0.5 - sqrt(2)/8` within `1e-6`, interior `(0.5, 0.5)` encodes `0.625` across all channels, and midpoint filtering between `(0.2, 0.8, 0.8)` and `(0.8, 0.2, 0.8)` yields median `0.5`.
 verify_note: Reviewed Chlumsky/msdfgen edge coloring, perpendicular/true distance selectors, and median decoding pipeline.
+capabilities:
+  - ui-hud
+  - ui-text
+  - lighting-post-processing
+  - reflections
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game UI
+  - HUD rendering
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - msdf
+  - mtsdf
+  - gpu text
+  - shaders
+technology:
+  - C++
+threejs_integration: ready
+related:
+  - lil-gui
+  - stats-gl
+  - imgui
+  - troika-three-text
 ---
-
 > Open-source project by **[Chlumsky](https://github.com/Chlumsky)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

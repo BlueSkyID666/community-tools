@@ -36,8 +36,38 @@ agent_prompt: |
   3. Set up a repeatable CLI runner around `python run.py <image.png> --output-dir output/ --bake-texture --texture-resolution 1024 --model-save-format glb` (or `.obj` converted via Blender/`glTF-Transform`), noting `--bake-texture` exports UV-mapped textures instead of raw vertex colors.
   4. Post-process every exported mesh with `glTF-Transform` / `meshoptimizer` (decimate Marching Cubes triangles, compress textures to WebP/KTX2, normalize bottom-center pivot `minY = 0` and real-world meter scale).
   5. Verify silhouette proportions, backface smoothness, scale, and triangle budget in Three.js or Blender—and remind the user when to graduate hero characters or PBR assets to heavier generators like TRELLIS.2 or TripoSG.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+  - image-to-3d
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+  - 3d generation
+  - image to 3d
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - hunyuan3d-2
+  - blockbench
+  - charactergen
+  - direct3d-v3
 ---
-
 > Open-source project by **[VAST-AI-Research](https://github.com/VAST-AI-Research)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

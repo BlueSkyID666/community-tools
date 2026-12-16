@@ -35,8 +35,33 @@ agent_prompt: |
   4. Ask before adding dependencies or overwriting existing gameplay stat/combat files.
   5. Preserve key contracts: separate durable Base from derived reversible Current values, preserve deterministic effect-list and modifier-list fold order, detach dependency listeners on cache rebuild/destroy, snapshot active lists before ticking, run periodic ticks before expiration, and queue structural mutations triggered by tag/effect hooks.
   6. Verify with the stacking-order fixture (base 10 -> instant +2 -> gated +3 -> x2 = 30 with Ready, 24 without; reversed order = 27), min/max infinity bounds, periodic strict-negative countdown boundary (t = 1.0 vs t = 1.25), and cooldown precedence (longest positive remaining vs infinite sentinel -1).
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - gas
+  - gameplay abilities
+  - attributes
+  - status effects
+technology:
+  - Unity
+  - TypeScript
+threejs_integration: reference
+related:
+  - ggrs
+  - goap
+  - netfox
+  - phantom-camera
 ---
-
 > Open-source project by **[No78Vino](https://github.com/No78Vino)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

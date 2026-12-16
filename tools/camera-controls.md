@@ -34,8 +34,35 @@ agent_prompt: |
   4. Call `CameraControls.install({ THREE: subsetOfTHREE })` once at startup (passing only required Three.js math classes for tree-shaking), instantiate `new CameraControls(camera, renderer.domElement)`, and drive `controls.update(delta)` every frame with real elapsed seconds.
   5. Configure angle/distance clamps, `setBoundary(box3)` for world bounds, `mouseButtons` / `touches` mappings, and `colliderMeshes` (paired with `three-mesh-bvh` for complex levels) when wall occlusion prevention is required.
   6. Verify by testing smooth `await controls.setLookAt(..., true)` transitions, camera collision against indoor walls, boundary clamping, and clean `controls.dispose()` on teardown.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - threejs
+  - camera
+  - controls
+  - orbit
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+threejs_integration: ready
+related:
+  - bitecs
+  - limboai
+  - phantom-camera
+  - recastnavigation
 ---
-
 > Open-source project by **[yomotsu](https://github.com/yomotsu)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

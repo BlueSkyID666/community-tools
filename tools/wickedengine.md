@@ -44,8 +44,37 @@ agent_prompt: |
   - For SSR, preserve reversed-Z min/max pyramids, visible-GGX sampling, Hi-Z mip descent termination (rejecting 64-step exhaustion), 4-tap Hammersley BRDF resolve in luminance-compressed space, and dual-UV temporal reprojection.
   - Verify with the DDGI depth-moment fixture (`weights=(1,1,0,0), depths=(0.005,-1,2,3), D=4 -> moments=(2,8), vis=0.125`), 68-texel gutter test, and the `4x4` Hi-Z SSR fixture (`o=(0.125,0.375,0.8), d=(0.25,0,-0.4), z=0.55 -> hit=(0.28125,0.375,0.55)`).
 verify_note: "Reviewed turanszkij/WickedEngine DDGI compute/interop shaders and stochastic Hi-Z SSR pipeline at commit 42f03d3."
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - global illumination
+  - procedural cities
+  - urban environments
+  - ddgi
+  - ssr
+  - hi z
+  - hlsl
+  - rendering
+technology:
+  - C++
+  - WGSL
+  - HLSL
+  - Vulkan
+  - DirectX 12
+threejs_integration: reference
+related:
+  - falcor
+  - kajiya
+  - rtxpt
+  - zetaray
 ---
-
 > Open-source project by **[turanszkij](https://github.com/turanszkij)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

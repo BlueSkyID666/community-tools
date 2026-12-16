@@ -36,8 +36,30 @@ agent_prompt: |
   4. Preserve critical graphics invariants: transform tangents as directions (`w=0`, not upstream's `w=1` point transform) in a port, apply the exact same analytic pixel-square clipping coverage test in both coarse binning and fine rasterization so thin fringes never drop, use explicit empty-head sentinels (never depth `0`), keep one unified top-left raster/depth coordinate convention, guard queue/tile indices before loading, and reset heads/counters/output every frame.
   5. Verify with deterministic checks: in one `8×8` tile with clear depth `1`, rasterize two overlapping quads over `x=[0.75, 1.25], y=[0, 3]` (area `0.5` at pixel `(1, 1)`)—red at depth `0.375` and blue at `0.4375`—in both submission orders and assert exact output `(0.5, 0, 0.25, 0.75)`; test opaque depth `0.375` leaving only red `(0.5, 0, 0, 0.5)`; verify `9×9` non-multiple viewport bounds and single-record arena overflow drops.
 verify_note: Reviewed Scthe/frostbitten-hair-webgpu WGSL compute shaders for tiled strand binning, workload bucket sorting, fine rasterization, and OIT slice reduction.
+capabilities:
+  - hair-groom
+  - strand-hair
+  - webgpu-optimization
+  - shader-vfx
+search_terms:
+  - WebGPU strand hair
+  - photorealistic hair rendering
+  - Frostbite hair
+  - anisotropic Marschner hair
+technology:
+  - WebGPU
+  - WGSL
+  - TypeScript
+threejs_integration: reference
+feature_compat:
+  strand-rendering: requires-port
+  webgpu-compute: native
+related:
+  - mesh-2-hair
+  - rtxcr
+  - humanoit
+  - charbaby
 ---
-
 > Open-source project by **[Scthe](https://github.com/Scthe)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -35,8 +35,30 @@ agent_prompt: |
   4. Preserve SI units (meters, kg, seconds, N*s), compute stiffness and damping from per-wheel effective mass (`k = m_eff * omega^2`, `c = 2 * m_eff * zeta * omega`), separate minimum-length bump-stop constraints from the suspension spring, and apply anti-roll impulses only when both paired wheels are in ground contact.
   5. Verify with Jolt's quantitative fixture: for `m_eff = 250 kg`, `f = 2 Hz`, `zeta = 0.7`, confirm `k ≈ 39,478 N/m` and `c ≈ 4,398 N*s/m`; for a `0.02 m` left/right travel delta with `3000 N/m` bar stiffness at `60 Hz`, confirm equal-and-opposite `1 N*s` impulses that clear to `0` the instant either wheel lifts off the ground.
 verify_note: Reviewed jrouwe/JoltPhysics VehicleConstraint, WheeledVehicleController, and VehicleAntiRollBar sources.
+capabilities:
+  - gameplay-physics
+  - physics-vehicles
+  - character-controller
+  - environmental-interaction
+search_terms:
+  - AAA physics engine
+  - Jolt WASM vehicles
+  - character controller physics
+  - rigid body simulation
+technology:
+  - C++
+  - WebAssembly
+threejs_integration: ready
+feature_compat:
+  wasm-compat: native
+  vehicles: native
+  character-virtual: native
+related:
+  - threejs-skills
+  - rapier
+  - newton
+  - box2d
 ---
-
 > Open-source project by **[jrouwe](https://github.com/jrouwe)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

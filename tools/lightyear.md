@@ -35,8 +35,33 @@ agent_prompt: |
   4. Implement cleanly with explicit tick-indexed history states (present/removed/unknown) and strict separation between simulation state and rendered smoothing offsets.
   5. Run concrete automated tests for each ported module: visual-correction isolation (base 7, offset 8, output 11, next fixed read 10), exact `k-1` rollback snaps, lag-comp moving-box raycast without mutating live poses, MTU fragmentation + early resize, and out-of-order delta/Hermite reconstruction.
 verify_note: Reviewed cBournhonesque/lightyear prediction, lag compensation, reliable UDP transport, and snapshot interpolation crates at commit 95ab999.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - netcode
+  - multiplayer
+  - client prediction
+  - lag compensation
+technology:
+  - Rust
+  - TypeScript
+threejs_integration: reference
+related:
+  - bevy-replicon
+  - box2d
+  - colyseus
+  - geckos-io
 ---
-
 > Open-source project by **[cBournhonesque](https://github.com/cBournhonesque)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

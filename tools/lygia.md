@@ -38,8 +38,42 @@ agent_prompt: |
   4. Bundle only the exact granular shader files locally via build-time `#include` resolution—never fetch shader source files from `https://lygia.xyz` over the network at runtime in a shipped game.
   5. Keep shader precision, uniform naming, and coordinate conventions consistent with Three.js (`ShaderMaterial` / `onBeforeCompile` / WebGPU WGSL custom compute or render shaders).
   6. Verify by compiling the resolved shader with zero GLSL/WGSL validation warnings and rendering a deterministic visual test of the effect.
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+search_terms:
+  - real-time shaders
+  - visual effects
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - procedural terrain
+  - erosion landscape
+  - realistic vegetation
+  - procedural foliage
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - Unity
+  - Godot
+  - Unreal Engine
+  - WGSL
+  - GLSL
+threejs_integration: ready
+related:
+  - godot-voxel
+  - threejs-conference
+  - tiny-cuda-nn
+  - manifold
 ---
-
 > Open-source project by **[patriciogonzalezvivo](https://github.com/patriciogonzalezvivo)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -29,8 +29,37 @@ agent_prompt: |
   Ask before allocating large GPU storage buffers or modifying the host render loop.
   Verify with an exact-arithmetic 1-particle fixture on a `12^3` grid (`x=(5.5,5.5,5.5)`, `v=(0.5,0,0)`, `C=0`, `S=2^20`, `dt=0.25`): assert exact center encoded mass `442368`, x-momentum `221184`, updated velocity `(524288,-78643,0)`, and final float particle fields within `2e-6`; also test affine `C_xy=0.125` gather reconstruction and wall-boundary velocity clamping at `x=1,2,9,10`.
 verify_note: Reviewed matsuoka-601/WebGPU-Ocean WGSL MLS-MPM shaders and TypeScript simulation dispatch code.
+capabilities:
+  - procedural-terrain
+  - worlds-terrain
+  - ocean-water
+  - fluid-simulation
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - open world terrain
+  - procedural environments
+  - realistic water
+  - ocean waves
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - mls mpm
+  - fluid simulation
+technology:
+  - WebGPU
+  - WGSL
+  - TypeScript
+threejs_integration: ready
+related:
+  - markovjunior
+  - crest
+  - sylves
+  - fluid-sim
 ---
-
 > Open-source project by **[matsuoka-601](https://github.com/matsuoka-601)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

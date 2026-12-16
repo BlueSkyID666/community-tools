@@ -35,8 +35,33 @@ agent_prompt: |
   4. Preserve key rendering contracts: view-space reconstruction from `[0, 1]` depth (`2d - 1` clip Z for conventional depth, reversed-Z support), minimum-curvature normal reconstruction (`|2d1 - d2 - d0|`), golden-angle spiral probes (`2.399963k`), strict `(0, 1)` UV/depth acceptance + `>= 1` texel squared self-hit guard, explicit `old*(1 - a) + new*a` history blending with `a = 1 / (f + 1)` capped at `f < 1024 / N`, and history invalidation on camera matrix change, resize, *and* dynamic scene edits.
   5. Verify with an orthographic 100×100 fixture (`near=1, far=11, centerDepth=0.5, F=1, bias=0`): inject probe `(0.60, 0.505, 0.60)` with sampled depth `0.40` plus out-of-bounds `U=1` and assert `denominator=1`, `visibility=0.5`, and frame-1 history blend (`prior=0.75` → `0.625`); verify `N=16` runs AO/denoise/history on frames `0..63` and skips straight to composition on frame `64`.
 verify_note: Reviewed N8python/n8ao EffectShader.js, N8AOPass.js, and DepthMipAtlas.js SSAO and accumulation pipeline.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - reflections
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - ssao
+  - ambient occlusion
+  - threejs
+  - webgl
+technology:
+  - Three.js
+  - WebGL
+threejs_integration: adaptation
+related:
+  - bgfx
+  - brush
+  - drei
+  - falcor
 ---
-
 > Open-source project by **[N8python](https://github.com/N8python)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

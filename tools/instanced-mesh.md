@@ -34,8 +34,37 @@ agent_prompt: |
   4. Configure `new InstancedMesh2(geometry, material, { capacity, createEntities, renderer })`, populate transforms via `addInstances()`, call `computeBVH()` for large static distributions, and wire `addLOD()` / `addShadowLOD()` where silhouette complexity justifies mesh simplification.
   5. Enable `sortObjects = true` only for transparent materials (or opaque front-to-back early-Z when overdraw is heavy), and keep `createEntities: false` unless per-instance `Object3D`-like ergonomics are explicitly needed.
   6. Verify by logging `renderer.info.render.triangles` and `calls` while panning the camera across the world to confirm frustum culling, LOD transitions, and accurate BVH raycast hits.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - foliage-vegetation
+  - wind-simulation
+  - reflections
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - realistic vegetation
+  - procedural foliage
+  - cinematic lighting
+  - post-processing
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+threejs_integration: ready
+related:
+  - tinybvh
+  - drei
+  - kajiya
+  - spark
 ---
-
 > Open-source project by **[agargaro](https://github.com/agargaro)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -38,8 +38,29 @@ agent_prompt: |
   4. Preserve the direction-first atlas layout (`a = 2^c`, tile extent `P = A / a`, axis divisible by `2^(C-1)`), coarse-to-fine ping-pong merging (`C-1` down to `0`), interval bounds `S = B*(4^c - 1)/3` and `L = B*4^c`, explicit accumulator zero-initialization, and UV bounds checks before sampling. Start with NearestFix, then upgrade to BilinearFix if probe-block artifacts appear.
   5. Verify with a 2-level bilinear fixture: `A=(16,16), s=2, B=4, p=(2,2)` -> `O=(5,5), S=0, E=4, b=(0,0)`, bilinear weights `0.75, 0.75`; force all connecting traces to miss and set coarse probe `(0,0)` to `(1,0,0,1)` (others `0`) across all direction tiles -> assert finest output `((1/16)^(1/2.2), 0, 0, 1)` within `1e-5`, opaque black when traces hit black, and interior reprojected endpoints matching next-level ray starts within `1e-5` px.
 verify_note: Reviewed Yaazarai/GMShaders-Radiance-Cascades direction-first baseline, BilinearFix, NearestFix, and InterlacedFix fragment shaders.
+capabilities:
+  - global-illumination
+  - real-time-gi
+  - lighting-post-processing
+  - webgpu-optimization
+search_terms:
+  - radiance cascades GI
+  - 2D 3D global illumination
+  - real-time bounce lighting
+  - photorealistic lighting
+technology:
+  - GLSL
+  - WGSL
+  - WebGPU
+threejs_integration: reference
+feature_compat:
+  radiance-cascades: requires-port
+related:
+  - rtxgi
+  - directed-lighting
+  - voxel-cone-tracing
+  - rtxdi
 ---
-
 > Open-source project by **[Yaazarai](https://github.com/Yaazarai)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

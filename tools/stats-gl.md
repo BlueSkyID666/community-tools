@@ -34,8 +34,38 @@ agent_prompt: |
   4. Wire `stats.init(renderer)` cleanly: for Three.js `WebGPURenderer`, ensure `{ trackTimestamp: true }` (or the version-appropriate timestamp-query option) is enabled when `trackGPU: true` is desired, and call `renderer.resolveTimestampsAsync()` + `stats.update()` on the render loop without blocking the main thread.
   5. Cleanly remove `stats.dom` and detach listeners on unmount / scene disposal so hot-module reload does not stack duplicate HUD overlays.
   6. Verify that FPS, CPU ms, and GPU ms panels all populate live values (with graceful fallback on browsers lacking `EXT_disjoint_timer_query_webgl2` or WebGPU `timestamp-query`).
+capabilities:
+  - ui-hud
+  - ui-text
+  - lighting-post-processing
+  - reflections
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - game UI
+  - HUD rendering
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - threejs
+  - webgpu
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - JavaScript
+threejs_integration: ready
+related:
+  - lil-gui
+  - msdfgen
+  - bgfx
+  - rtxpt
 ---
-
 > Open-source project by **[RenaudRohlinger](https://github.com/RenaudRohlinger)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

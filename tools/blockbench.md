@@ -36,8 +36,39 @@ agent_prompt: |
   4. Enforce pixel-art / low-poly rendering fidelity in Three.js: set `texture.magFilter = THREE.NearestFilter`, `texture.minFilter = THREE.NearestMipmapLinearFilter` (or `THREE.NearestFilter` with `generateMipmaps = false` to eliminate atlas bleeding), `texture.colorSpace = THREE.SRGBColorSpace`, and ensure unit scale (`16 Blockbench units = 1 meter` by default unless configured otherwise) matches physics colliders.
   5. Keep raw `.bbmodel` source files committed alongside exported `.glb` binaries so artists and agents can re-export cleanly without losing outliner pivots, UV layouts, or animation tracks.
   6. Verify by loading an exported `.glb` into the game scene, inspecting `gltf.animations` clip names and bone/group pivot rotations, checking crisp pixel edges with zero texture bleeding, and confirming draw-call count and triangle budget.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - procedural-terrain
+  - hydraulic-erosion
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - procedural terrain
+  - erosion landscape
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Blender
+threejs_integration: ready
+related:
+  - direct3d-v3
+  - charactergen
+  - hunyuan3d-2
+  - pixal3d
 ---
-
 > Open-source project by **[JannisX11](https://github.com/JannisX11)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

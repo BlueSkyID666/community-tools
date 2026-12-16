@@ -27,8 +27,38 @@ author:
   name: khelevaster-ship-it (@ParadigmFoundry)
   url: https://github.com/khelevaster-ship-it/
 verify_note: Reviewed repository; listed with @ParadigmFoundry / khelevaster-ship-it permission.
+capabilities:
+  - hair-groom
+  - strand-hair
+  - character-realism
+  - skeletal-rigging
+  - webgpu-optimization
+  - lod-impostors
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - realistic hair
+  - hair grooming
+  - character hair
+  - realistic characters
+  - 3D avatars
+  - WebGPU performance
+  - draw call optimization
+  - AI 3D asset generation
+  - GLB pipeline
+  - glb
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+threejs_integration: ready
+related:
+  - comfyui-mvadapter
+  - hullyeah
+  - comfyui-hunyuan3dwrapper
+  - meshshears
 ---
-
 > Created by **[@ParadigmFoundry](https://x.com/ParadigmFoundry)** ([github.com/khelevaster-ship-it](https://github.com/khelevaster-ship-it/)). Listed on Directed Games with the author's permission — this is a community tool, not built by Directed Games.
 
 ## What it is for (and when you need it)

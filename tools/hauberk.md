@@ -46,8 +46,32 @@ agent_prompt: |
   - Keep unitless energy credits (`>= 240` readiness), FIFO primary actions vs. LIFO immediate reactions, reachability-preserving deletion carving, and lazy hero-centered sound flow caches decoupled from rendering.
   - Verify with deterministic unit fixtures for shortcut excavation (`7x9` stage), acoustic alertness (`7x7` closed-door volume `49/256` + wake chance `16`), and the `[hero, NPC]` action/replacement/reaction trace.
 verify_note: "Reviewed munificent/hauberk dungeon architect, sound/alertness perception, FOV, and energy turn scheduler at commit 6c5c684."
+capabilities:
+  - level-design
+  - procedural-cities
+  - living-cities
+  - spatial-audio
+  - procedural-audio
+search_terms:
+  - level design
+  - procedural worlds
+  - procedural cities
+  - urban environments
+  - spatial audio
+  - procedural SFX
+  - roguelike
+  - dungeon generation
+  - ai perception
+  - turn scheduling
+technology:
+  - TypeScript
+threejs_integration: adaptation
+related:
+  - proceduraltoolkit
+  - howler-js
+  - kira
+  - littlejs
 ---
-
 > Open-source project by **[munificent](https://github.com/munificent)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

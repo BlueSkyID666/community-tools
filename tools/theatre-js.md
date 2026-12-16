@@ -34,8 +34,39 @@ agent_prompt: |
   4. Gate `studio.initialize()` behind `import.meta.env.DEV` (or equivalent dev check), define typed `sheet.object(...)` props using `types.compound`, `types.number`, and `types.rgba`, and wire exported `state.json` into `getProject(name, { state })` for deterministic production playback.
   5. Separate gameplay-controlled transforms from cutscene-driven sequences so `sheet.sequence.play(...)` cleanly hands control back when a sequence finishes.
   6. Verify by editing keyframes in Studio, exporting JSON state, building a production bundle without `@theatre/studio`, and confirming playback matches frame-for-frame.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - lighting-post-processing
+  - reflections
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - character animation
+  - skeletal rigging
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - spatial audio
+  - procedural SFX
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+  - JavaScript
+  - Blender
+threejs_integration: ready
+related:
+  - bgfx
+  - rtxpt
+  - spector-js
+  - stats-gl
 ---
-
 > Open-source project by **[theatre-js](https://github.com/theatre-js)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

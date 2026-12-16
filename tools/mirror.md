@@ -35,8 +35,35 @@ agent_prompt: |
   4. Keep simulation and visual transforms decoupled for rigidbody reconciliation, use double-precision sender/receiver time domains cleanly in snapshot clocks, and never clear dirty masks on spawn snapshots.
   5. Verify with targeted tests: rigidbody delta-replay fixture (`x = 0,2,5 → 4.5`, visual `4.125`), square vs. hex visibility sets at `range=30`, adaptive clock step (`S=0.125`, `P=9.5 → 9.5625`, `Q̂=42`), and dirty-mask spawn/delta wire bytes (`01 0A 05 08 00 00 00 05 07 00 00 00`).
 verify_note: Reviewed MirrorNetworking/Mirror prediction, spatial interest hashing, adaptive snapshot clock, and SyncVar dirty-mask weaver at commit ff17fbd.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - weather-precipitation
+  - wind-simulation
+  - procedural-cities
+  - living-cities
+  - crowd-npcs
+  - navmesh-pathfinding
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic weather
+  - dynamic weather
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+  - multiplayer netcode
+  - rollback sync
+technology:
+  - Unity
+threejs_integration: reference
+related:
+  - behaviortree-cpp
+  - gloot
+  - goap
+  - godot-steering-ai-framework
 ---
-
 > Open-source project by **[MirrorNetworking](https://github.com/MirrorNetworking)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -37,8 +37,37 @@ agent_prompt: |
   4. Preserve the key execution contracts: template trees are cloned and stripped of disabled tasks at setup, BTState aborts its hosted root on state exit, HSM dispatch checks specific transitions before wildcards (rejecting wildcard self-targets) with zero-arg boolean guards, and events accepted inside the HSM's public update defer into a single pending slot flushed post-traversal.
   5. Verify with a deterministic fixture: Root starts in state A (hosting a task returning RUNNING on dt=0.25 and SUCCESS on dt=0.50) with guarded transition A -> B on EVENT_SUCCESS -> assert elapsed=0 on tick 1, 0.50 on tick 2 then reset to 0 on exit, A's update signal emits before pending swap to B, B receives 0 ticks on that update, and dispatching two valid events inside one public update reports both consumed while entering only the first destination.
 verify_note: Reviewed limbonaut/limboai LimboHSM transition dispatcher, BTState host, and BTTask clone/abort lifecycle.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - foliage-vegetation
+  - wind-simulation
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic vegetation
+  - procedural foliage
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+technology:
+  - Godot
+  - C++
+  - TypeScript
+threejs_integration: reference
+related:
+  - behaviortree-cpp
+  - bitecs
+  - camera-controls
+  - littlejs
 ---
-
 > Open-source project by **[limbonaut](https://github.com/limbonaut)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

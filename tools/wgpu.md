@@ -33,8 +33,37 @@ agent_prompt: |
   4. Structure initialization asynchronously (`Instance -> Surface -> Adapter -> Device/Queue`) so the exact same startup code compiles cleanly on both native (`pollster::block_on`) and browser WASM (`wasm_bindgen_futures::spawn_local`), and handle `SurfaceError::Lost | Outdated` resize recovery gracefully.
   5. Keep uniform structs `#[repr(C)]` with `bytemuck::Pod + Zeroable` and enforce WebGPU's 16-byte uniform alignment and `min_uniform_buffer_offset_alignment` limits, especially if supporting WebGL2 downlevel limits.
   6. Verify by compiling for both native and `wasm32-unknown-unknown` (if targeting web), enabling validation layers in debug builds, and confirming clean frame presentation across window resize events.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - procedural cities
+  - urban environments
+  - wgpu
+  - webgpu
+  - rust
+  - wasm
+  - wgsl
+  - naga
+technology:
+  - WebGPU
+  - Rust
+  - WGSL
+  - JavaScript
+  - WebAssembly
+  - Vulkan
+  - DirectX 12
+threejs_integration: ready
+related:
+  - babylon-js
+  - bgfx
+  - brush
+  - drei
 ---
-
 > Open-source project by **[gfx-rs](https://github.com/gfx-rs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

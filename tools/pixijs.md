@@ -33,8 +33,32 @@ agent_prompt: |
   4. Maximize GPU batching: pack sprites into texture atlases (`Assets.load('atlas.json')`), enable `isRenderGroup: true` on large static or pan/zoom world/HUD subtrees, use `BitmapText` for frequently updated numbers/damage popups, and use `ParticleContainer` for high-count VFX bursts.
   5. Keep `GraphicsContext` shared across repeated vector shapes rather than re-tessellating `Graphics` every frame, and explicitly call `destroy({ children: true })` on unloaded screens.
   6. Verify by inspecting draw calls (Spector.js or WebGPU Inspector), confirming crisp HiDPI scaling (`resolution: window.devicePixelRatio`, `autoDensity: true`), and checking clean texture unloading.
+capabilities:
+  - vector-2d
+  - 2d-graphics
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 2D vector graphics
+  - SVG CAD
+  - procedural cities
+  - urban environments
+  - pixijs
+  - 2d renderer
+  - webgpu
+  - webgl2
+  - sprites
+  - vector graphics
+technology:
+  - WebGPU
+  - WebGL
+threejs_integration: ready
+related:
+  - clipen
+  - acl
+  - babylon-js
+  - behaviortree-cpp
 ---
-
 > Open-source project by **[pixijs](https://github.com/pixijs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

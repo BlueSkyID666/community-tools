@@ -25,8 +25,36 @@ author:
   name: wrong-nebula (wrong.systems)
   url: https://wrong.systems/
 verify_note: Reviewed wrong-nebula/jolteon repository and wrong.systems documentation.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - global illumination
+  - AI 3D asset generation
+  - GLB pipeline
+  - renderer
+  - path tracing
+  - openpbr
+  - rust
+  - wasm
+technology:
+  - Rust
+  - WebAssembly
+  - Blender
+  - Vulkan
+threejs_integration: ready
+related:
+  - 3dgrut
+  - falcor
+  - kajiya
+  - nrd
 ---
-
 > Created by **[wrong-nebula](https://github.com/wrong-nebula)** · **[wrong.systems](https://wrong.systems/)**. Community tool listed on Directed Games with full attribution to wrong.systems.
 
 ## What it is for (and when you need it)

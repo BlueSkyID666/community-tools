@@ -28,8 +28,38 @@ author:
   name: wrong-nebula (wrong.systems)
   url: https://wrong.systems/
 verify_note: Reviewed wrong-nebula/clipen repository and wrong.systems documentation.
+capabilities:
+  - vector-2d
+  - 2d-graphics
+  - character-realism
+  - skeletal-rigging
+  - crowd-npcs
+  - navmesh-pathfinding
+  - living-cities
+search_terms:
+  - 2D vector graphics
+  - SVG CAD
+  - realistic characters
+  - 3D avatars
+  - ambient NPCs
+  - crowd simulation
+  - vector
+  - svg
+  - cad
+  - ui assets
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Rust
+  - WebAssembly
+threejs_integration: ready
+related:
+  - recastnavigation
+  - tracery
+  - ink
+  - pixijs
 ---
-
 > Created by **[wrong-nebula](https://github.com/wrong-nebula)** · **[wrong.systems](https://wrong.systems/)**. Community tool listed on Directed Games with full attribution to wrong.systems.
 
 ## What it is for (and when you need it)

@@ -29,8 +29,41 @@ author:
   name: wrong-nebula (wrong.systems)
   url: https://wrong.systems/
 verify_note: Reviewed wrong-nebula/bonedry repository and wrong.systems documentation.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - hair-groom
+  - character-realism
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - realistic hair
+  - character hair
+  - realistic cloth
+  - garment simulation
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Rust
+  - WebAssembly
+  - Blender
+threejs_integration: ready
+related:
+  - motion-matching
+  - step1x-3d
+  - magicarticulate
+  - make-it-animatable
 ---
-
 > Created by **[wrong-nebula](https://github.com/wrong-nebula)** · **[wrong.systems](https://wrong.systems/)**. Community tool listed on Directed Games with full attribution to wrong.systems.
 
 ## What it is for (and when you need it)

@@ -36,8 +36,40 @@ agent_prompt: |
   3. Ask before creating virtual environments, building `hy3dpaint/custom_rasterizer` and `hy3dpaint/DifferentiableRenderer`, or downloading multi-GB Hugging Face weights (`tencent/Hunyuan3D-2.1`) and `RealESRGAN_x4plus.pth`.
   4. Wire a two-stage Python CLI script (`Hunyuan3DDiTFlowMatchingPipeline` -> `Hunyuan3DPaintPipeline` with `max_num_view=6, resolution=512`) or launch `gradio_app.py --low_vram_mode` to output a textured `.glb`. Note that `Hunyuan3DPaintPipeline` can also PBR-paint existing artist-made untextured meshes.
   5. Post-process the `.glb` through Blender or `glTF-Transform` (decimate dense triangles, compress PBR textures to WebP/KTX2, normalize bottom-center pivot and meter scale) and verify silhouette, metallic/roughness response, seams, and triangle budget in Three.js or Godot.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - volumetric-clouds
+  - cloud-shadows
+  - weather-precipitation
+  - wind-simulation
+  - lighting-post-processing
+  - reflections
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic weather
+  - moving cloud cover
+  - dynamic weather
+  - cinematic lighting
+  - post-processing
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - Blender
+threejs_integration: ready
+related:
+  - trellis-2
+  - three-quarks
+  - charactergen
+  - hi3dgen
 ---
-
 > Open-source project by **[Tencent-Hunyuan](https://github.com/Tencent-Hunyuan)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -33,8 +33,36 @@ agent_prompt: |
   4. Structure the game cleanly around `engineInit(gameInit, gameUpdate, gameUpdatePost, gameRender, gameRenderPost, imageSources)`, subclass `EngineObject` for actors/projectiles, keep gameplay logic inside the fixed 60 Hz `gameUpdate` loop, and keep visual overlays/HUD in `gameRenderPost` / `overlayContext`.
   5. Pack sprites onto a single power-of-two sprite sheet (`TileInfo`) so the WebGL2 batcher draws 10,000+ sprites and particles in minimal draw calls without texture switches, and use built-in `Sound` (ZzFX) + `ParticleEmitter` + `TileCollisionLayer` rather than pulling redundant third-party libraries.
   6. Verify by testing fixed-timestep determinism at both 60 Hz and 144 Hz monitors, checking sprite batching frame times under peak particle/enemy counts, and confirming keyboard, mouse, and gamepad/touch inputs respond cleanly on desktop and mobile.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - foliage-vegetation
+  - wind-simulation
+  - procedural-cities
+  - living-cities
+  - spatial-audio
+  - procedural-audio
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic vegetation
+  - procedural foliage
+  - procedural cities
+  - urban environments
+  - spatial audio
+  - procedural SFX
+  - game engine
+  - 2d engine
+technology:
+  - WebGL
+  - JavaScript
+threejs_integration: ready
+related:
+  - behaviortree-cpp
+  - limboai
+  - gloot
+  - mirror
 ---
-
 > Open-source project by **[KilledByAPixel](https://github.com/KilledByAPixel)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

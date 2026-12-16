@@ -34,8 +34,33 @@ agent_prompt: |
   4. Ask before adding dependencies or modifying existing simulation files.
   5. Preserve strict IEEE-754 binary32/binary64 semantics (round-to-nearest-even, no FMA contraction, no fast-math reassociation, gradual underflow / no FTZ on any worker thread) and canonical low-to-high bitset scanning after joining workers.
   6. Verify with a 70-slot multi-worker contact-event fixture (confirming identical Begin/End ordering across 1, 2, and 4 workers in reversed completion order) and bitwise binary32 checks for b2ComputeCosSin(2*pi) and b2Atan2(1, 0).
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - physics
+  - deterministic
+  - rollback
+  - multithreading
+technology:
+  - C++
+  - WebAssembly
+threejs_integration: ready
+related:
+  - bevy-replicon
+  - colyseus
+  - geckos-io
+  - ggpo
 ---
-
 > Open-source project by **[erincatto](https://github.com/erincatto)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

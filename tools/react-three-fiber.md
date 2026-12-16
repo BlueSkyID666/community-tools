@@ -34,8 +34,37 @@ agent_prompt: |
   4. Enforce 60+ fps game-loop discipline: mutate transforms, uniforms, and physics directly on refs inside `useFrame((state, delta) => ...)` rather than calling React `setState` every frame; wrap async GLB/texture loaders in `<Suspense>`.
   5. Keep Three.js disposal clean by letting R3F manage declarative geometries/materials and explicitly disposing any imperatively created resources in `useEffect` cleanup.
   6. Verify with a TypeScript typecheck (`tsc --noEmit`), production build, and interactive render test confirming pointer events, `useFrame` animation, and zero React re-renders during steady-state gameplay frames.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - procedural-cities
+  - living-cities
+  - netcode-multiplayer
+  - gameplay-physics
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - procedural cities
+  - urban environments
+  - multiplayer netcode
+  - rollback sync
+  - react
+  - threejs
+  - r3f
+  - webgl
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - TSL
+  - TypeScript
+threejs_integration: ready
+related:
+  - babylon-js
+  - bgfx
+  - brush
+  - drei
 ---
-
 > Open-source project by **[pmndrs](https://github.com/pmndrs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

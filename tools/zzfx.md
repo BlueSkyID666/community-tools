@@ -35,8 +35,34 @@ agent_prompt: |
   4. Centralize sound presets in a typed `sfx.ts` catalog (e.g., `SFX.jump`, `SFX.hit`, `SFX.pickup`, `SFX.uiClick`), respect user-gesture `AudioContext` unlock, add subtle cooldown throttling for rapid collision/machine-gun triggers, and expose a master volume/mute toggle (`ZZFX.volume`).
   5. For high-frequency sounds or Three.js 3D emitters, pre-generate raw sample arrays once via `zzfxG(...params)` into reusable `AudioBuffer`s so runtime triggers incur zero CPU synthesis overhead.
   6. Verify by testing first-click audio unlock across desktop and mobile Safari, firing rapid repeated triggers to confirm pitch randomization prevents ear fatigue, and confirming zero network audio requests in DevTools Network.
+capabilities:
+  - spatial-audio
+  - procedural-audio
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D spatial audio
+  - procedural sound effects
+  - procedural cities
+  - urban environments
+  - spatial audio
+  - procedural SFX
+  - procedural audio
+  - sfx
+  - sound designer
+  - web audio
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+  - JavaScript
+threejs_integration: ready
+related:
+  - howler-js
+  - kira
+  - soloud
+  - tone-js
 ---
-
 > Open-source project by **[KilledByAPixel](https://github.com/KilledByAPixel)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

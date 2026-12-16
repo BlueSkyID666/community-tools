@@ -32,8 +32,36 @@ agent_prompt: |
   4. Ask before creating Python virtual environments, compiling custom rasterizer C++/CUDA extensions, downloading multi-GB Hugging Face weights, or modifying existing asset scripts.
   5. Wire a downstream GLB cleanup step (`glTF-Transform` / `meshoptimizer`) to decimate raw dense meshes, resize textures, and normalize scale/pivots for Three.js or WebGPU.
   6. Verify by generating one test asset from an image, inspecting mesh watertightness and texture UV seams, and confirming the optimized GLB loads cleanly in the game's viewer.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+  - image-to-3d
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+  - 3d generation
+  - diffusion models
+technology:
+  - Python
+  - Blender
+  - ComfyUI
+threejs_integration: ready
+related:
+  - triposr
+  - blockbench
+  - charactergen
+  - direct3d-v3
 ---
-
 > Open-source project by **[Tencent-Hunyuan](https://github.com/Tencent-Hunyuan)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

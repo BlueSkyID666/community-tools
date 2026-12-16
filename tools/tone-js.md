@@ -35,8 +35,39 @@ agent_prompt: |
   4. Gate initialization cleanly behind a user gesture (`await Tone.start()`), build a dedicated `AudioEngine` module with reusable synth pools and shared effect buses (`Reverb`, `Filter`, `Compressor` -> `toDestination()`), and dispose all Tone nodes (`dispose()`) on scene teardown to prevent audio-graph leaks.
   5. Keep visual animations strictly decoupled from audio scheduling callbacks by wrapping Three.js / DOM reactions inside `Tone.Draw.schedule(() => ..., time)` so audio timing remains sample-accurate.
   6. Verify by checking zero console autoplay warnings on first click, rock-solid beat timing across 60+ seconds of looping playback, smooth real-time parameter ramping (`rampTo`), and clean silence + node disposal on scene exit.
+capabilities:
+  - spatial-audio
+  - procedural-audio
+  - weather-precipitation
+  - wind-simulation
+  - ocean-water
+  - fluid-simulation
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D spatial audio
+  - procedural sound effects
+  - realistic weather
+  - dynamic weather
+  - realistic water
+  - ocean waves
+  - procedural cities
+  - urban environments
+  - spatial audio
+  - procedural SFX
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+  - TypeScript
+  - JavaScript
+threejs_integration: ready
+related:
+  - debroglie
+  - material-maker
+  - ldtk
+  - littlejs
 ---
-
 > Open-source project by **[Tonejs](https://github.com/Tonejs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

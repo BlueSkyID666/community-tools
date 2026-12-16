@@ -34,8 +34,24 @@ agent_prompt: |
   4. Preserve key coordinate and storage contracts: cubic `(-1, 1)^3` world volume mapped via `(p + 1) / 2` onto a `128^3` RGBA8 3D texture (`h = 1/64`), premultiplied linear RGB with `(1 - transparency)^4` alpha, strict dominant-axis projection tie rules, distinct 9-cone diffuse vs. 1-cone glossy accumulators, and explicit mip barriers before shading.
   5. Verify with deterministic checks: assert `(1, 1, 63)/64` writes `(1, 0, 0, 1)` to voxel `(65, 65, 127)`, confirm box-downsampling one red child with seven empty children yields `(1/8, 0, 0, 1/8)`, check boundary rejection at `±1`, and verify glossy tracing from `(1, 1, 47)/64` along `+Z` returns linear RGB `(1/256, 0, 0)` on the reference trilinear sampler.
 verify_note: Reviewed Friduric/voxel-cone-tracing GLSL voxelization, cone-tracing shaders, and C++ Graphics.cpp scheduling.
+capabilities:
+  - global-illumination
+  - reflections
+  - ambient-occlusion
+search_terms:
+  - VXGI voxel cone tracing
+  - real-time diffuse GI
+  - specular reflections
+technology:
+  - C++
+  - GLSL
+  - OpenGL
+threejs_integration: reference
+related:
+  - rtxgi
+  - directed-lighting
+  - gmshaders-radiance-cascades
 ---
-
 > Open-source project by **[Friduric](https://github.com/Friduric)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -34,8 +34,37 @@ agent_prompt: |
   4. Preserve key navigation invariants: stable tile-generation polygon references, first polygon always containing current constrained position, separating navigation legality from steering velocity, preserving off-mesh traversal links past the 0.01 horizontal pruning radius, truncating tails (never the new head) on capacity overflow, and triggering explicit replans when no shared polygon exists or tile generations invalidate.
   5. Verify with unit tests: splice old corridor `[A, B, C, D]` with visited `[A, B, X, Y]` → expect `[Y, X, B, C, D]`; at capacity `4`, expect `[Y, X, B, C]` with partial-route flag; confirm an off-mesh portal within `0.01` units of the start survives near-point pruning; and test replan recovery after moving the target or invalidating a tile.
 verify_note: Reviewed recastnavigation/recastnavigation DetourPathCorridor.cpp corridor merge, straight-path funnel, and surface walk logic.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+  - crowd-npcs
+  - navmesh-pathfinding
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+  - navmesh
+  - pathfinding
+technology:
+  - C++
+  - TypeScript
+  - WebAssembly
+threejs_integration: ready
+related:
+  - behaviortree-cpp
+  - bitecs
+  - camera-controls
+  - goap
 ---
-
 > Open-source project by **[recastnavigation](https://github.com/recastnavigation)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

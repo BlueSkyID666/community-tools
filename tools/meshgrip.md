@@ -27,8 +27,35 @@ author:
   name: khelevaster-ship-it (@ParadigmFoundry)
   url: https://github.com/khelevaster-ship-it/
 verify_note: Reviewed repository; listed with @ParadigmFoundry / khelevaster-ship-it permission.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - character-realism
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+  - glb
+  - rigging
+  - hands
+  - props
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+threejs_integration: ready
+related:
+  - comfyui-unirig
+  - make-it-animatable
+  - unirig
+  - magicarticulate
 ---
-
 > Created by **[@ParadigmFoundry](https://x.com/ParadigmFoundry)** ([github.com/khelevaster-ship-it](https://github.com/khelevaster-ship-it/)). Listed on Directed Games with the author's permission — this is a community tool, not built by Directed Games.
 
 ## What it is for (and when you need it)

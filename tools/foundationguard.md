@@ -23,8 +23,33 @@ author:
   name: khelevaster-ship-it (@ParadigmFoundry)
   url: https://github.com/khelevaster-ship-it/
 verify_note: Reviewed repository; listed with @ParadigmFoundry / khelevaster-ship-it permission.
+capabilities:
+  - agent-skills
+  - agent-guardrails
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - coding agent skills
+  - AI game dev
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - ai agents
+  - claude code
+  - guardrails
+  - testing
+technology:
+  - Python
+threejs_integration: ready
+related:
+  - bgfx
+  - comfyui-trellis2
+  - gameplay-ability-system-for-unity
+  - ggrs
 ---
-
 > Created by **[@ParadigmFoundry](https://x.com/ParadigmFoundry)** ([github.com/khelevaster-ship-it](https://github.com/khelevaster-ship-it/)). Listed on Directed Games with the author's permission — this is a community tool, not built by Directed Games.
 
 ## What it is for (and when you need it)

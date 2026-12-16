@@ -35,8 +35,34 @@ agent_prompt: |
   4. Preserve the core invariants: versioned entity handles checked for exact generation match before indexing; lazy sparse pages (`page = floor(n/P)`, `slot = n % P`) separate from packed payload pages (`floor(r/Q)`, `r % Q`); coupled row+reverse-map swaps; exact notification timing (evict before removing required component, admit on exclusion removal only when exclusion count == 1); and owning-group descending iteration `[L-1..0]` reading owned components by row and observed components by entity lookup.
   5. Verify with a deterministic P=Q=4 fixture: entities A=(5,1), B=(9,1), C=(2,1), X=(12,1), owned pools `[A,C,B]` & `[A,B,C]`, observed `[X,B,A]`, exclusion `[B]` -> initial L=1; removing B's exclusion increments L=2 before swapping to row 1 (owned become `[A,B,C]`, observed untouched); ascending sort makes owned `[B,A,C]` and observed `[B,A,X]`, iterating A then B. Also run a 1,000-op seeded fuzz test against a naive required-minus-excluded scan.
 verify_note: Reviewed skypjack/entt sparse_set, storage, group, and registry header implementations.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - dynamic-sky
+  - atmospheric-scattering
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game physics
+  - gameplay systems
+  - photorealistic sky
+  - atmospheric scattering
+  - procedural cities
+  - urban environments
+  - ecs
+  - sparse set
+  - cpp
+  - data oriented
+technology:
+  - C++
+  - TypeScript
+threejs_integration: reference
+related:
+  - colyseus
+  - koota
+  - behaviortree-cpp
+  - bevy-replicon
 ---
-
 > Open-source project by **[skypjack](https://github.com/skypjack)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

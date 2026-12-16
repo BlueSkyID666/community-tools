@@ -29,8 +29,34 @@ agent_prompt: |
   Ask before modifying existing movement controllers or adding dependencies.
   Verify against the analytical fixture (owner at origin moving `(2,0,0)` with radius `0.5`, query radius `8`, linear limit `4`, stationary neighbors at `(8,0,0)` and `(6,0.5,0)`): assert avoidance selects the second neighbor (`t=3`) yielding `(0,-4,0)`, priority picks index 0, and unit-weighted blend with goal `(3,0,0)` clamps to `(2.4,-3.2,0)` within `1e-6`.
 verify_note: Reviewed GDQuest/godot-steering-ai-framework GDScript collision avoidance, radius proximity, priority, and blend behaviors.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+  - crowd-npcs
+  - navmesh-pathfinding
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - ambient NPCs
+  - crowd simulation
+  - steering behaviors
+  - crowd avoidance
+  - game ai
+  - godot
+technology:
+  - Godot
+  - TypeScript
+threejs_integration: reference
+related:
+  - behaviortree-cpp
+  - goap
+  - mirror
+  - polyanya
 ---
-
 > Open-source project by **[GDQuest](https://github.com/GDQuest)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

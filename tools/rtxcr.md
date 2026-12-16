@@ -36,8 +36,31 @@ agent_prompt: |
   3. Ask me before cloning large Git LFS asset submodules (`RTXCR-Assets`) or installing Vulkan SDK 1.4.313+ / CMake 3.30+.
   4. Verify builds (using `-disableStreamline` on AMD/Intel GPUs) and test silhouette grazing highlights, backlit ears/noses (forward transmission), and animated hair morph-target BVH update latency.
 verify_note: Reviewed NVIDIA-RTX/RTXCR README (LSS hardware hair curves + DOTS fallback, Chiang & far-field hair BSDF, Burley + single-scattering skin SSS, morph-target hair animation); upstream NVIDIA SDK license applies.
+capabilities:
+  - character-realism
+  - skin-shading
+  - hair-groom
+  - subsurface-scattering
+search_terms:
+  - photorealistic skin
+  - subsurface scattering
+  - realistic eyes
+  - AAA character rendering
+technology:
+  - C++
+  - HLSL
+  - DirectX 12
+  - Vulkan
+threejs_integration: reference
+feature_compat:
+  subsurface-scattering: requires-port
+  hair-shading: requires-port
+related:
+  - frostbitten-hair-webgpu
+  - mesh-2-hair
+  - humanoit
+  - rtxgi
 ---
-
 > Open-source project by **[NVIDIA-RTX](https://github.com/NVIDIA-RTX)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

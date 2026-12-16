@@ -34,8 +34,37 @@ agent_prompt: |
   4. Keep raw source `.glb` files in an unbundled authoring folder (e.g., `assets/raw/`) and output compressed `-transformed.glb` files into `public/models/` while fixing the generated `useGLTF('/models/...')` and `useGLTF.preload(...)` paths to match the app's public base URL.
   5. Avoid editing generated files manually without documenting re-generation scripts in `package.json`, or wrap generated components with thin gameplay wrappers so re-exporting from Blender remains painless.
   6. Verify by inspecting the generated component's TypeScript compilation, checking before/after `.glb` file sizes, and confirming textures, shadows, and animations render cleanly in the browser.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - procedural-cities
+  - living-cities
+  - lod-impostors
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - AI 3D asset generation
+  - GLB pipeline
+  - gltf
+  - glb
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+  - Blender
+threejs_integration: ready
+related:
+  - comfyui-hunyuan3dwrapper
+  - imguizmo
+  - offsetallocator
+  - webgpu-inspector
 ---
-
 > Open-source project by **[pmndrs](https://github.com/pmndrs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

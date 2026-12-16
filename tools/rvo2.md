@@ -33,8 +33,26 @@ agent_prompt: |
   4. Preserve exact mathematical invariants: double-buffered snapshot reads vs. `newVelocity` commits (`x += v * dt`), half-plane satisfaction `det(d, b - v) <= 0` with `det(a, b) = a.x*b.y - a.y*b.x`, obstacle lines ordered strictly before agent lines (full avoidance share for static edges, 50/50 reciprocal share `u / 2` for moving peers), strict distance exclusion at neighbor range equality, and infeasible fallback projection (`linearProgram3`) minimizing maximum violation.
   5. Verify with deterministic checks (`1e-6` tolerance): two head-on agents at `(0,0)` and `(4,0)` (`r=0.5, pref=(±1,0), T=2, S=2, dt=0.25`) must output `(±0.75, 0)` and positions `(0.1875, 0)` / `(3.8125, 0)`; wall edge `(0,0)->(4,0)` with agent at `(2,-2)` (`pref=(0,1), r=0.5, H=2, S=2`) must output `(0, 0.75)`; contradictory lines `x <= -0.5` and `x >= 0.5` must repair to `(0, 0)` with residual `0.5`.
 verify_note: Reviewed snape/RVO2 Agent.cc and RVOSimulator.cc ORCA half-plane construction and 2D/3D linear programming solvers.
+capabilities:
+  - crowd-npcs
+  - living-cities
+  - crowd-steering
+  - navmesh-pathfinding
+search_terms:
+  - crowd simulation
+  - ambient pedestrian NPCs
+  - collision avoidance steering
+  - living city crowds
+technology:
+  - C++
+  - WebAssembly
+threejs_integration: adaptation
+related:
+  - recast-navigation-js
+  - recastnavigation
+  - ai-town
+  - godot-steering-ai-framework
 ---
-
 > Open-source project by **[snape](https://github.com/snape)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

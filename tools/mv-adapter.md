@@ -39,8 +39,38 @@ agent_prompt: |
   3. Confirm which stage we are wiring: (a) text/image-to-multiview turnaround generation (`scripts.inference_t2mv_sdxl` / `scripts.inference_i2mv_sdxl`) to feed multi-view 3D reconstructors like Hunyuan3D-2mv, or (b) geometry-guided text/image-to-texture synthesis onto an existing `.glb`/`.obj` character mesh.
   4. Wire a reproducible CLI wrapper supporting our chosen base checkpoint (e.g., SDXL, Animagine XL 3.1, DreamShaper XL, or custom LoRAs/ControlNets) and clean alpha/background matting.
   5. Verify multi-view consistency across front/side/back renders—or inspect baked UV texture seams and texel density on the textured `.glb` in Blender / Directed's GLB Viewer before game integration.
+capabilities:
+  - textures-materials
+  - pbr-materials
+  - hair-groom
+  - character-realism
+  - skeletal-rigging
+  - image-to-3d
+  - 3d-modeling
+search_terms:
+  - PBR textures
+  - procedural materials
+  - realistic hair
+  - character hair
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+  - multi view
+  - character turnaround
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+threejs_integration: ready
+related:
+  - comfyui-mvadapter
+  - meshbarber
+  - comfyui-hunyuan3dwrapper
+  - comfyui-unirig
 ---
-
 > Open-source project by **[huanngzh](https://github.com/huanngzh)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

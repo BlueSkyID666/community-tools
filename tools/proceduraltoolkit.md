@@ -36,8 +36,33 @@ agent_prompt: |
   4. Preserve the geometry contracts: clockwise unclosed `(x, z)` footprints with Y-up; deduct `2` units per concave endpoint before packing `3`- and `2.5`-unit bays; transform facade `(u, v, d)` using edge basis `T = normalize(P_i - P_{i+1})`, `U = +Y`, inward normal `T x U`; batch submeshes strictly by material tag (`Wall`, `Glass`, `Roof`); and attach the roof child at `Y = facadeHeight`.
   5. Verify with a clockwise `9x6` rectangle `(0,0),(0,6),(9,6),(9,0)` with 2 floors, entrance interval 12, attic on, and flat roof (`thickness=0.2, overhang=0.2`): assert 6-unit edge 0 gets two 3-unit bays, `E=1`, bay 0 is entrance running `(0,0,6)->(0,0,3)`, stack height = `7.0` on all edges, and flat roof top sits at `Y=7.2` spanning `X=[-0.2, 9.2], Z=[-0.2, 6.2]` within `1e-5`. Also verify a `2x2` footprint falls back cleanly to full-width walls and reversed CCW winding fails validation.
 verify_note: Reviewed Syomus/ProceduralToolkit building generator, facade planner/constructor/elements, and roof constructors.
+capabilities:
+  - level-design
+  - procedural-cities
+  - living-cities
+  - spatial-audio
+  - procedural-audio
+search_terms:
+  - level design
+  - procedural worlds
+  - procedural cities
+  - urban environments
+  - spatial audio
+  - procedural SFX
+  - procedural buildings
+  - architecture
+  - procgen
+  - mesh generation
+technology:
+  - Unity
+  - TypeScript
+threejs_integration: reference
+related:
+  - hauberk
+  - howler-js
+  - kira
+  - littlejs
 ---
-
 > Open-source project by **[Syomus](https://github.com/Syomus)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

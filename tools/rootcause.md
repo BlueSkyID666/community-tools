@@ -28,8 +28,26 @@ author:
   name: wrong-nebula (wrong.systems)
   url: https://wrong.systems/
 verify_note: Reviewed wrong.systems/rootcause documentation and sculta goal-planner integration.
+capabilities:
+  - procedural-terrain
+  - hydraulic-erosion
+  - worlds-terrain
+  - biome-generation
+search_terms:
+  - realistic terrain
+  - tectonic erosion
+  - procedural landscapes
+  - heightmap generator
+technology:
+  - Rust
+  - WebAssembly
+  - Three.js
+threejs_integration: ready
+related:
+  - hydraulic-erosion
+  - directed-desert
+  - terrain3d-scatter
 ---
-
 > Created by **[wrong-nebula](https://github.com/wrong-nebula)** · **[wrong.systems](https://wrong.systems/)**. Community tool listed on Directed Games with full attribution to wrong.systems.
 
 ## What it is for (and when you need it)

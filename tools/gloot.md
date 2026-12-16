@@ -38,8 +38,34 @@ agent_prompt: |
   3. Refresh occupancy on *both* `size` and `rotated` changes (and validate projected transposed dimensions before resizing a rotated item), and require strictly positive split quantities.
   4. Verify with the `4x3` grid fixture (2x2 blocker at `(0,0)`, compatible `1x2` stack `3/5` at `(2,0)`, incoming `4/5` at `2 g/unit`, `6 g` mass budget, 1 free record slot -> combined bound `3`, merges `2` into `(2,0)`, places `1` at `(3,0)`, leaves `1` at source), plus vertical/horizontal first-fit order, rotation occupancy update, and failed-split rollback checks.
 verify_note: "Reviewed peter-kish/gloot grid constraint, occupancy map, constraint manager, stack manager, and prototree at commit 6b09b87."
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - weather-precipitation
+  - wind-simulation
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic weather
+  - dynamic weather
+  - procedural cities
+  - urban environments
+  - inventory
+  - grid inventory
+  - godot
+  - gdscript
+technology:
+  - Godot
+  - TypeScript
+threejs_integration: reference
+related:
+  - mirror
+  - netfox
+  - behaviortree-cpp
+  - limboai
 ---
-
 > Open-source project by **[peter-kish](https://github.com/peter-kish)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

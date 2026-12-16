@@ -34,8 +34,34 @@ agent_prompt: |
   4. Preserve exact coordinate invariants: floor-based modulo wrapping (`mod`, not JS `%`) for negative world coordinates, identity mesh transform for grass anchors, world-space XZ packing, explicit mask clear before redrawing trails, and synchronized focus snapshots between the track mask pass and elevation bake pass.
   5. Verify with deterministic checks: test grass wrapping across `±S/2` without re-uploading geometry, check `g <= 0.5` hiding behavior, verify snow wheel/chassis compression math (`min(1-r, 0.25+0.75*clamp((0.5-g)/0.5,0,1))`), and confirm world-space tracks stay anchored when the camera focus translates.
 verify_note: Reviewed brunosimon/folio-2025 grass wrapping, wind displacement, orthographic track rasterization, and snow elevation bake shaders.
+capabilities:
+  - foliage-vegetation
+  - wind-simulation
+  - shader-vfx
+  - webgpu-optimization
+  - physics-vehicles
+search_terms:
+  - Bruno Simon Three.js WebGPU
+  - stylized grass wind
+  - TSL shaders
+  - photorealistic WebGPU showcase
+technology:
+  - Three.js
+  - WebGPU
+  - TSL
+  - Rapier
+  - JavaScript
+threejs_integration: ready
+feature_compat:
+  tsl-shaders: native
+  webgpu: native
+  rapier-physics: native
+related:
+  - threejs-skills
+  - directed-lighting
+  - directed-desert
+  - living-trees
 ---
-
 > Open-source project by **[brunosimon](https://github.com/brunosimon)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

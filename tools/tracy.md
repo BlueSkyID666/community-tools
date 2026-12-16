@@ -39,8 +39,33 @@ agent_prompt: |
   3. Never serialize raw process pointers—share an immutable `siteId -> label` table—and handle ring overflow cleanly by publishing a generation-tagged fault without overwriting unread slots.
   4. Verify with the multi-lane fixture (`origin = 1000 ns`, Lane A nested sites `7` `[10,25)` and `9` `[14,20)`, Lane B site `7` `[12,18)`, frame marks `1000, 1030` -> `136 B` raw block, identical intervals across any FIFO-preserving lane interleaving), 4,096-slot overflow fault, 240-record block split (`241st` starts next block), reconnect generation isolation, and truncated-block rejection.
 verify_note: "Reviewed wolfpld/tracy lock-free client queues, monotonic timing, frame marks, and worker reconstruction at commit f5bc14a."
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - procedural cities
+  - urban environments
+  - profiler
+  - performance
+  - frame timing
+  - lock free
+  - cpp
+  - telemetry
+technology:
+  - C++
+  - Rust
+  - WebAssembly
+threejs_integration: ready
+related:
+  - comfyui-3d-pack
+  - comfyui-hunyuan3dwrapper
+  - comfyui-trellis2
+  - enkits
 ---
-
 > Open-source project by **[wolfpld](https://github.com/wolfpld)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

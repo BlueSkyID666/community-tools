@@ -34,8 +34,29 @@ agent_prompt: |
   4. Wire `computeBoundsTree` / `disposeBoundsTree` cleanly, ensuring `raycaster.firstHitOnly = true` is set where appropriate and `disposeBoundsTree()` is called whenever geometries are torn down.
   5. For static level collision, merge static collider geometry into a single indexed `BufferGeometry` (or use `StaticGeometryGenerator` / `BatchedMesh`) so BVH traversal stays fast and allocation-free.
   6. Verify by benchmarking raycast or shapecast frame time on the actual level mesh and asserting hit coordinates match standard Three.js raycasting within floating-point tolerance.
+capabilities:
+  - webgpu-optimization
+  - ray-tracing
+  - spatial-acceleration
+  - collision-detection
+search_terms:
+  - fast raycasting Three.js
+  - BVH acceleration
+  - mesh collision
+  - WebGPU scene optimization
+technology:
+  - Three.js
+  - TypeScript
+  - JavaScript
+threejs_integration: ready
+feature_compat:
+  bvh-raycast: native
+  webgpu-compatible: native
+related:
+  - three-bvh-csg
+  - three-gpu-pathtracer
+  - meshoptimizer
 ---
-
 > Open-source project by **[gkjohnson](https://github.com/gkjohnson)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

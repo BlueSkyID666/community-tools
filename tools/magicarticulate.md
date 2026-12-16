@@ -39,8 +39,40 @@ agent_prompt: |
   3. Ask me before creating a Conda environment, compiling `flash-attn`, or running `python download.py` to pull Michelangelo and MagicArticulate weights from Hugging Face.
   4. Wire a reproducible inference command (spatial or hierarchical sequence ordering) that takes a character or creature `.glb`/`.obj`, generates a `.txt` skeleton rig, and imports both mesh and armature into Blender via the provided Blender helper script.
   5. Confirm downstream skinning (Blender Automatic Weights, geodesic voxel bind, or pairing with Puppeteer/UniRig) and verify bone alignment, joint hierarchy, and `.glb`/`.fbx` export in Blender and our target game engine.
+capabilities:
+  - skeletal-rigging
+  - animation-export
+  - weather-precipitation
+  - wind-simulation
+  - character-realism
+  - procedural-cities
+  - living-cities
+  - image-to-3d
+search_terms:
+  - character animation
+  - skeletal rigging
+  - realistic weather
+  - dynamic weather
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - Blender
+threejs_integration: ready
+related:
+  - make-it-animatable
+  - pages
+  - pixal3d
+  - sam-3d-objects
 ---
-
 > Open-source project by **[Seed3D](https://github.com/Seed3D)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

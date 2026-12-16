@@ -33,8 +33,27 @@ agent_prompt: |
   4. Use the vanilla entry (`import CustomShaderMaterial from 'three-custom-shader-material/vanilla'`) for plain Three.js projects and default React export for R3F, wiring reserved outputs (`csm_Position`, `csm_Normal`, `csm_DiffuseColor`, `csm_Roughness`, `csm_Metalness`, `csm_Emissive`) instead of mutating raw Three.js internals unless `patchMap` is truly required.
   5. For vertex-displaced meshes that cast shadows (wind-blown foliage, water waves, terrain), pair the mesh with a second `CustomShaderMaterial` extending `THREE.MeshDepthMaterial` (`depthPacking: THREE.RGBADepthPacking`) sharing the exact same vertex shader and uniforms.
   6. Verify in Spector.js or browser console that shaders compile cleanly with zero GLSL warnings, shadows match displaced silhouettes, and materials are disposed cleanly on unload.
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - textures-materials
+search_terms:
+  - extend Three.js PBR material
+  - custom vertex fragment shader
+  - stylized water foliage shader
+technology:
+  - Three.js
+  - WebGL
+  - TypeScript
+threejs_integration: adaptation
+feature_compat:
+  threejs-webgl: native
+  webgpu-tsl: unsupported
+related:
+  - threejs-skills
+  - three-js
+  - postprocessing
 ---
-
 > Open-source project by **[FarazzShaikh](https://github.com/FarazzShaikh)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

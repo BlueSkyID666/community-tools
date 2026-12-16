@@ -33,8 +33,31 @@ agent_prompt: |
   4. Ask before adding dependencies, changing renderer initialization (`WebGPURenderer` vs `WebGLRenderer`), or overwriting existing scene files.
   5. Audit scene materials so assets use `MeshStandardMaterial` or `MeshPhysicalMaterial`, enable ACESFilmic tone mapping, and call `pathTracer.updateCamera()` / `setScene()` cleanly whenever the camera or scene graph changes.
   6. Verify by rendering a convergent multi-sample test frame of a PBR glTF asset and confirming lighting, reflections, glass transmission, and environment MIS match expectations without NaN fireflies.
+capabilities:
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - lighting-post-processing
+search_terms:
+  - Three.js path tracing
+  - photorealistic rendering
+  - progressive GI
+  - accurate reflections refractions
+technology:
+  - Three.js
+  - WebGL
+  - GLSL
+  - TypeScript
+threejs_integration: adaptation
+feature_compat:
+  threejs-webgl: native
+  webgpu: experimental
+related:
+  - directed-lighting
+  - three-mesh-bvh
+  - rtxgi
+  - postprocessing
 ---
-
 > Open-source project by **[gkjohnson](https://github.com/gkjohnson)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

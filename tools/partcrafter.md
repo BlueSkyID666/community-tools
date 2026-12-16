@@ -36,8 +36,40 @@ agent_prompt: |
   3. Build a clean CLI wrapper around `python scripts/inference_partcrafter.py --image_path <img.png> --num_parts <N> --tag <name>` (or `PartCrafter-Scene` for room compositions) so every output preserves separate semantic sub-meshes inside a structured `.glb` scene hierarchy.
   4. Post-process each sub-mesh independently in Blender or `glTF-Transform` (preserve distinct node names for swappable armor, limbs, wheels, or destructible pieces; assign per-part PBR materials, normalize meter scale and bottom-center pivot `minY = 0`, apply `meshopt`/Draco compression).
   5. Verify part separation cleanliness (no fused joints or unwanted intersections), individual sub-mesh watertightness, combined triangle budget, and node hierarchy in Three.js or Godot.
+capabilities:
+  - mesh-processing
+  - webgpu-optimization
+  - cloth-simulation
+  - character-realism
+  - skeletal-rigging
+  - destruction-fracture
+  - environmental-interaction
+  - image-to-3d
+search_terms:
+  - mesh repair
+  - LOD decimation
+  - realistic cloth
+  - garment simulation
+  - realistic characters
+  - 3D avatars
+  - destructible environments
+  - real-time fracture
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - Blender
+threejs_integration: ready
+related:
+  - meshshears
+  - hullyeah
+  - hunyuan3d-part
+  - comfyui-trellis2
 ---
-
 > Open-source project by **[wgsxm](https://github.com/wgsxm)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

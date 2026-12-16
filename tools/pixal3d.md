@@ -38,8 +38,39 @@ agent_prompt: |
   3. Generate a test asset from evenly lit, near-orthographic turnaround views (front/back/left/right at matched scale) so back-projection aligns cleanly without silhouette drift.
   4. Finish the output mesh with Hullyeah or glTF-Transform (decimation, quad retopo, PBR texture compression) and inspect the final `.glb` in Directed's GLB Viewer.
 verify_note: Reviewed TencentARC/Pixal3D (MIT, SIGGRAPH 2026) and integration in Directed Games 3D AI Modelling Workflows.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - weather-precipitation
+  - wind-simulation
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic weather
+  - dynamic weather
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - ComfyUI
+threejs_integration: ready
+related:
+  - sam-3d-objects
+  - blockbench
+  - charactergen
+  - direct3d-v3
 ---
-
 > Open-source project by **[TencentARC](https://github.com/TencentARC)** (Dong-Yang Li et al., SIGGRAPH 2026). Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

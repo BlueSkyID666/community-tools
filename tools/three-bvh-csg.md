@@ -33,8 +33,31 @@ agent_prompt: |
   4. Enforce input prerequisites: ensure solid `Brush` geometries are watertight two-manifold meshes with matching vertex attributes (strip unused attributes or geometry groups if multi-material output isn't needed) and call `brush.updateMatrixWorld()` before evaluating.
   5. Note upstream's caveat: if the user needs guaranteed watertight manifold CAD booleans for 3D printing or chained precision cuts, recommend `elalish/manifold` instead; for fast Three.js runtime visual carving, reuse a single `Evaluator` and dispose old geometries cleanly.
   6. Verify by testing a boolean subtraction and union with UVs and normals intact, confirming zero NaN normals, proper material groups, and fast evaluation time on realistic brush triangle counts.
+capabilities:
+  - destruction-fracture
+  - mesh-cutting
+  - boolean-csg
+  - environmental-interaction
+search_terms:
+  - real-time boolean cutting
+  - destructible walls
+  - Three.js CSG
+  - slice meshes
+  - carve craters
+technology:
+  - Three.js
+  - TypeScript
+  - JavaScript
+threejs_integration: ready
+feature_compat:
+  threejs-geometry: native
+  webgpu-compatible: native
+related:
+  - three-mesh-bvh
+  - openfracture
+  - manifold
+  - meshshears
 ---
-
 > Open-source project by **[gkjohnson](https://github.com/gkjohnson)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

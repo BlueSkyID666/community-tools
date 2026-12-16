@@ -34,8 +34,37 @@ agent_prompt: |
   4. Wire a single shared `BatchedRenderer` per scene, attach `ParticleSystem` emitters via `batchedRenderer.addSystem(system)` and `scene.add(system.emitter)`, and drive simulation with clamped frame deltas (`Math.min(delta, 0.05)`) inside `batchedRenderer.update(dt)`.
   5. Reuse pooled particle systems for recurring gameplay bursts (weapon muzzle flashes, impacts, footsteps) using `restart()` or `pause()` rather than allocating and disposing geometries per hit.
   6. Verify by inspecting `renderer.info.render.calls` while spawning 20+ simultaneous effects to confirm draw-call batching, and confirm `dispose()` frees buffers and removes systems cleanly on level unload.
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - volumetric-clouds
+  - cloud-shadows
+  - weather-precipitation
+  - wind-simulation
+  - procedural-cities
+  - living-cities
+search_terms:
+  - real-time shaders
+  - visual effects
+  - realistic weather
+  - moving cloud cover
+  - dynamic weather
+  - procedural cities
+  - urban environments
+  - WebGPU performance
+  - draw call optimization
+  - threejs
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+threejs_integration: ready
+related:
+  - hunyuan3d-2-1
+  - lygia
+  - rtxns
+  - slang
 ---
-
 > Open-source project by **[Alchemist0823](https://github.com/Alchemist0823)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

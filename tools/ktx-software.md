@@ -36,8 +36,24 @@ agent_prompt: |
   4. Encode linear data maps (normal, roughness, metalness, AO) with linear transfer (`--assign-tf linear`, and `--normal-mode` for normals) and sRGB color maps (albedo/emissive) with sRGB (`--assign-tf srgb`), always generating full mipmap chains (`--generate-mipmap`).
   5. Wire Three.js `KTX2Loader` with self-hosted Basis transcoder files (`setTranscoderPath('/basis/')`) and call `ktx2Loader.detectSupport(renderer)` once before loading KTX2 or GLB (`KHR_texture_basisu`) assets.
   6. Verify by running `ktx validate` / `ktx info` on generated `.ktx2` files, confirming GPU-compressed formats (BC7/ASTC/ETC2) are bound at runtime (not RGBA8 fallback), and checking both download size and VRAM reduction.
+capabilities:
+  - webgpu-optimization
+  - textures-materials
+  - gpu-textures
+search_terms:
+  - KTX2 Basis Universal textures
+  - VRAM compression WebGPU
+  - fast web texture loading
+technology:
+  - C++
+  - WebAssembly
+  - CLI
+threejs_integration: ready
+related:
+  - gltf-transform
+  - meshoptimizer
+  - three-js
 ---
-
 > Open-source project by **[KhronosGroup](https://github.com/KhronosGroup)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

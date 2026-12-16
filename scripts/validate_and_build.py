@@ -59,6 +59,25 @@ CATEGORIES = {
     "gameplay-physics",
 }
 
+INTEGRATION_LEVELS = {
+    "ready": "ready",
+    "adaptation": "adaptation",
+    "reference": "reference",
+    "requires-port": "reference",
+    "experimental": "experimental",
+    "incompatible": "incompatible",
+}
+
+FEATURE_COMPAT_STATUSES = {
+    "native",
+    "experimental",
+    "requires-port",
+    "webgl-only",
+    "unsupported",
+}
+
+CAPABILITY_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,48}[a-z0-9]$")
+
 REPO_HOSTS = {"github.com", "gitlab.com", "codeberg.org", "bitbucket.org"}
 RESERVED_SLUGS = {"new", "edit", "page", "feed"}
 
@@ -257,6 +276,104 @@ def validate_tool(path: Path) -> tuple[dict, list[str]]:
 
     verify_note = str(fm.get("verify_note") or "").strip()
 
+    raw_caps = fm.get("capabilities") or []
+    if isinstance(raw_caps, str):
+        raw_caps = [c.strip() for c in raw_caps.split(",")]
+    if not isinstance(raw_caps, list):
+        raise ValueError("capabilities must be a YAML list.")
+    capabilities: list[str] = []
+    for c in raw_caps:
+        clean_c = str(c).strip().lower()
+        if not clean_c:
+            continue
+        if not CAPABILITY_RE.match(clean_c):
+            raise ValueError(f"Capability `{clean_c}` must be a lowercase hyphenated slug.")
+        if clean_c not in capabilities:
+            capabilities.append(clean_c)
+    if len(capabilities) > 10:
+        raise ValueError("Specify at most 10 capabilities.")
+
+    raw_terms = fm.get("search_terms") or []
+    if isinstance(raw_terms, str):
+        raw_terms = [t.strip() for t in raw_terms.split(",")]
+    if not isinstance(raw_terms, list):
+        raise ValueError("search_terms must be a YAML list.")
+    search_terms: list[str] = []
+    for t in raw_terms:
+        clean_term = re.sub(r"\s+", " ", str(t).strip())
+        if not clean_term:
+            continue
+        if len(clean_term) > 80:
+            raise ValueError(f"search_term `{clean_term}` exceeds 80 characters.")
+        if clean_term.lower() not in {s.lower() for s in search_terms}:
+            search_terms.append(clean_term)
+    if len(search_terms) > 12:
+        raise ValueError("Specify at most 12 search_terms.")
+
+    raw_tech = fm.get("technology") or []
+    if isinstance(raw_tech, str):
+        raw_tech = [t.strip() for t in raw_tech.split(",")]
+    if not isinstance(raw_tech, list):
+        raise ValueError("technology must be a YAML list.")
+    technology: list[str] = []
+    for t in raw_tech:
+        clean_tech = re.sub(r"\s+", " ", str(t).strip())
+        if not clean_tech:
+            continue
+        if len(clean_tech) > 30:
+            raise ValueError(f"technology `{clean_tech}` exceeds 30 characters.")
+        if clean_tech.lower() not in {x.lower() for x in technology}:
+            technology.append(clean_tech)
+    if len(technology) > 8:
+        raise ValueError("Specify at most 8 technology entries.")
+
+    raw_int = str(fm.get("threejs_integration") or "").strip().lower()
+    if raw_int and raw_int not in INTEGRATION_LEVELS:
+        raise ValueError(
+            f"threejs_integration `{raw_int}` is invalid; allowed: {', '.join(sorted(INTEGRATION_LEVELS))}."
+        )
+    threejs_integration = INTEGRATION_LEVELS.get(raw_int, "")
+
+    raw_fc = fm.get("feature_compat") or {}
+    if not isinstance(raw_fc, dict):
+        raise ValueError("feature_compat must be a YAML mapping of feature -> status.")
+    feature_compat: dict[str, str] = {}
+    for fk, fv in raw_fc.items():
+        clean_fk = str(fk).strip().lower()
+        clean_fv = str(fv).strip().lower()
+        if not clean_fk:
+            continue
+        if not CAPABILITY_RE.match(clean_fk):
+            raise ValueError(f"feature_compat key `{clean_fk}` must be a lowercase slug.")
+        if clean_fv not in FEATURE_COMPAT_STATUSES:
+            raise ValueError(
+                f"feature_compat status `{clean_fv}` for `{clean_fk}` is invalid; allowed: {', '.join(sorted(FEATURE_COMPAT_STATUSES))}."
+            )
+        feature_compat[clean_fk] = clean_fv
+    if len(feature_compat) > 12:
+        raise ValueError("Specify at most 12 feature_compat entries.")
+
+    raw_related = fm.get("related") or []
+    if isinstance(raw_related, str):
+        raw_related = [r.strip() for r in raw_related.split(",")]
+    if not isinstance(raw_related, list):
+        raise ValueError("related must be a YAML list of tool slugs.")
+    related: list[str] = []
+    for r in raw_related:
+        clean_r = str(r).strip().lower()
+        if not clean_r or clean_r == slug:
+            continue
+        if not SLUG_RE.match(clean_r):
+            raise ValueError(f"related slug `{clean_r}` is invalid.")
+        if clean_r not in related:
+            related.append(clean_r)
+    if len(related) > 8:
+        raise ValueError("Specify at most 8 related slugs.")
+
+    benchmarks = re.sub(r"\s+", " ", str(fm.get("benchmarks") or "").strip())
+    if len(benchmarks) > 300:
+        raise ValueError("benchmarks must be under 300 characters.")
+
     entry: dict = {
         "slug": slug,
         "title": title,
@@ -265,6 +382,13 @@ def validate_tool(path: Path) -> tuple[dict, list[str]]:
         "category": category,
         "platforms": platforms,
         "tags": tags,
+        "capabilities": capabilities,
+        "search_terms": search_terms,
+        "technology": technology,
+        "threejs_integration": threejs_integration,
+        "feature_compat": feature_compat,
+        "related": related,
+        "benchmarks": benchmarks,
         "repo_url": repo_url,
         "demo_url": demo_url,
         "image_url": image_url,

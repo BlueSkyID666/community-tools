@@ -38,8 +38,38 @@ agent_prompt: |
   3. Ask before running `npm ci`, starting Companion, downloading the ~440 MB character packages, installing optional native cloth/hair solvers, or registering Humanoit's local stdio MCP server (`mcp/server.mjs`).
   4. Verify the checkout first with `npm run test:public` (no character packs required), then launch `npm run dev` at `http://localhost:5848/editor` (or connect to `https://humanoit.dev`) and walk me through Companion pairing and Projects folder selection.
   5. When exporting a character (`Rigged model` GLB, `Animation rig` neutral GLB, or `Surface model` OBJ), check `LICENSES.md` for embedded asset terms and validate the `.glb` in directedgames.com/viewer/ before importing it into our game.
+capabilities:
+  - character-sculpting
+  - hair-groom
+  - cloth-simulation
+  - skeletal-rigging
+  - animation-export
+search_terms:
+  - 3D character creator
+  - realistic characters
+  - strand hair grooming
+  - 2D garment patterns
+  - MetaHuman alternative
+  - Marvelous Designer open source
+technology:
+  - Three.js
+  - WebGL
+  - React
+  - Node.js
+  - MCP
+threejs_integration: ready
+feature_compat:
+  glb-export: native
+  character-sculpting: native
+  cloth-simulation: experimental
+  mcp-control: native
+related:
+  - charbaby
+  - mesh-2-hair
+  - meshtailor
+  - nedo
+benchmarks: "Browser Three.js 0.181 editor exporting rigged GLB, neutral animation-rig GLB, OBJ, and CSV measurements."
 ---
-
 > Open-source 3D character editor by **[Avetis Zakharyan](https://github.com/azakhary)** under the **MIT license** (original code, docs, and Soft Porcelain v1 texture maps; separately downloaded character packs and optional solvers carry their own upstream licenses in [`LICENSES.md`](https://github.com/azakhary/humanoit/blob/main/LICENSES.md)).
 
 ## What It Does

@@ -36,8 +36,38 @@ agent_prompt: |
   3. Launch `python app/gradio_local.py --port 7860` (or wire a clean CLI wrapper around `scripts/mesh_init.py` / `scripts/multiview_inference.py`) and prepare orthographic front-facing rest-pose input images that show the object's longest axis to avoid upstream's bounding-box squash quirk.
   4. Export `.glb`/`.obj`, then post-process through Blender or `glTF-Transform` (weld vertices, decimate high-frequency ISOMER triangles to target budget, compress textures to WebP/KTX2, normalize bottom-center pivot `minY = 0` and real-world meter scale).
   5. Verify silhouette proportions (no front-to-back squashing), normal/color consistency across all 4 orthographic views, scale, and triangle budget in Three.js or Godot.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - cloth-simulation
+  - character-realism
+  - skeletal-rigging
+  - image-to-3d
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic cloth
+  - garment simulation
+  - realistic characters
+  - 3D avatars
+  - AI 3D asset generation
+  - GLB pipeline
+  - 3d generation
+  - image to 3d
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - ComfyUI
+threejs_integration: ready
+related:
+  - hi3dgen
+  - hunyuan3d-2
+  - instantmesh
+  - triposr
 ---
-
 > Open-source project by **[AiuniAI](https://github.com/AiuniAI)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

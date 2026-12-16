@@ -36,8 +36,39 @@ agent_prompt: |
   4. Keep narrative content strictly decoupled from engine code: author clean `.yarn` files with explicit node headers (`title:`, `tags:`), typed variables (`<<declare $has_key = false>>`), conditional choices (`-> Ask about the gate <<if $has_key>>`), and declarative game hooks (`<<play_sfx "door_open">>`, `<<set_camera "npc_closeup">>`) mapped to a vetted command registry in the game.
   5. Preserve save/load serialization by routing all dialogue flags through a single JSON-serializable `VariableStorage` object and validating unknown `<<command>>` invocations or broken `<<jump>>` targets during compilation/CI.
   6. Verify by compiling all `.yarn` scripts with zero warnings, stepping through every branch and conditional choice in a test harness, checking markup attributes (`[wave]`, `[color]`, speaker prefixes), and verifying save/reload restores `$variable` state accurately.
+capabilities:
+  - narrative-dialogue
+  - crowd-npcs
+  - foliage-vegetation
+  - wind-simulation
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - branching dialogue
+  - game narrative
+  - realistic vegetation
+  - procedural foliage
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - spatial audio
+  - procedural SFX
+technology:
+  - Unity
+  - Godot
+  - Unreal Engine
+  - Three.js
+  - TypeScript
+threejs_integration: ready
+related:
+  - ink
+  - behaviortree-cpp
+  - goap
+  - limboai
 ---
-
 > Open-source project by **[YarnSpinnerTool](https://github.com/YarnSpinnerTool)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

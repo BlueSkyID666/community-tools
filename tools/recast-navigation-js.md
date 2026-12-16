@@ -38,8 +38,31 @@ agent_prompt: |
   4. Ensure `await init()` is called before constructing any Recast/Detour objects, tune voxel parameters (`cs`, `ch`, `walkableSlopeAngle`, `walkableHeight`, `walkableClimb`, `walkableRadius`) strictly to the game's meter scale, and dispose WASM-backed `NavMesh` / `TileCache` / `Crowd` objects when unloading levels.
   5. Wire `NavMeshHelper` (from `@recast-navigation/three`) behind a debug toggle so walkable surfaces and off-mesh links are visually verifiable.
   6. Verify by generating a navmesh from a level mesh, running `NavMeshQuery.computePath(start, end)`, and asserting a valid non-empty waypoint path that respects slopes and obstacle cutouts.
+capabilities:
+  - navmesh-pathfinding
+  - crowd-npcs
+  - living-cities
+  - gameplay-physics
+search_terms:
+  - Three.js navmesh
+  - NPC pathfinding
+  - crowd navigation
+  - AI agents in cities
+technology:
+  - TypeScript
+  - WebAssembly
+  - Three.js
+threejs_integration: ready
+feature_compat:
+  navmesh-gen: native
+  crowd-steering: native
+  threejs: native
+related:
+  - rvo2
+  - recastnavigation
+  - ai-town
+  - three-mesh-bvh
 ---
-
 > Open-source project by **[isaac-mason](https://github.com/isaac-mason)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

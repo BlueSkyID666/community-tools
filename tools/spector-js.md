@@ -33,8 +33,38 @@ agent_prompt: |
   4. Always gate programmatic `spectorjs` imports behind a dev flag (`import.meta.env.DEV` or URL query `?spector=1`) using dynamic `import('spectorjs')` so zero debugger bytes ship in production bundles.
   5. Note that Spector.js targets WebGL1/WebGL2 contexts only—if the project uses WebGPU (`WebGPURenderer`), recommend WebGPU Inspector instead.
   6. Verify by triggering a single-frame capture, inspecting draw-call count, redundant WebGL state changes, bound framebuffer textures, and active GLSL uniform values.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - lighting-post-processing
+  - reflections
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - webgl
+  - webgl2
+technology:
+  - WebGL
+  - Three.js
+  - GLSL
+  - JavaScript
+threejs_integration: ready
+related:
+  - bgfx
+  - comfyui-trellis2
+  - luau
+  - sokol
 ---
-
 > Open-source project by **[BabylonJS](https://github.com/BabylonJS)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

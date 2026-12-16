@@ -33,8 +33,37 @@ agent_prompt: |
   4. Preserve unsigned lexicographic bit ordering (view → compute/draw kind → layout/blend/alpha-ref/program/depth or sequence), atomic view-rank remapping, capacity checks, and index-coupled scattering.
   5. Verify with unit tests covering the 4-item view-swap fixture (`views 0/2` swapped → sorted indices `[2, 1, 0, 3]`), unsigned depth endpoints (`0` and `4294967295`) in ascending/descending modes, duplicate-key stability, and a randomized comparison against a tuple-based reference sort.
 verify_note: Reviewed bkaradzic/bgfx 64-bit sort key encoding, view remapping, and radix sort submission path at commit 885f53c.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - reflections
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+  - webgpu-optimization
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - cinematic lighting
+  - post-processing
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - WebGPU performance
+  - draw call optimization
+technology:
+  - C++
+  - WebGL
+  - WebGPU
+threejs_integration: reference
+related:
+  - rtxpt
+  - spector-js
+  - drei
+  - singularity
 ---
-
 > Open-source project by **[bkaradzic](https://github.com/bkaradzic)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

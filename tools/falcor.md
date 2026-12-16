@@ -35,8 +35,36 @@ agent_prompt: |
   3. Ask me before running `setup_vs2022.bat` / `setup.bat` / `setup.sh`, installing system packages (`xorg-dev`, `libgtk-3-dev` on Linux), or configuring CUDA/OptiX dependencies. Note: on Windows, never launch VS Code from Git Bash due to PATH conflicts with CMake.
   4. Verify using `cmake --list-presets` (`windows-vs2022`, `windows-ninja-msvc`, `linux-clang`, or `linux-gcc`) and run a minimal Python render-graph script to confirm headless/interactive path-traced output.
 verify_note: Reviewed NVIDIAGameWorks/Falcor README (DX12 & Vulkan, Slang shaders, Python render graphs, ReSTIR PT Enhanced, RTXDI/NRD/DLSS integration); verify upstream BSD/NVIDIA license files.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - global illumination
+  - procedural cities
+  - urban environments
+  - rendering framework
+  - path tracing
+  - render graph
+  - directx12
+  - vulkan
+technology:
+  - C++
+  - Python
+  - Vulkan
+  - DirectX 12
+threejs_integration: ready
+related:
+  - kajiya
+  - rtxpt
+  - wickedengine
+  - zetaray
 ---
-
 > Open-source project by **[NVIDIAGameWorks](https://github.com/NVIDIAGameWorks)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

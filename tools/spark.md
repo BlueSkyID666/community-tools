@@ -34,8 +34,37 @@ agent_prompt: |
   4. Wire `new SparkRenderer({ renderer })` into the scene alongside `SplatMesh({ url })` objects, set proper coordinate/quaternion orientation (many 3DGS captures are inverted Y/Z relative to Three.js), and ensure `SplatMesh` / `SparkRenderer` resources are disposed cleanly on level unmount.
   5. Note that 3DGS splats have no triangle collision mesh by default—guide the user to pair an invisible proxy collider mesh (with `three-mesh-bvh` or Rapier) for player walking, physics, and shadow-catcher planes.
   6. Verify by rendering a `.spz` or `.ply` splat together with an occluding Three.js `Mesh`, confirming accurate depth occlusion, smooth sorting during rapid camera rotation, and stable mobile/desktop frame rate.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - foliage-vegetation
+  - wind-simulation
+  - reflections
+  - gaussian-splatting
+  - photorealistic-environments
+  - character-realism
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - realistic vegetation
+  - procedural foliage
+  - cinematic lighting
+  - post-processing
+  - photorealistic 3D scenes
+  - Gaussian splatting
+  - realistic characters
+  - 3D avatars
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+threejs_integration: ready
+related:
+  - instanced-mesh
+  - tinybvh
+  - 3dgrut
+  - brush
 ---
-
 > Open-source project by **[sparkjsdev](https://github.com/sparkjsdev)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

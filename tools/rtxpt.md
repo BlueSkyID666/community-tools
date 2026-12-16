@@ -33,8 +33,38 @@ agent_prompt: |
   3. Ask me before installing CMake 4.1+, Agility SDK, Streamline/DLSS binaries, or cloning large submodules.
   4. Verify native builds with both reference photo-mode convergence and real-time 1spp/sub-1spp timing, or validate ported WebGPU shader passes against ground-truth multi-bounce energy conservation.
 verify_note: Reviewed NVIDIA-RTX/RTXPT v1.9.0 README (Donut C++/HLSL, DX12/Vulkan, SHaRC, NEE-AT 2M lights, RTXDI 3.0, OMM, NRD, DLSS-RR); upstream NVIDIA SDK license applies.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+  - environmental-interaction
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - global illumination
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - path tracing
+  - ray tracing
+  - rtx kit
+technology:
+  - C++
+  - HLSL
+  - Vulkan
+  - DirectX 12
+threejs_integration: reference
+related:
+  - bgfx
+  - falcor
+  - kajiya
+  - wickedengine
 ---
-
 > Open-source project by **[NVIDIA-RTX](https://github.com/NVIDIA-RTX)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

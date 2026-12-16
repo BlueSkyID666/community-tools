@@ -29,8 +29,38 @@ agent_prompt: |
   Ask before allocating new fullscreen RGBA16F ping-pong render targets or altering existing G-buffer layouts.
   Verify with synthetic unit tests: feed constant radiance for 32 frames and confirm new-sample blend weight converges toward 1/17; invalidate all history taps and confirm exact current-radiance output; slide a bright reflected highlight behind a dark occluder and compare trailing artifacts and flat-patch variance with and without virtual hit-proxy reprojection.
 verify_note: Reviewed EmbarkStudios/kajiya real-time ray-traced reflection temporal filter and spatial cleanup HLSL shaders.
+capabilities:
+  - lighting-post-processing
+  - global-illumination
+  - ray-tracing
+  - reflections
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - photorealistic lighting
+  - real-time rendering
+  - global illumination
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - reflection denoising
+  - ray tracing
+  - temporal filtering
+technology:
+  - Rust
+  - HLSL
+  - Vulkan
+  - DirectX 12
+threejs_integration: reference
+related:
+  - zetaray
+  - xegtao
+  - falcor
+  - instanced-mesh
 ---
-
 > Open-source project by **[EmbarkStudios](https://github.com/EmbarkStudios)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

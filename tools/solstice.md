@@ -36,8 +36,35 @@ agent_prompt: |
      - Shadow map: vertical sun over a 1600-unit layer uses 16 midpoint steps of 100 units (offsets 50..1550); zero extinction/rain yields 1.0; extreme optical depth + full rain yields `0.04 * (1 - 0.3) = 0.028`; panning the camera without wind keeps a fixed world point's shadow stationary.
      - Coverage CDF: weather values `[0, 0.5, 0.5, 1.0]` populate bins `0, 128, 255` with counts `1, 2, 1` and inclusive ranks `0.25, 0.75, 1.0`; requesting `0.25` coverage passes only values strictly above `1 - 0.25 = 0.75`.
 verify_note: Reviewed SamG-Coder/solstice WGSL volumetric cloud shadow projection and 256-bin coverage CDF shaders.
+capabilities:
+  - volumetric-clouds
+  - cloud-shadows
+  - dynamic-sky
+  - atmospheric-scattering
+  - weather-precipitation
+search_terms:
+  - realistic weather
+  - AAA skies
+  - moving cloud cover
+  - cloud shadows on terrain
+  - volumetric cloud coverage
+  - atmospheric realism
+technology:
+  - WebGPU
+  - WGSL
+  - Rust
+threejs_integration: reference
+feature_compat:
+  volumetric-clouds: requires-port
+  cloud-shadows: requires-port
+  coverage-cdf: requires-port
+related:
+  - three-geospatial
+  - cloud-lab
+  - directed-lighting
+  - threejs-skills
+benchmarks: "16-tap midpoint sun-ray optical depth into RGBA16F shadow map + 256-bin GPU coverage histogram."
 ---
-
 > Open-source project by **[SamG-Coder](https://github.com/SamG-Coder)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

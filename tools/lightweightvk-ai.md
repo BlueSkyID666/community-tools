@@ -32,8 +32,28 @@ agent_prompt: |
   3. Check the local Vulkan SDK, C++20 compiler, CMake (>= 3.19), Python 3, and GPU mesh-shader support (`VK_EXT_mesh_shader`) before configuring or running builds; ask before bootstrapping third-party dependencies.
   4. When porting techniques from `001_GrassField.cpp` (e.g., to Three.js WebGPU or a custom Vulkan/DX12 renderer), preserve the core architectural invariants: camera-relative rendering, reversed-Z infinite far plane, single shared sun/atmosphere LUT basis, and complementary coverage/dither cross-fading between 3D foliage and octahedral impostors.
   5. Verify native builds by launching the target executable and checking shader compilation, frame times, and visual transitions across LOD boundaries, seasons, and sun elevation angles.
+capabilities:
+  - volumetric-clouds
+  - atmospheric-scattering
+  - foliage-vegetation
+  - global-illumination
+  - shader-vfx
+search_terms:
+  - realistic weather
+  - volumetric atmosphere
+  - terrain grass Vulkan
+  - real-time rendering samples
+technology:
+  - C++
+  - Vulkan
+  - GLSL
+threejs_integration: reference
+related:
+  - solstice
+  - rtxgi
+  - directed-lighting
+  - three-geospatial
 ---
-
 > Open-source project by **[corporateshark](https://github.com/corporateshark)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

@@ -30,8 +30,32 @@ agent_prompt: |
   Ask before modifying existing camera transforms or input handlers.
   Verify with deterministic unit tests: clamp policy stubbed projector fixture (`800x450`, player `(400,280)`, rect `(0,0,1000,600)` -> exact offset `(350,225)`), smooth follow dead-band (`L=10` unchanged, `L=20` moves to `(15,0)` at `dt=0.5`), landing latch strict passage snapping, and dead-zone inverse queries at `(320,180)` and `(480,270)` using incoming camera state.
 verify_note: Reviewed raysan5/raylib examples/core/core_2d_camera_platformer.c five-policy 2D platformer camera implementation.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game physics
+  - gameplay systems
+  - procedural cities
+  - urban environments
+  - 2d camera
+  - platformer
+  - follow camera
+  - dead zone
+  - raylib
+  - c library
+technology:
+  - C++
+  - WebGL
+threejs_integration: reference
+related:
+  - behaviortree-cpp
+  - bevy-replicon
+  - bitecs
+  - box2d
 ---
-
 > Open-source project by **[raysan5](https://github.com/raysan5)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

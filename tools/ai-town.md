@@ -39,8 +39,27 @@ agent_prompt: |
   4. Wrap retrieved memories in a separate untrusted data envelope for dialogue prompts and guard message publication against stale operation tokens.
   5. Add deterministic unit tests using a fake clock and stub LLM/embedding adapters to verify ranking math, touch cooldowns (300,000 ms), reflection trigger boundaries (500 vs 501), and stale-completion rejection.
 verify_note: "Reviewed a16z-infra/ai-town agent loop, memory ranking, reflection, and conversation prompt modules at commit 9a1bd4c."
+capabilities:
+  - crowd-npcs
+  - living-cities
+  - llm-npcs
+  - narrative-dialogue
+search_terms:
+  - ambient NPCs
+  - AI town simulation
+  - autonomous villagers
+  - living city agents
+technology:
+  - TypeScript
+  - Convex
+  - JavaScript
+threejs_integration: adaptation
+related:
+  - rvo2
+  - recast-navigation-js
+  - littlecity-io
+  - tracery
 ---
-
 > Open-source project by **[a16z-infra](https://github.com/a16z-infra)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

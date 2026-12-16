@@ -29,8 +29,38 @@ agent_prompt: |
   Ask before modifying existing material pipelines or introducing extra render passes.
   Verify with numerical float32 tests on the cel band (softness boundaries and zero-softness hard step), perspective FOV/distance clamp ratios at view depths 0.5, 1, and 2, mask-driven depth bias preserving clip X/Y/W, and a visual render test of a smooth sphere partially occluded by a foreground blocker.
 verify_note: Reviewed ColinLeung-NiloCat/UnityURPToonLitShaderExample HLSL lighting, outline extrusion, and Z-offset shader files.
+capabilities:
+  - shader-vfx
+  - lighting-post-processing
+  - reflections
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - real-time shaders
+  - visual effects
+  - cinematic lighting
+  - post-processing
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - toon shader
+  - cel shading
+technology:
+  - Unity
+  - TSL
+  - WGSL
+  - GLSL
+  - HLSL
+threejs_integration: reference
+related:
+  - slang
+  - charactergen
+  - kajiya
+  - xegtao
 ---
-
 > Open-source project by **[ColinLeung-NiloCat](https://github.com/ColinLeung-NiloCat)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

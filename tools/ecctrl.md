@@ -34,8 +34,37 @@ agent_prompt: |
   4. Wrap the scene cleanly in `<KeyboardControls map={keyboardMap}>` and `<Physics>`, mount `<Ecctrl>` with properly tuned `capsuleHalfHeight`, `capsuleRadius`, `floatHeight`, `springK`, and `maxVelLimit` matching the character's real-world meter height, and ensure level colliders use `<RigidBody type="fixed" colliders="trimesh">` (or simplified convex hulls).
   5. Wire `EcctrlAnimation` using the exact clip names inspected from the GLTF `animations` array, and connect custom actions (attack, dash, interact) through Ecctrl's Zustand `useGame` store without breaking grounded/falling state transitions.
   6. Verify by walking up stairs and 35° slopes, jumping onto moving platforms, rotating the camera into tight corners (confirming zero wall clipping), and checking smooth animation crossfades on both desktop and mobile viewports.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - weather-precipitation
+  - wind-simulation
+  - procedural-terrain
+  - hydraulic-erosion
+  - character-realism
+  - skeletal-rigging
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic weather
+  - dynamic weather
+  - procedural terrain
+  - erosion landscape
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - Three.js
+  - WebGL
+  - WebGPU
+threejs_integration: ready
+related:
+  - bitecs
+  - libtcod
+  - newton
+  - fantasy-map-generator
 ---
-
 > Open-source project by **[pmndrs](https://github.com/pmndrs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

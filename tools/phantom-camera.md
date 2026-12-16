@@ -36,8 +36,34 @@ agent_prompt: |
   3. Resolve transition parameters from the incoming rig first, then apply matching directional `(from -> to)` director rules in list order (last match wins), always interpolating toward the incoming rig's *live* updated pose each tick.
   4. Verify with the 2D fixture (mask `1`, active `A` at `(2,0)` prio `2`, eligible `B` at `(10,4)` zoom `(2,2)` prio `4`, ignored prio-99 on mask `2`, wildcard `0.5s` linear overridden by `A->B` `2s` quad ease-in: at `t=1s`, `u=0.5, w=0.25` -> exact `(4,1)` zoom `(1.25,1.25)`; at `t=2s` -> `(10,4)` zoom `(2,2)` with 1 completion), plus mid-blend interruption (`dt=0` stays `(4,1)`), zero-duration cut, and moving-target tracking tests.
 verify_note: "Reviewed ramokz/phantom-camera host priority selection, live tween blending, and tween director resources at commit 83f3b1a."
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+  - destruction-fracture
+search_terms:
+  - game physics
+  - gameplay systems
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - destructible environments
+  - real-time fracture
+  - virtual camera
+  - camera rig
+technology:
+  - Godot
+threejs_integration: reference
+related:
+  - bitecs
+  - camera-controls
+  - limboai
+  - recastnavigation
 ---
-
 > Open-source project by **[ramokz](https://github.com/ramokz)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

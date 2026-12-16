@@ -35,8 +35,36 @@ agent_prompt: |
   4. Define typed `trait()` schemas cleanly—using plain primitive/object defaults for fast Structure-of-Arrays (SoA) traits (like `Position`, `Velocity`, `Health`) and callback factories for Array-of-Structures (AoS) traits holding Three.js `Object3D` refs or class instances—and use `relation()` for hierarchies, targeting, or ownership.
   5. Run hot-path simulation systems via `world.query(...).updateEach(...)` inside a single central `useFrame` loop (zero React re-renders), and restrict `useQuery` / `useTrait` hooks from `koota/react` strictly to scene composition and HUD components that genuinely need reactive updates.
   6. Verify with React DevTools Profiler that per-frame movement ticks trigger zero unnecessary React renders, while spawning/destroying entities or mutating HUD traits updates the UI accurately and cleans up subscriptions on unmount.
+capabilities:
+  - gameplay-physics
+  - environmental-interaction
+  - dynamic-sky
+  - atmospheric-scattering
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game physics
+  - gameplay systems
+  - photorealistic sky
+  - atmospheric scattering
+  - procedural cities
+  - urban environments
+  - ecs
+  - state management
+  - react three fiber
+  - typescript
+technology:
+  - Three.js
+  - WebGPU
+  - WebGL
+  - TypeScript
+threejs_integration: ready
+related:
+  - colyseus
+  - entt
+  - behaviortree-cpp
+  - bevy-replicon
 ---
-
 > Open-source project by **[pmndrs](https://github.com/pmndrs)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

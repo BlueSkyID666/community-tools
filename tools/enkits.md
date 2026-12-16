@@ -30,8 +30,34 @@ agent_prompt: |
   4. Preserve half-open range intervals `[start, end)`, reserve completion counts strictly *before* publishing batches, keep thread-affine pinned tasks isolated from steal pipes, and ensure waiting threads help execute eligible tasks at or above target priority.
   5. Verify with deterministic concurrency tests: replay a 4-slot, 120-item, `minRange=5` split fixture (`G=10`, `A=40`) checking exact single visitation per item, race owner vs. thief on a single record, test inline fallback on full deque push, and verify two-parent dependency join dispatches the child exactly once.
 verify_note: Reviewed dougbinks/enkiTS range-splitting scheduler, lock-free multi-read pipe, pinned queues, and dependency dispatch.
+capabilities:
+  - cli-pipeline
+  - webgpu-optimization
+  - procedural-terrain
+  - hydraulic-erosion
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game engine architecture
+  - profiling pipeline
+  - procedural terrain
+  - erosion landscape
+  - procedural cities
+  - urban environments
+  - job system
+  - work stealing
+  - multithreading
+  - cpp
+technology:
+  - C++
+  - WebAssembly
+threejs_integration: ready
+related:
+  - tiled
+  - comfyui-3d-pack
+  - comfyui-hunyuan3dwrapper
+  - comfyui-trellis2
 ---
-
 > Open-source project by **[dougbinks](https://github.com/dougbinks)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

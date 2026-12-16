@@ -33,8 +33,31 @@ agent_prompt: |
   4. For Three.js/game-engine integration, standardize on Twee 3 plain-text exports (`:: PassageName [tag1 tag2] {"position":"100,200"}`) so narratives diff cleanly in Git, parse passage links (`[[Label->Target]]` / `[[Target]]`) and tags into a typed TypeScript graph, and validate unreachable passages or broken links in CI.
   5. Keep presentation cleanly separated from story logic: avoid embedding raw DOM/CSS hacks inside passages that are meant to be rendered inside a React/Three.js HUD.
   6. Verify by running a graph-integrity check (no dead links, reachable start passage, valid tag metadata) and stepping through a multi-branch passage tree inside the game UI with save/load state restoration.
+capabilities:
+  - narrative-dialogue
+  - crowd-npcs
+  - procedural-cities
+  - living-cities
+search_terms:
+  - branching dialogue
+  - game narrative
+  - procedural cities
+  - urban environments
+  - interactive fiction
+  - narrative
+  - dialogue
+  - branching story
+  - twee
+  - story graph
+technology:
+  - Three.js
+threejs_integration: ready
+related:
+  - ink
+  - tracery
+  - yarn-spinner
+  - ai-town
 ---
-
 > Open-source project by **[klembot](https://github.com/klembot)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

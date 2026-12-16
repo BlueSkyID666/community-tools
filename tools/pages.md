@@ -34,8 +34,37 @@ agent_prompt: |
   4. Preserve the hybrid pass architecture: semi-implicit Euler prediction + sphere/floor contact blend, four endpoint-disjoint Gauss-Seidel stretch passes, one Jacobi accumulation pass (scaled by 0.2 without neighbor-count division) for shear/bending constraints, and `(x - xPrev) / h` velocity reconstruction. Where WebGPU lacks float32 atomics, emit per-constraint shifts and gather per vertex in deterministic order; add a small length epsilon and `+Y` sphere fallback to prevent NaNs.
   5. Verify with an isolated 2-particle fixture: positions `(0,3,0)` and `(2,3,0)`, `w0=1`, `w1=3`, `L0=1`, `h=0.5`, `g=(0,-2,0)` -> direct pass gives `x=0.25, 1.25` and `vx=0.5, -1.5`; Jacobi pass gives `x=0.05, 1.85` and `vx=0.1, -0.3` within `1e-6`. Also verify floor-contact blend `(0.99, 0.001, 0)` and 2x2 grid pass sizes `[3, 3, 3, 3, 14]`.
 verify_note: Reviewed matthias-research/pages tenMinutePhysics/16-GPUCloth.py hybrid Gauss-Seidel/Jacobi cloth solver; upstream license not declared in metadata.
+capabilities:
+  - cloth-simulation
+  - garment-draping
+  - weather-precipitation
+  - wind-simulation
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - realistic clothing
+  - cloth simulation
+  - realistic weather
+  - dynamic weather
+  - realistic cloth
+  - garment simulation
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+technology:
+  - WebGL
+  - Three.js
+  - Python
+threejs_integration: adaptation
+related:
+  - magicarticulate
+  - pixal3d
+  - sam-3d-objects
+  - accesskit
 ---
-
 > Open-source project by **[matthias-research](https://github.com/matthias-research)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

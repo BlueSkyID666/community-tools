@@ -36,8 +36,40 @@ agent_prompt: |
   3. Wrap `python -m scripts.inference_triposg --image-input <img.png> --faces <target> --output-path <out.glb>` (or `scripts.inference_triposg_scribble` for sketch+prompt rapid prototyping) into a clean batch CLI.
   4. Because TripoSG outputs untextured high-fidelity geometry (`.glb`), pair it with a downstream texturing tool (e.g., TRELLIS.2 texturing, Step1X-3D Texture, Material Maker, or Blender baking) and `glTF-Transform` / `meshoptimizer` for scale normalization, bottom-center pivot alignment, and Draco/Meshopt compression.
   5. Verify silhouette fidelity, manifoldness, triangle count (`--faces`), and world-meter scale in Three.js or Blender before moving the mesh to rigging or texturing.
+capabilities:
+  - 3d-modeling
+  - procedural-geometry
+  - ocean-water
+  - fluid-simulation
+  - character-realism
+  - skeletal-rigging
+  - procedural-cities
+  - living-cities
+search_terms:
+  - 3D asset creation
+  - parametric modeling
+  - realistic water
+  - ocean waves
+  - realistic characters
+  - 3D avatars
+  - procedural cities
+  - urban environments
+  - AI 3D asset generation
+  - GLB pipeline
+technology:
+  - Three.js
+  - Godot
+  - Unity
+  - Unreal Engine
+  - Python
+  - Blender
+threejs_integration: ready
+related:
+  - blockbench
+  - charactergen
+  - direct3d-v3
+  - hunyuan3d-2
 ---
-
 > Open-source project by **[VAST-AI-Research](https://github.com/VAST-AI-Research)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games

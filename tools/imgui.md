@@ -35,8 +35,33 @@ agent_prompt: |
   4. Preserve the rendering contract: pack per-frame lists into fence-guarded vertex/index buffers using prefix element offsets (`I + i`, `V + v`), quantize logical clip rects with `(p - O) * S` clamped to `[0,W] x [0,H]` (floor min, ceil max), support mid-stream linear/nearest sampler switches and state resets, and use straight-alpha blending (`RGB = Cs*As + Cd*(1-As)`, `A = As + Ad*(1-As)`). If the target API lacks `baseVertex`, widen to 32-bit absolute indices.
   5. Verify with a deterministic mock-recorder fixture: `O=(10,20), S=(2,2), 200x100` target, List A `(i=0,v=0,n=3)` clip `(5,15)-(120,80)` -> linear, scissor `(0,0,200,100)`, draw `(0,0,3)`; List B switches to nearest then `(i=3,v=3,n=3)` clip `(8,25)-(40.25,75)` -> nearest, scissor `(0,10,61,90)`, draw `(9,9,3)`; verify reset restores linear, zero-width clip skips draw, and half-alpha red then green over transparent black blends to `(0.25, 0.5, 0, 0.75)` within `1e-4`.
 verify_note: Reviewed ocornut/imgui Vulkan backend pipeline state, samplers, texture registration, and GLSL shaders.
+capabilities:
+  - ui-hud
+  - ui-text
+  - procedural-cities
+  - living-cities
+search_terms:
+  - game UI
+  - HUD rendering
+  - procedural cities
+  - urban environments
+  - immediate mode ui
+  - imgui
+  - debug ui
+  - vulkan
+  - webgpu ui
+  - cpp
+technology:
+  - C++
+  - WGSL
+  - Vulkan
+threejs_integration: reference
+related:
+  - lil-gui
+  - msdfgen
+  - stats-gl
+  - troika-three-text
 ---
-
 > Open-source project by **[ocornut](https://github.com/ocornut)**. Listed in the Directed Games open-source toolkit with full upstream attribution.
 
 ## Overview & Why It Matters for Directed Games
