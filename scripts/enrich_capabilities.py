@@ -35,6 +35,15 @@ CURATED: dict[str, dict] = {
         "related": ["three-geospatial", "cloud-lab", "directed-lighting", "threejs-skills"],
         "benchmarks": "16-tap midpoint sun-ray optical depth into RGBA16F shadow map + 256-bin GPU coverage histogram.",
     },
+    "anywater": {
+        "capabilities": ["ocean-water", "fluid-simulation", "shader-vfx", "lighting-post-processing", "worlds-terrain", "gameplay-physics"],
+        "search_terms": ["realistic ocean water", "underwater caustics", "Snell's window refraction", "buoyant camera", "boat buoyancy physics", "Three.js FFT ocean", "Unreal Engine 5 ocean HLSL", "Blender ocean shader", "cross-renderer wave sync", "seawall wave splash"],
+        "technology": ["Three.js", "WebGL", "GLSL", "HLSL", "Unreal Engine", "Blender", "Python", "JavaScript"],
+        "threejs_integration": "adaptation",
+        "feature_compat": {"threejs-webgl": "native", "webgpu-tsl": "requires-port", "underwater-caustics": "webgl-only", "buoyancy-physics": "native", "unreal-hlsl": "native"},
+        "related": ["directed-ocean", "webgpu-ocean", "crest", "threejs-skills"],
+        "benchmarks": "4-cascade GPU FFT ocean (Harbor/Windsea/Squall), 1.38 cm max cross-renderer height transfer error across 24M samples, 175-column boat buoyancy.",
+    },
     "three-geospatial": {
         "capabilities": ["atmospheric-scattering", "volumetric-clouds", "dynamic-sky", "aerial-perspective", "planetary-rendering"],
         "search_terms": ["realistic weather", "photorealistic sky", "Rayleigh Mie scattering", "Three.js clouds", "orbital to ground atmosphere", "flight sim sky"],
