@@ -329,6 +329,15 @@ CURATED: dict[str, dict] = {
         "threejs_integration": "ready",
         "related": ["gltf-transform", "meshoptimizer", "three-js"],
     },
+    "pbr-surface-library": {
+        "capabilities": ["textures-materials", "pbr-materials", "surface-library", "photorealistic-environments", "worlds-terrain", "level-design"],
+        "search_terms": ["free PBR materials", "tileable PBR textures", "surface library", "16-bit height maps", "packed ARM textures", "Three.js PBR materials", "Unreal Engine PBR textures", "Blender glTF materials", "MIT licensed textures", "JSON API material catalog"],
+        "technology": ["Three.js", "WebGL", "JavaScript", "Python", "Node.js", "glTF", "Unreal Engine", "Blender"],
+        "threejs_integration": "ready",
+        "feature_compat": {"threejs-pbr": "native", "webgpu-tsl": "native", "gltf-export": "native", "unreal-arm": "native", "json-api": "native"},
+        "related": ["material-maker", "ktx-software", "gltf-transform", "directed-lighting"],
+        "benchmarks": "667 tileable 1024/1536px PBR materials (10 kinds, 13 scene collections) with 16-bit height maps; 24 SHA-256 verified release packs (~7.28 GB total) + keyless static JSON API.",
+    },
     "three-custom-shader-material": {
         "capabilities": ["shader-vfx", "lighting-post-processing", "textures-materials"],
         "search_terms": ["extend Three.js PBR material", "custom vertex fragment shader", "stylized water foliage shader"],
