@@ -20,7 +20,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/ValveSoftware/steam-audio
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/ValveSoftware/steam-audio/master/unity/doc/media/18-probe-box.png
 install_cmd: git clone https://github.com/ValveSoftware/steam-audio.git
 author:
   github: ValveSoftware

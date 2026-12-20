@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/brendan-duncan/webgpu_inspector
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/brendan-duncan/webgpu_inspector/main/docs/images/webgpu_inspector_screen.png
 install_cmd: git clone https://github.com/brendan-duncan/webgpu_inspector.git && cd webgpu_inspector && npm install && npm run build
 author:
   github: brendan-duncan

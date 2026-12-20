@@ -16,7 +16,7 @@ tags:
 license: "MIT"
 repo_url: "https://github.com/ramokz/phantom-camera"
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/559228411/be7b048a-0587-476f-8fc8-f25fd2e2125f
 install_cmd: "git clone https://github.com/ramokz/phantom-camera.git"
 author:
   github: "ramokz"

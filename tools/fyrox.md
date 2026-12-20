@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/FyroxEngine/Fyrox
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/178597005/d0bd040c-ec14-441e-9d71-76250f10a07e
 install_cmd: cargo add fyrox
 author:
   github: FyroxEngine

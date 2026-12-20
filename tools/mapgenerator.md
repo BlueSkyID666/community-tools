@@ -17,7 +17,7 @@ tags:
 license: LGPL-3.0
 repo_url: https://github.com/ProbableTrain/MapGenerator
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/252236610/f74e6a80-8ad5-11ea-95b0-c612a7ac42cb
 install_cmd: git clone https://github.com/ProbableTrain/MapGenerator.git
 author:
   github: ProbableTrain

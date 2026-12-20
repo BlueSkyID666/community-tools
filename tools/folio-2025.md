@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/brunosimon/folio-2025
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/brunosimon/folio-2025/main/static/social/share-image.png
 install_cmd: git clone https://github.com/brunosimon/folio-2025.git
 author:
   github: brunosimon

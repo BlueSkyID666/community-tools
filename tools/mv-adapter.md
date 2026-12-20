@@ -21,7 +21,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/huanngzh/MV-Adapter
 demo_url: https://huanngzh.github.io/MV-Adapter-Page/
-image_url: ""
+image_url: https://raw.githubusercontent.com/huanngzh/MV-Adapter/main/assets/doc/teaser.jpg
 install_cmd: git clone https://github.com/huanngzh/MV-Adapter.git && cd MV-Adapter && pip install -r requirements.txt
 author:
   github: huanngzh

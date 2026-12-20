@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/godotengine/godot
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/godotengine/godot-design/master/screenshots/editor_tps_demo_1920x1080.jpg
 install_cmd: git clone https://github.com/godotengine/godot.git
 author:
   github: godotengine

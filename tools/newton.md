@@ -17,7 +17,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/newton-physics/newton
 demo_url: https://newton-physics.github.io/newton/stable/
-image_url: ""
+image_url: https://raw.githubusercontent.com/newton-physics/newton/main/docs/images/examples/example_basic_conveyor.jpg
 install_cmd: git clone https://github.com/newton-physics/newton.git && cd newton && pip install -e .
 author:
   github: newton-physics

@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/ocornut/imgui
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/22067521/01b5ff00-53d7-11ea-86fa-52aee7e335a2
 install_cmd: git clone https://github.com/ocornut/imgui.git
 author:
   github: ocornut

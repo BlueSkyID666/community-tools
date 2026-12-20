@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/alipbcs/ZetaRay
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/alipbcs/ZetaRay/master/Assets/Images/8.png
 install_cmd: git clone https://github.com/alipbcs/ZetaRay.git
 author:
   github: alipbcs

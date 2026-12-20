@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/wave-harmonic/crest
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/wave-harmonic/crest/master/img/Header.jpg
 install_cmd: git clone https://github.com/wave-harmonic/crest.git
 author:
   github: wave-harmonic

@@ -20,7 +20,7 @@ tags:
 license: MIT
 repo_url: https://github.com/isaac-mason/recast-navigation-js
 demo_url: https://isaac-mason.github.io/recast-navigation-js/
-image_url: ""
+image_url: https://raw.githubusercontent.com/isaac-mason/recast-navigation-js/main/packages/recast-navigation/cover.png
 install_cmd: npm install recast-navigation @recast-navigation/three
 author:
   github: isaac-mason

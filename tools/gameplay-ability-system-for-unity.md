@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/No78Vino/gameplay-ability-system-for-unity
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/No78Vino/gameplay-ability-system-for-unity/EX-GAS-1.0/Wiki%2FQQ20240313152015.png
 install_cmd: git clone https://github.com/No78Vino/gameplay-ability-system-for-unity.git
 author:
   github: No78Vino

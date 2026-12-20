@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/microsoft/TRELLIS
 demo_url: https://trellis3d.github.io
-image_url: ""
+image_url: https://raw.githubusercontent.com/microsoft/TRELLIS/main/assets/teaser.png
 install_cmd: git clone --recurse-submodules https://github.com/microsoft/TRELLIS.git
 author:
   github: microsoft

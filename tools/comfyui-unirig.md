@@ -21,7 +21,7 @@ tags:
 license: GPL-3.0
 repo_url: https://github.com/PozzettiAndrea/ComfyUI-UniRig
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/PozzettiAndrea/ComfyUI-UniRig/main/docs/rigging_and_skinning.png
 install_cmd: cd ComfyUI/custom_nodes && git clone https://github.com/PozzettiAndrea/ComfyUI-UniRig.git && cd ComfyUI-UniRig && pip install -r requirements.txt && python install.py
 author:
   github: PozzettiAndrea

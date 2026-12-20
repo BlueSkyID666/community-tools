@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/jbikker/tinybvh
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/jbikker/tinybvh/main/images/combined.jpg
 install_cmd: git clone https://github.com/jbikker/tinybvh.git
 author:
   github: jbikker

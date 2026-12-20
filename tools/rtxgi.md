@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVIDIA-RTX/RTXGI
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVIDIA-RTX/RTXGI/main/Docs/Figures/banner.png
 install_cmd: git clone --recursive https://github.com/NVIDIA-RTX/RTXGI.git
 author:
   github: NVIDIA-RTX

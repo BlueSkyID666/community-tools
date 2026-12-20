@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/MrForExample/ComfyUI-3D-Pack
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/MrForExample/ComfyUI-3D-Pack/main/example_workflows/_Example_Outputs/Wonder3D_FatCat_MVs.jpg
 install_cmd: cd ComfyUI/custom_nodes && git clone https://github.com/MrForExample/ComfyUI-3D-Pack.git && cd ComfyUI-3D-Pack && pip install -r requirements.txt && python install.py
 author:
   github: MrForExample

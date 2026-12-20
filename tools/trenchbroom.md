@@ -20,7 +20,7 @@ tags:
 license: GPL-3.0
 repo_url: https://github.com/TrenchBroom/TrenchBroom
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/TrenchBroom/TrenchBroom/master/www/images/screenshot.png
 install_cmd: git clone https://github.com/TrenchBroom/TrenchBroom.git
 author:
   github: TrenchBroom

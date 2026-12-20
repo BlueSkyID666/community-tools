@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVIDIA-RTX/RTXCR
 demo_url: ""
-image_url: ""
+image_url: https://media.githubusercontent.com/media/NVIDIA-RTX/RTXCR/main/docs/figures/Claire_Demo.png
 install_cmd: git clone --recursive https://github.com/NVIDIA-RTX/RTXCR.git
 author:
   github: NVIDIA-RTX

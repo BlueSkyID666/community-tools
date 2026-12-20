@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/TencentARC/Pixal3D
 demo_url: https://ldyang694.github.io/projects/pixal3d/
-image_url: ""
+image_url: https://raw.githubusercontent.com/TencentARC/Pixal3D/master/assets/teaser.png
 install_cmd: git clone https://github.com/TencentARC/Pixal3D.git && cd Pixal3D && pip install -r requirements.txt
 author:
   github: TencentARC

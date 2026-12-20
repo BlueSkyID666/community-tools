@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/PozzettiAndrea/ComfyUI-TRELLIS2
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/PozzettiAndrea/ComfyUI-TRELLIS2/main/docs/tpose.png
 install_cmd: cd ComfyUI/custom_nodes && git clone https://github.com/PozzettiAndrea/ComfyUI-TRELLIS2.git && cd ComfyUI-TRELLIS2 && pip install -r requirements.txt && python install.py
 author:
   github: PozzettiAndrea

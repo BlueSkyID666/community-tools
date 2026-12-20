@@ -20,7 +20,7 @@ tags:
 license: MIT
 repo_url: https://github.com/KilledByAPixel/ZzFX
 demo_url: https://killedbyapixel.github.io/ZzFX/
-image_url: ""
+image_url: https://raw.githubusercontent.com/KilledByAPixel/ZzFX/master/screenshot.png
 install_cmd: npm install zzfx
 author:
   github: KilledByAPixel

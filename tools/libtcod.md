@@ -17,7 +17,7 @@ tags:
 license: BSD-3-Clause
 repo_url: https://github.com/libtcod/libtcod
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/70093479/ad970780-83a9-11eb-9d5b-534e5a029dee
 install_cmd: git clone https://github.com/libtcod/libtcod.git
 author:
   github: libtcod

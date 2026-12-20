@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/takram-design-engineering/three-geospatial
 demo_url: https://takram-design-engineering.github.io/three-geospatial
-image_url: ""
+image_url: https://media.githubusercontent.com/media/takram-design-engineering/three-geospatial/main/packages/clouds/docs/fuji.jpg
 install_cmd: npm install @takram/three-atmosphere @takram/three-geospatial
 author:
   github: takram-design-engineering

@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/Scthe/frostbitten-hair-webgpu
 demo_url: ""
-image_url: ""
+image_url: https://github.com/user-attachments/assets/4deeb2b0-e753-4e6a-acb5-201854214b0d
 install_cmd: git clone https://github.com/Scthe/frostbitten-hair-webgpu.git
 author:
   github: Scthe

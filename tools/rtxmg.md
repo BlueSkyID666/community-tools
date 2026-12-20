@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVIDIA-RTX/RTXMG
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVIDIA-RTX/RTXMG/main/docs/images/courtyard-facade-nm-lpe1.pt.jpg
 install_cmd: git clone --recursive https://github.com/NVIDIA-RTX/RTXMG.git
 author:
   github: NVIDIA-RTX

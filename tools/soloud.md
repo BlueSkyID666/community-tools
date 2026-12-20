@@ -17,7 +17,7 @@ tags:
 license: ""
 repo_url: https://github.com/jarikomppa/soloud
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/11425189/65cd3880-c504-11e9-9637-44fd97e9ac40
 install_cmd: git clone https://github.com/jarikomppa/soloud.git
 author:
   github: jarikomppa

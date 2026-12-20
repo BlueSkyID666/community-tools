@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/AiuniAI/Unique3D
 demo_url: https://wukailu.github.io/Unique3D/
-image_url: ""
+image_url: https://raw.githubusercontent.com/AiuniAI/Unique3D/main/assets/teaser_safe.jpg
 install_cmd: git clone https://github.com/AiuniAI/Unique3D.git && cd Unique3D && pip install -r requirements.txt
 author:
   github: AiuniAI

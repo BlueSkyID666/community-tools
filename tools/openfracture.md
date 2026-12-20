@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/dgreenheck/OpenFracture
 demo_url: ""
-image_url: ""
+image_url: https://user-images.githubusercontent.com/3814912/148176407-a0c49ba0-c704-4b60-89a3-cea47175b6c2.gif
 install_cmd: git clone https://github.com/dgreenheck/OpenFracture.git
 author:
   github: dgreenheck

@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/nfrechette/acl
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/nfrechette/acl/develop/docs/images/acl_banner.jpg
 install_cmd: git clone https://github.com/nfrechette/acl.git
 author:
   github: nfrechette

@@ -17,7 +17,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVIDIA-RTX/RTXPT
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVIDIA-RTX/RTXPT/main/Docs/r-title.png
 install_cmd: git clone --recursive https://github.com/NVIDIA-RTX/RTXPT.git
 author:
   github: NVIDIA-RTX

@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/BehaviorTree/BehaviorTree.CPP
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/BehaviorTree/BehaviorTree.CPP/master/docs/groot-screenshot.png
 install_cmd: git clone https://github.com/BehaviorTree/BehaviorTree.CPP.git
 author:
   github: BehaviorTree

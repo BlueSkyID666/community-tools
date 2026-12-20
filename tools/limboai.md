@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/limbonaut/limboai
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/limbonaut/limboai/master/doc/images/behavior-tree-editor-debugger.png
 install_cmd: git clone https://github.com/limbonaut/limboai.git
 author:
   github: limbonaut

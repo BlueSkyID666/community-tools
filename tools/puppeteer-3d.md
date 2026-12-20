@@ -21,7 +21,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/Seed3D/Puppeteer
 demo_url: https://chaoyuesong.github.io/Puppeteer
-image_url: ""
+image_url: https://raw.githubusercontent.com/Seed3D/Puppeteer/main/assets/puppeteer_teaser.gif
 install_cmd: git clone https://github.com/Seed3D/Puppeteer.git --recursive && cd Puppeteer && pip install -r requirements.txt
 author:
   github: Seed3D

@@ -18,7 +18,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/gfx-rs/wgpu
 demo_url: https://wgpu.rs/
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/148686316/dcb2b64a-3456-4433-88f6-8ec610874759
 install_cmd: cargo add wgpu
 author:
   github: gfx-rs

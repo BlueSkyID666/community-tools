@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/SebLague/Hydraulic-Erosion
 demo_url: ""
-image_url: ""
+image_url: https://i.imgur.com/4p5Rmk4.png
 install_cmd: git clone https://github.com/SebLague/Hydraulic-Erosion.git
 author:
   github: SebLague

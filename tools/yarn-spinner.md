@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/YarnSpinnerTool/YarnSpinner
 demo_url: https://yarnspinner.dev/
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/43618365/c22d4780-d94c-11e9-8d9f-39f133c1e1d1
 install_cmd: git clone https://github.com/YarnSpinnerTool/YarnSpinner.git
 author:
   github: YarnSpinnerTool

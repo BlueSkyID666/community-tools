@@ -19,7 +19,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/google/filament
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/google/filament/main/docs/images/samples/example_bistro1.jpg
 install_cmd: git clone https://github.com/google/filament.git
 author:
   github: google

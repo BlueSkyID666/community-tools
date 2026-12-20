@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/Zylann/godot_voxel
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/Zylann/godot_voxel/master/doc/source/images/textured-terrain.jpg
 install_cmd: git clone https://github.com/Zylann/godot_voxel.git
 author:
   github: Zylann

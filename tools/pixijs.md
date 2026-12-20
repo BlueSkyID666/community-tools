@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/pixijs/pixijs
 demo_url: https://pixijs.com/
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/7741856/20ddf680-86b9-11e9-90e3-aa6dd61c184a
 install_cmd: npm install pixi.js
 author:
   github: pixijs

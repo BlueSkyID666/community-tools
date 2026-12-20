@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/pmndrs/drei
 demo_url: https://docs.pmnd.rs/drei
-image_url: ""
+image_url: https://raw.githubusercontent.com/pmndrs/drei/master/docs/logo.jpg
 install_cmd: npm install @react-three/drei
 author:
   github: pmndrs

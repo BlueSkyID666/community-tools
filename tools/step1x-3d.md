@@ -21,7 +21,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/stepfun-ai/Step1X-3D
 demo_url: https://stepfun-ai.github.io/Step1X-3D
-image_url: ""
+image_url: https://raw.githubusercontent.com/stepfun-ai/Step1X-3D/main/assets/step1x-3d-teaser.png
 install_cmd: git clone --depth 1 --branch main https://github.com/stepfun-ai/Step1X-3D.git && cd Step1X-3D && pip install -r requirements.txt
 author:
   github: stepfun-ai

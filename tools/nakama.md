@@ -21,7 +21,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/heroiclabs/nakama
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/heroiclabs/nakama/master/.github/dashboard.png
 install_cmd: git clone https://github.com/heroiclabs/nakama.git
 author:
   github: heroiclabs

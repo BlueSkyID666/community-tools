@@ -22,7 +22,7 @@ tags:
 license: MIT
 repo_url: https://github.com/Auburn/FastNoiseLite
 demo_url: ""
-image_url: ""
+image_url: https://user-images.githubusercontent.com/1349548/275292148-242e95c7-94e7-4801-bc4a-d683a8822382.png
 install_cmd: git clone https://github.com/Auburn/FastNoiseLite.git
 author:
   github: Auburn

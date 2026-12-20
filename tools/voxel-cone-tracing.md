@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/Friduric/voxel-cone-tracing
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/Friduric/voxel-cone-tracing/master/Assets/Screenshots/vct2s.png
 install_cmd: git clone https://github.com/Friduric/voxel-cone-tracing.git
 author:
   github: Friduric

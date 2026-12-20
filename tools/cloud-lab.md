@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/lovisdotio/cloud-lab
 demo_url: https://cloud-lab-lovis.vercel.app
-image_url: ""
+image_url: https://raw.githubusercontent.com/lovisdotio/cloud-lab/main/preview.jpg
 install_cmd: git clone https://github.com/lovisdotio/cloud-lab.git
 author:
   github: lovisdotio

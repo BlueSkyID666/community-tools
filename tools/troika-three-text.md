@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/protectwise/troika
 demo_url: https://protectwise.github.io/troika/troika-three-text/
-image_url: ""
+image_url: https://raw.githubusercontent.com/protectwise/troika/main/docs/troika-three-text/images/screenshot1.png
 install_cmd: npm install troika-three-text
 author:
   github: protectwise

@@ -20,7 +20,7 @@ tags:
 license: MIT
 repo_url: https://github.com/donmccurdy/glTF-Transform
 demo_url: https://gltf-transform.dev
-image_url: ""
+image_url: https://raw.githubusercontent.com/donmccurdy/glTF-Transform/main/packages/docs/static/media/hero.jpg
 install_cmd: npm install @gltf-transform/core @gltf-transform/extensions @gltf-transform/functions
 author:
   github: donmccurdy

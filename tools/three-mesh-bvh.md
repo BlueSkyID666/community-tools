@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/gkjohnson/three-mesh-bvh
 demo_url: https://gkjohnson.github.io/three-mesh-bvh/raycast.html
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/118064695/a8c2ab80-b0ed-11eb-802d-a214c6690df5
 install_cmd: npm install three-mesh-bvh
 author:
   github: gkjohnson

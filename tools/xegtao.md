@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/GameTechDev/XeGTAO
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/GameTechDev/XeGTAO/master/Images/exterior-assao-medium-vs-gtao-high.png
 install_cmd: git clone https://github.com/GameTechDev/XeGTAO.git
 author:
   github: GameTechDev

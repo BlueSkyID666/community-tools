@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/VAST-AI-Research/TripoSR
 demo_url: https://www.tripo3d.ai/research/triposr
-image_url: ""
+image_url: https://raw.githubusercontent.com/VAST-AI-Research/TripoSR/main/figures/teaser800.gif
 install_cmd: git clone https://github.com/VAST-AI-Research/TripoSR.git && cd TripoSR && pip install --upgrade setuptools && pip install -r requirements.txt
 author:
   github: VAST-AI-Research

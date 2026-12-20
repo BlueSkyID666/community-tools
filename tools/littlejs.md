@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/KilledByAPixel/LittleJS
 demo_url: https://killedbyapixel.github.io/LittleJS/
-image_url: ""
+image_url: https://raw.githubusercontent.com/KilledByAPixel/LittleJS/main/examples/screenshot.jpg
 install_cmd: npm install littlejsengine
 author:
   github: KilledByAPixel

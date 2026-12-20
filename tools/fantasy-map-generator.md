@@ -16,7 +16,7 @@ tags:
 license: ""
 repo_url: "https://github.com/Azgaar/Fantasy-Map-Generator"
 demo_url: "https://azgaar.github.io/Fantasy-Map-Generator"
-image_url: ""
+image_url: https://github.com/Azgaar/Fantasy-Map-Generator/assets/26469650/9502eae9-92e0-4d0d-9f17-a2ba4a565c01
 install_cmd: "git clone https://github.com/Azgaar/Fantasy-Map-Generator.git"
 author:
   github: "Azgaar"

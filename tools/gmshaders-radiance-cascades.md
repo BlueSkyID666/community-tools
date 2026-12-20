@@ -18,7 +18,7 @@ tags:
 license: Unlicense
 repo_url: https://github.com/Yaazarai/GMShaders-Radiance-Cascades
 demo_url: ""
-image_url: ""
+image_url: https://github.com/user-attachments/assets/b117e3ec-65f9-4565-886b-7a1df3b34b9d
 install_cmd: git clone https://github.com/Yaazarai/GMShaders-Radiance-Cascades.git
 author:
   github: Yaazarai

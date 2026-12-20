@@ -20,7 +20,7 @@ tags:
 license: MIT
 repo_url: https://github.com/cocopon/tweakpane
 demo_url: https://tweakpane.github.io/docs/
-image_url: ""
+image_url: https://user-images.githubusercontent.com/602961/146529897-38829c6f-56df-46f6-81fe-d65fb2027eaa.png
 install_cmd: npm install tweakpane
 author:
   github: cocopon

@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/FarazzShaikh/THREE-CustomShaderMaterial
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/FarazzShaikh/THREE-CustomShaderMaterial/main/assets/caustics-demo.png
 install_cmd: npm install three-custom-shader-material
 author:
   github: FarazzShaikh

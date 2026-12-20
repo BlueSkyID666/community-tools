@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/deepnight/ldtk
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/deepnight/ldtk/master/app/assets/img/githubBanner.png
 install_cmd: git clone https://github.com/deepnight/ldtk.git
 author:
   github: deepnight

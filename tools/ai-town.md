@@ -16,7 +16,7 @@ tags:
 license: "MIT"
 repo_url: "https://github.com/a16z-infra/ai-town"
 demo_url: ""
-image_url: ""
+image_url: https://github.com/a16z-infra/ai-town/assets/3489963/a4c91f17-23ed-47ec-8c4e-9f9a8505057d
 install_cmd: "git clone https://github.com/a16z-infra/ai-town.git && cd ai-town && npm install"
 author:
   github: "a16z-infra"

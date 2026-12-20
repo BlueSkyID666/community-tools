@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/jasongzy/Make-It-Animatable
 demo_url: https://jasongzy.github.io/Make-It-Animatable/
-image_url: ""
+image_url: https://raw.githubusercontent.com/jasongzy/Make-It-Animatable/main/assets/teaser.jpg
 install_cmd: git clone https://github.com/jasongzy/Make-It-Animatable --recursive --single-branch && cd Make-It-Animatable && pip install -r requirements.txt
 author:
   github: jasongzy

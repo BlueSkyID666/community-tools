@@ -16,7 +16,7 @@ tags:
 license: "MIT"
 repo_url: "https://github.com/peter-kish/gloot"
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/peter-kish/gloot/master/images/screenshots/ss_inventory_grid_stacked_transfer.png
 install_cmd: "git clone https://github.com/peter-kish/gloot.git"
 author:
   github: "peter-kish"

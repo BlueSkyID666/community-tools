@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/VAST-AI-Research/UniRig
 demo_url: https://zjp-shadow.github.io/works/UniRig/
-image_url: ""
+image_url: https://raw.githubusercontent.com/VAST-AI-Research/UniRig/main/assets/doc/unirig_teaser.png
 install_cmd: git clone https://github.com/VAST-AI-Research/UniRig.git
 author:
   github: VAST-AI-Research

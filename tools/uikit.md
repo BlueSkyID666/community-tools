@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/pmndrs/uikit
 demo_url: https://pmndrs.github.io/uikit/docs/getting-started/introduction
-image_url: ""
+image_url: https://raw.githubusercontent.com/pmndrs/uikit/main/docs/getting-started/default-overview.jpg
 install_cmd: npm install @pmndrs/uikit
 author:
   github: pmndrs

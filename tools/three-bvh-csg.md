@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/gkjohnson/three-bvh-csg
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/gkjohnson/three-bvh-csg/main/docs/csg-banner.png
 install_cmd: npm install three-bvh-csg three-mesh-bvh
 author:
   github: gkjohnson

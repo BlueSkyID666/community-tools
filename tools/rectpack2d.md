@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/TeamHypersomnia/rectpack2D
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/TeamHypersomnia/rectpack2D/master/images/atlas_tiny.png
 install_cmd: git clone https://github.com/TeamHypersomnia/rectpack2D.git
 author:
   github: TeamHypersomnia

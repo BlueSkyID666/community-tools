@@ -16,7 +16,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/EmbarkStudios/puffin
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/EmbarkStudios/puffin/main/puffin_egui.gif
 install_cmd: cargo add puffin
 author:
   github: EmbarkStudios

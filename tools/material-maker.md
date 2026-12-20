@@ -20,7 +20,7 @@ tags:
 license: MIT
 repo_url: https://github.com/RodZill4/material-maker
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/RodZill4/material-maker/master/material_maker/doc/images/screenshot.png
 install_cmd: git clone https://github.com/RodZill4/material-maker.git
 author:
   github: RodZill4

@@ -16,7 +16,7 @@ tags:
 license: ""
 repo_url: "https://github.com/munificent/hauberk"
 demo_url: ""
-image_url: ""
+image_url: https://i.imgur.com/AbaPbvU.png
 install_cmd: "git clone https://github.com/munificent/hauberk.git"
 author:
   github: "munificent"

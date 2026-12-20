@@ -18,7 +18,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/dimforge/rapier
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/dimforge/rapier/master/website/static/img/rapier_debug_render.png
 install_cmd: cargo add rapier3d
 author:
   github: dimforge

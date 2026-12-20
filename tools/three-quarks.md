@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/Alchemist0823/three.quarks
 demo_url: https://quarks.art/
-image_url: ""
+image_url: https://raw.githubusercontent.com/Alchemist0823/three.quarks/master/landing.png
 install_cmd: npm install three.quarks
 author:
   github: Alchemist0823

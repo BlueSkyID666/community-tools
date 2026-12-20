@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/GDQuest/godot-steering-ai-framework
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/226368168/be26d100-4a77-11ea-8c3e-1b89f6a4b90b
 install_cmd: git clone https://github.com/GDQuest/godot-steering-ai-framework.git
 author:
   github: GDQuest

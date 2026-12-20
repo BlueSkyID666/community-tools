@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/pmndrs/ecctrl
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/pmndrs/ecctrl/main/docs/images/ecctrl-hero.gif
 install_cmd: npm install ecctrl
 author:
   github: pmndrs

@@ -21,7 +21,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/huanngzh/ComfyUI-MVAdapter
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/huanngzh/ComfyUI-MVAdapter/main/assets/comfyui_t2mv_controlnet.png
 install_cmd: cd ComfyUI/custom_nodes && git clone https://github.com/huanngzh/ComfyUI-MVAdapter.git && cd ComfyUI-MVAdapter && pip install -r requirements.txt
 author:
   github: huanngzh

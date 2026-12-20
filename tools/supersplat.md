@@ -20,7 +20,7 @@ tags:
 license: MIT
 repo_url: https://github.com/playcanvas/supersplat
 demo_url: https://superspl.at/editor
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/707265118/f42dba0a-ced5-43fb-8579-a8e8c6c39b19
 install_cmd: git clone https://github.com/playcanvas/supersplat.git && cd supersplat && npm install && npm run develop
 author:
   github: playcanvas

@@ -17,7 +17,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/nerfstudio-project/gsplat
 demo_url: https://docs.gsplat.studio/
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/683223775/8692bf1c-2f61-4d5a-b548-f68e71449d68
 install_cmd: pip install gsplat
 author:
   github: nerfstudio-project

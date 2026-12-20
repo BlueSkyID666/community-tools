@@ -16,7 +16,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/EmbarkStudios/kajiya
 demo_url: ""
-image_url: ""
+image_url: https://user-images.githubusercontent.com/16522064/146789417-0cc84f60-157d-4a7d-99f5-79122c1fa982.png
 install_cmd: git clone https://github.com/EmbarkStudios/kajiya.git
 author:
   github: EmbarkStudios

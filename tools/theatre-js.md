@@ -19,7 +19,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/theatre-js/theatre
 demo_url: https://www.theatrejs.com/
-image_url: ""
+image_url: https://raw.githubusercontent.com/AriaMinaei/theatre-docs/main/docs/.vuepress/public/preview-3d-short.gif
 install_cmd: npm install @theatre/core @theatre/studio
 author:
   github: theatre-js

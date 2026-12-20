@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVlabs/tiny-cuda-nn
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVlabs/tiny-cuda-nn/master/data/readme/fully-fused-vs-tensorflow.png
 install_cmd: git clone --recursive https://github.com/NVlabs/tiny-cuda-nn.git
 author:
   github: NVlabs

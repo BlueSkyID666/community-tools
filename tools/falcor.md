@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVIDIAGameWorks/Falcor
 demo_url: https://developer.nvidia.com/falcor
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVIDIAGameWorks/Falcor/master/docs/usage/images/example-scene.png
 install_cmd: git clone https://github.com/NVIDIAGameWorks/Falcor.git
 author:
   github: NVIDIAGameWorks

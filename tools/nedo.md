@@ -16,7 +16,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/zhojyu/nedo
 demo_url: https://zhoujingyu.com/nedo/
-image_url: ""
+image_url: https://raw.githubusercontent.com/zhojyu/nedo/main/assets/teaser.jpg
 install_cmd: git clone https://github.com/zhojyu/nedo.git && cd nedo && conda env create -f environment.yml
 author:
   github: zhojyu

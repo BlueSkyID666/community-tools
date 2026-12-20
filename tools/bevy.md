@@ -18,7 +18,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/bevyengine/bevy
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/234798675/18016580-dab2-11ea-9864-452f7149499c
 install_cmd: cargo add bevy
 author:
   github: bevyengine

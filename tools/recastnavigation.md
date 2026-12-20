@@ -17,7 +17,7 @@ tags:
 license: Zlib
 repo_url: https://github.com/recastnavigation/recastnavigation
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/recastnavigation/recastnavigation/main/Docs/Images/screenshot.png
 install_cmd: git clone https://github.com/recastnavigation/recastnavigation.git
 author:
   github: recastnavigation

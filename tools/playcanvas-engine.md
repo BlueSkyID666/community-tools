@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/playcanvas/engine
 demo_url: https://playcanvas.com/
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/19696006/f792c200-9ae5-11ea-8193-af24596ab0c7
 install_cmd: npm install playcanvas
 author:
   github: playcanvas

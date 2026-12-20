@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVIDIA-RTX/NRD
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVIDIA-RTX/NRD/master/Images/Title.jpg
 install_cmd: git clone --recursive https://github.com/NVIDIA-RTX/NRD.git
 author:
   github: NVIDIA-RTX

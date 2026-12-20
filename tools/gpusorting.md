@@ -17,7 +17,7 @@ tags:
 license: ""
 repo_url: https://github.com/b0nes164/GPUSorting
 demo_url: ""
-image_url: ""
+image_url: https://github.com/b0nes164/GPUSorting/assets/68340554/421ac4a3-6077-45af-b4cf-d27395b4d9b1
 install_cmd: git clone https://github.com/b0nes164/GPUSorting.git
 author:
   github: b0nes164

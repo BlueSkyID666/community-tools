@@ -18,7 +18,7 @@ tags:
 license: CC0-1.0
 repo_url: https://github.com/N8python/n8ao
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/N8python/n8ao/master/example/tutorial/example.jpeg
 install_cmd: npm install n8ao
 author:
   github: N8python

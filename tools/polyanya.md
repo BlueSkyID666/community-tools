@@ -17,7 +17,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/vleue/polyanya
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/vleue/polyanya/main/example-mesh.png
 install_cmd: cargo add polyanya
 author:
   github: vleue

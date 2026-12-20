@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/pond3r/ggpo
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/212619879/5484b080-ea0c-11e9-8551-6ab900ecc2df
 install_cmd: git clone https://github.com/pond3r/ggpo.git
 author:
   github: pond3r

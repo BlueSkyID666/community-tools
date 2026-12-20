@@ -21,7 +21,7 @@ tags:
 license: ""
 repo_url: https://github.com/Tencent-Hunyuan/Hunyuan3D-Part
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan3D-Part/main/P3-SAM/images/teaser.jpg
 install_cmd: git clone https://github.com/Tencent-Hunyuan/Hunyuan3D-Part.git && cd Hunyuan3D-Part
 author:
   github: Tencent-Hunyuan

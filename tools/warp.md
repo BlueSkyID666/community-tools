@@ -17,7 +17,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/NVIDIA/warp
 demo_url: https://nvidia.github.io/warp/stable/
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVIDIA/warp/main/docs/img/header.jpg
 install_cmd: pip install warp-lang
 author:
   github: NVIDIA

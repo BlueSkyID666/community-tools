@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/Syomus/ProceduralToolkit
 demo_url: ""
-image_url: ""
+image_url: https://syomus.com/ProceduralToolkit/screenshot-buildings.png
 install_cmd: git clone https://github.com/Syomus/ProceduralToolkit.git
 author:
   github: Syomus

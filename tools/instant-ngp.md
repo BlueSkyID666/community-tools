@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVlabs/instant-ngp
 demo_url: https://nvlabs.github.io/instant-ngp
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVlabs/instant-ngp/master/docs/assets_readme/testbed.png
 install_cmd: git clone --recursive https://github.com/NVlabs/instant-ngp.git
 author:
   github: NVlabs

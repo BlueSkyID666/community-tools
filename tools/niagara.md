@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/zeux/niagara
 demo_url: ""
-image_url: ""
+image_url: https://github.com/user-attachments/assets/b102622e-fbe7-4e9c-b575-e4d4533eadfe
 install_cmd: git clone https://github.com/zeux/niagara.git
 author:
   github: zeux

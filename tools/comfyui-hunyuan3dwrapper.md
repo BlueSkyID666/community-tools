@@ -21,7 +21,7 @@ tags:
 license: ""
 repo_url: https://github.com/kijai/ComfyUI-Hunyuan3DWrapper
 demo_url: ""
-image_url: ""
+image_url: https://github.com/user-attachments/assets/a5fcd4e1-f9d1-4c21-b299-c9af85dee163
 install_cmd: cd ComfyUI/custom_nodes && git clone https://github.com/kijai/ComfyUI-Hunyuan3DWrapper.git && cd ComfyUI-Hunyuan3DWrapper && pip install -r requirements.txt
 author:
   github: kijai

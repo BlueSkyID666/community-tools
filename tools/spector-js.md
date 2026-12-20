@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/BabylonJS/Spector.js
 demo_url: https://spector.babylonjs.com/
-image_url: ""
+image_url: https://spectordoc.babylonjs.com/pictures/title.png
 install_cmd: npm install spectorjs
 author:
   github: BabylonJS

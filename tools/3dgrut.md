@@ -17,7 +17,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/nv-tlabs/3dgrut
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/nv-tlabs/3dgrut/main/assets/render_lego.jpg
 install_cmd: git clone --recursive https://github.com/nv-tlabs/3dgrut.git
 author:
   github: nv-tlabs

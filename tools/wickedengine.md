@@ -16,7 +16,7 @@ tags:
 license: "MIT"
 repo_url: "https://github.com/turanszkij/WickedEngine"
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/turanszkij/wickedengine-gifs/main/clouds.gif
 install_cmd: "git clone https://github.com/turanszkij/WickedEngine.git"
 author:
   github: "turanszkij"

@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: "https://github.com/wolfpld/tracy"
 demo_url: "https://tracy.nereid.pl/"
-image_url: ""
+image_url: https://raw.githubusercontent.com/wolfpld/tracy/master/doc/profiler.png
 install_cmd: "git clone https://github.com/wolfpld/tracy.git"
 author:
   github: "wolfpld"

@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/matsuoka-601/WebGPU-Ocean
 demo_url: ""
-image_url: ""
+image_url: https://github.com/user-attachments/assets/5b008b16-7d46-4e09-af21-d70f6fa2ec20
 install_cmd: git clone https://github.com/matsuoka-601/WebGPU-Ocean.git
 author:
   github: matsuoka-601

@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/dgreenheck/ez-tree
 demo_url: https://www.eztree.dev/
-image_url: ""
+image_url: https://github.com/user-attachments/assets/cb5f5edd-3e1b-453d-925f-734965126b17
 install_cmd: npm install @dgreenheck/ez-tree
 author:
   github: dgreenheck

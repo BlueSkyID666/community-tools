@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/pmndrs/xr
 demo_url: https://pmndrs.github.io/xr/docs/getting-started/introduction
-image_url: ""
+image_url: https://raw.githubusercontent.com/pmndrs/xr/main/docs/getting-started/basic-example.gif
 install_cmd: npm install @react-three/xr
 author:
   github: pmndrs

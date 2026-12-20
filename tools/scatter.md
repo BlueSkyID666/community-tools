@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/HungryProton/scatter
 demo_url: ""
-image_url: ""
+image_url: https://user-images.githubusercontent.com/52043844/232775382-a9b1d1fe-44d3-4f3b-a1f8-73b7b38f1b5f.png
 install_cmd: git clone https://github.com/HungryProton/scatter.git
 author:
   github: HungryProton

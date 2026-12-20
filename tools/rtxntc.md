@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVIDIA-RTX/RTXNTC
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVIDIA-RTX/RTXNTC/main/docs/images/metal-plates.png
 install_cmd: git clone --recursive https://github.com/NVIDIA-RTX/RTXNTC.git
 author:
   github: NVIDIA-RTX

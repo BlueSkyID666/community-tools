@@ -21,7 +21,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/zjp-shadow/CharacterGen
 demo_url: https://charactergen.github.io/
-image_url: ""
+image_url: https://raw.githubusercontent.com/zjp-shadow/CharacterGen/main/materials/teaser.png
 install_cmd: git clone https://github.com/zjp-shadow/CharacterGen.git && cd CharacterGen && pip install -r requirements.txt
 author:
   github: zjp-shadow

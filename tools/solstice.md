@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/SamG-Coder/solstice
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/SamG-Coder/solstice/main/docs/temple-clouds.jpg
 install_cmd: git clone https://github.com/SamG-Coder/solstice.git
 author:
   github: SamG-Coder

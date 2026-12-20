@@ -19,7 +19,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVIDIA-RTX/RTXDI
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVIDIA-RTX/RTXDI/main/Doc/Images/ReSTIRPT_temporal_spatial_reuse.png
 install_cmd: git clone --recursive https://github.com/NVIDIA-RTX/RTXDI.git
 author:
   github: NVIDIA-RTX

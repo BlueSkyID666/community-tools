@@ -21,7 +21,7 @@ tags:
 license: GPL-3.0
 repo_url: https://github.com/JannisX11/blockbench
 demo_url: https://www.blockbench.net/
-image_url: ""
+image_url: https://web.blockbench.net/content/front_page_app.png
 install_cmd: git clone https://github.com/JannisX11/blockbench.git
 author:
   github: JannisX11

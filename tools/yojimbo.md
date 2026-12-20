@@ -16,7 +16,7 @@ tags:
 license: "BSD-3-Clause"
 repo_url: "https://github.com/mas-bandwidth/yojimbo"
 demo_url: ""
-image_url: ""
+image_url: https://github.com/mas-bandwidth/yojimbo/assets/696656/098935f2-ba2b-4540-8d7f-474acc7f2cd8
 install_cmd: "git clone https://github.com/mas-bandwidth/yojimbo.git"
 author:
   github: "mas-bandwidth"

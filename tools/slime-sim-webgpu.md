@@ -16,7 +16,7 @@ tags:
 license: ""
 repo_url: https://github.com/SuboptimalEng/slime-sim-webgpu
 demo_url: https://suboptimaleng.github.io/slime-sim-webgpu
-image_url: ""
+image_url: https://raw.githubusercontent.com/SuboptimalEng/slime-sim-webgpu/main/_screenshots/slime-mold-01.png
 install_cmd: git clone https://github.com/SuboptimalEng/slime-sim-webgpu.git
 author:
   github: SuboptimalEng

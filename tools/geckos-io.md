@@ -20,7 +20,7 @@ tags:
 license: BSD-3-Clause
 repo_url: https://github.com/geckosio/geckos.io
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/geckosio/geckos.io/master/readme/thumbnail.png
 install_cmd: npm install @geckos.io/server @geckos.io/client
 author:
   github: geckosio

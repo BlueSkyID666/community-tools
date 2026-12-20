@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/microsoft/TRELLIS.2
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/microsoft/TRELLIS.2/main/assets/teaser.webp
 install_cmd: git clone -b main --recursive https://github.com/microsoft/TRELLIS.2.git && cd TRELLIS.2
 author:
   github: microsoft

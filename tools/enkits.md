@@ -16,7 +16,7 @@ tags:
 license: Zlib
 repo_url: https://github.com/dougbinks/enkiTS
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/juliettef/Media/main/Avoyd_2019-06-22_enkiTS_microprofile.jpg
 install_cmd: git clone https://github.com/dougbinks/enkiTS.git
 author:
   github: dougbinks

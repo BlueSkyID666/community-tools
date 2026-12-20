@@ -18,7 +18,7 @@ tags:
 license: "MIT"
 repo_url: "https://github.com/SamG-Coder/ProcThreeTree"
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/images/scene-designer.webp
 install_cmd: "git clone https://github.com/SamG-Coder/ProcThreeTree.git && cd ProcThreeTree && npm install"
 author:
   github: "SamG-Coder"

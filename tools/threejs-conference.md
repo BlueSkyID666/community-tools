@@ -17,7 +17,7 @@ tags:
 license: "MIT"
 repo_url: "https://github.com/ektogamat/threejs-conference"
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/ektogamat/threejs-conference/main/public/preview.jpg
 install_cmd: "git clone https://github.com/ektogamat/threejs-conference.git && cd threejs-conference && npm install"
 author:
   github: "ektogamat"

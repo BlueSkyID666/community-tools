@@ -16,7 +16,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/crashkonijn/GOAP
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/crashkonijn/GOAP/master/Package/Documentation/images/goap-viewer.png
 install_cmd: git clone https://github.com/crashkonijn/GOAP.git
 author:
   github: crashkonijn

@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/marian42/wavefunctioncollapse
 demo_url: ""
-image_url: ""
+image_url: https://i.imgur.com/vL80izv.jpg
 install_cmd: git clone https://github.com/marian42/wavefunctioncollapse.git
 author:
   github: marian42

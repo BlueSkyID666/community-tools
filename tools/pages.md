@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/matthias-research/pages
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/matthias-research/pages/master/tenMinutePhysics/14.jpg
 install_cmd: git clone https://github.com/matthias-research/pages.git
 author:
   github: matthias-research

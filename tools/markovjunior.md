@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/mxgmn/MarkovJunior
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/mxgmn/MarkovJunior/main/images/top-iso.gif
 install_cmd: git clone https://github.com/mxgmn/MarkovJunior.git
 author:
   github: mxgmn

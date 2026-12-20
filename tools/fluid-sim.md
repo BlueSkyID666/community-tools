@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/SebLague/Fluid-Sim
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/SebLague/Images/master/Fluid%20vid%20thumb.jpg
 install_cmd: git clone https://github.com/SebLague/Fluid-Sim.git
 author:
   github: SebLague

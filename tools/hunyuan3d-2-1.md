@@ -21,7 +21,7 @@ tags:
 license: ""
 repo_url: https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan3D-2.1/main/assets/images/teaser.jpg
 install_cmd: git clone https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1.git && cd Hunyuan3D-2.1 && pip install -r requirements.txt
 author:
   github: Tencent-Hunyuan

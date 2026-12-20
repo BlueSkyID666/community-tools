@@ -21,7 +21,7 @@ tags:
 license: ""
 repo_url: https://github.com/facebookresearch/sam-3d-objects
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/facebookresearch/sam-3d-objects/main/doc/intro.png
 install_cmd: git clone https://github.com/facebookresearch/sam-3d-objects.git && cd sam-3d-objects && pip install -e '.[dev]'
 author:
   github: facebookresearch

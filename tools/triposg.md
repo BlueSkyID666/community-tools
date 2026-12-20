@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/VAST-AI-Research/TripoSG
 demo_url: https://yg256li.github.io/TripoSG-Page/
-image_url: ""
+image_url: https://raw.githubusercontent.com/VAST-AI-Research/TripoSG/main/assets/doc/triposg_teaser.png
 install_cmd: git clone https://github.com/VAST-AI-Research/TripoSG.git && cd TripoSG && pip install -r requirements.txt
 author:
   github: VAST-AI-Research

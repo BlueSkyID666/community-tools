@@ -16,7 +16,7 @@ tags:
 license: MIT
 repo_url: https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample
 demo_url: ""
-image_url: ""
+image_url: https://i.imgur.com/lfu2wZdh.jpg
 install_cmd: git clone https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample.git
 author:
   github: ColinLeung-NiloCat

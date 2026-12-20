@@ -21,7 +21,7 @@ tags:
 license: Apache-2.0
 repo_url: https://github.com/Seed3D/MagicArticulate
 demo_url: https://chaoyuesong.github.io/MagicArticulate/
-image_url: ""
+image_url: https://raw.githubusercontent.com/Seed3D/MagicArticulate/main/assets/MagicArticulate_teaser.gif
 install_cmd: git clone https://github.com/Seed3D/MagicArticulate.git --recursive && cd MagicArticulate && pip install -r requirements.txt
 author:
   github: Seed3D

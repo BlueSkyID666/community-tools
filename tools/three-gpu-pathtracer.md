@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/gkjohnson/three-gpu-pathtracer
 demo_url: https://gkjohnson.github.io/three-gpu-pathtracer/index.html
-image_url: ""
+image_url: https://raw.githubusercontent.com/gkjohnson/three-gpu-pathtracer/main/docs/banner.webp
 install_cmd: npm install three-gpu-pathtracer three-mesh-bvh
 author:
   github: gkjohnson

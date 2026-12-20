@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/wgsxm/PartCrafter
 demo_url: https://wgsxm.github.io/projects/partcrafter/
-image_url: ""
+image_url: https://raw.githubusercontent.com/wgsxm/PartCrafter/main/assets/teaser.png
 install_cmd: git clone https://github.com/wgsxm/PartCrafter.git && cd PartCrafter && bash settings/setup.sh
 author:
   github: wgsxm

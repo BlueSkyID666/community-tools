@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/yaoderek/littlecity.io
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/yaoderek/littlecity.io/main/docs/readme/welcome.jpg
 install_cmd: git clone https://github.com/yaoderek/littlecity.io.git
 author:
   github: yaoderek

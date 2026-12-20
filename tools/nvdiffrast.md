@@ -18,7 +18,7 @@ tags:
 license: ""
 repo_url: https://github.com/NVlabs/nvdiffrast
 demo_url: https://nvlabs.github.io/nvdiffrast
-image_url: ""
+image_url: https://raw.githubusercontent.com/NVlabs/nvdiffrast/main/docs/img/teaser.png
 install_cmd: pip install setuptools wheel ninja && pip install git+https://github.com/NVlabs/nvdiffrast.git --no-build-isolation
 author:
   github: NVlabs

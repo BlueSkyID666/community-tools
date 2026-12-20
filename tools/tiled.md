@@ -21,7 +21,7 @@ tags:
 license: ""
 repo_url: https://github.com/mapeditor/tiled
 demo_url: https://www.mapeditor.org/
-image_url: ""
+image_url: https://raw.githubusercontent.com/mapeditor/tiled/master/docs/manual/images/infinite/infinite-map-overview.png
 install_cmd: git clone https://github.com/mapeditor/tiled.git
 author:
   github: mapeditor

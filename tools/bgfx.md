@@ -19,7 +19,7 @@ tags:
 license: BSD-2-Clause
 repo_url: https://github.com/bkaradzic/bgfx
 demo_url: ""
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/3925242/a4566200-912a-11ea-984f-c387546a3126
 install_cmd: git clone https://github.com/bkaradzic/bgfx.git
 author:
   github: bkaradzic

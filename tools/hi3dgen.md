@@ -21,7 +21,7 @@ tags:
 license: MIT
 repo_url: https://github.com/Stable-X/Stable3DGen
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/Stable-X/Stable3DGen/main/assets/teaser.gif
 install_cmd: git clone --recursive https://github.com/Stable-X/Stable3DGen.git && cd Stable3DGen && pip install -r requirements.txt
 author:
   github: Stable-X

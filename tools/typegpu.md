@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/software-mansion/TypeGPU
 demo_url: https://docs.swmansion.com/TypeGPU/
-image_url: ""
+image_url: https://repository-images.githubusercontent.com/758923102/32aa3ed6-feba-4e9f-81db-6abdf4b933a2
 install_cmd: npm install typegpu
 author:
   github: software-mansion

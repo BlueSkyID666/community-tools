@@ -18,7 +18,7 @@ tags:
 license: MIT
 repo_url: https://github.com/corporateshark/lightweightvk_ai
 demo_url: ""
-image_url: ""
+image_url: https://github.com/user-attachments/assets/c5cfb96b-8c4a-4338-bafb-5a496e5fd17e
 install_cmd: git clone https://github.com/corporateshark/lightweightvk_ai.git && cd lightweightvk_ai && cmake -B build && cmake --build build
 author:
   github: corporateshark

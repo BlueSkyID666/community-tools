@@ -17,7 +17,7 @@ tags:
 license: MIT
 repo_url: https://github.com/Orama-Interactive/Pixelorama
 demo_url: ""
-image_url: ""
+image_url: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779170/ss_54395040c25b243cb82a3bd68778e19e04b43ade.1920x1080.jpg?t=1719424898
 install_cmd: git clone https://github.com/Orama-Interactive/Pixelorama.git
 author:
   github: Orama-Interactive

@@ -19,7 +19,7 @@ tags:
 license: MIT
 repo_url: https://github.com/pixiv/three-vrm
 demo_url: ""
-image_url: ""
+image_url: https://raw.githubusercontent.com/pixiv/three-vrm/dev/three-vrm.png
 install_cmd: npm install @pixiv/three-vrm
 author:
   github: pixiv
