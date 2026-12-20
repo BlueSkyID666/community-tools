@@ -338,6 +338,15 @@ CURATED: dict[str, dict] = {
         "related": ["material-maker", "ktx-software", "gltf-transform", "directed-lighting"],
         "benchmarks": "667 tileable 1024/1536px PBR materials (10 kinds, 13 scene collections) with 16-bit height maps; 24 SHA-256 verified release packs (~7.28 GB total) + keyless static JSON API.",
     },
+    "handcraft": {
+        "capabilities": ["skeletal-rigging", "animation-export", "hand-animation", "character-realism", "retargeting", "environmental-interaction"],
+        "search_terms": ["hand animations library", "finger rigging animations", "60 fps hand motions", "glTF GLB hand animations", "Three.js hand retargeting", "Unreal Engine 5 hand animations", "Blender hand animation library", "prop grip hand animations", "climbing rope stylus hand clips", "MIT licensed animation library"],
+        "technology": ["Three.js", "glTF", "JavaScript", "Blender", "Unreal Engine", "Python", "Node.js"],
+        "threejs_integration": "ready",
+        "feature_compat": {"glb-export": "native", "webgpu-tsl": "native", "browser-retargeting": "native", "blender-library": "native", "unreal-plugin": "native"},
+        "related": ["meshgrip", "three-vrm", "unirig", "ozz-animation", "gltf-transform"],
+        "benchmarks": "64 sided hand animations (128 clips + climbing recovery) at 60 fps across 8 groups with millimeter-audited contact gaps and browser GLB retargeting.",
+    },
     "three-custom-shader-material": {
         "capabilities": ["shader-vfx", "lighting-post-processing", "textures-materials"],
         "search_terms": ["extend Three.js PBR material", "custom vertex fragment shader", "stylized water foliage shader"],
